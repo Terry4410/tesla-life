@@ -545,7 +545,7 @@ async function syncNow(manual){
 }
 async function applyRemote(o,part){
  let sent=new Map(part.map(c=>[c.id,c.at])),bad=0
- S={...S,name:o.name,role:o.role,cars:o.cars,names:o.names};store('session',S);document.body.classList.toggle('viewer',viewer())
+ S={...S,name:o.name,role:o.role,ai:!!o.ai,cars:o.cars,names:o.names};store('session',S);document.body.classList.toggle('viewer',viewer())
  await commitRemote(rows=>{
  let m=new Map(rows.map(x=>[ck(x),x])),hit=false
  for(let r of o.rows){
@@ -588,7 +588,7 @@ async function doLogin(e){e.preventDefault();let b=e.target.querySelector('butto
  let wipe=false
  if(old&&old!==o.email){let p=pendingCount();if(!confirm('這支手機目前是 '+old+' 的資料'+(p?'，還有 '+p+' 筆沒有同步':'')+'。要清除後改用 '+o.email+' 嗎？')){return}wipe=true}
  else if(!old&&n){let mine=o.role!=='只能看'&&confirm('這支手機有 '+n+' 筆紀錄，要加入「'+o.cars[0].name+'」嗎？\n\n按「取消」會從這支手機清除這些紀錄。');if(!mine){if(!confirm('確定清除這支手機的 '+n+' 筆紀錄？無法復原。'))return;wipe=true}}
- S={token:o.token,email:o.email,name:o.name,role:o.role,cars:o.cars,names:o.names,car:o.cars.some(c=>c.id===S.car)&&!wipe?S.car:o.cars[0].id};store('session',S);store('local',null)
+ S={token:o.token,email:o.email,name:o.name,role:o.role,ai:!!o.ai,cars:o.cars,names:o.names,car:o.cars.some(c=>c.id===S.car)&&!wipe?S.car:o.cars[0].id};store('session',S);store('local',null)
  if(wipe||carId()!=='main'){if(wipe)await wipeLocal();else if(n)await moveLocal();return location.reload()}
  if(box.open)box.close();document.body.classList.toggle('viewer',viewer());render();syncNow()
  }catch(x){$('#lgerr').textContent=x.message}finally{b.disabled=false}}
@@ -786,7 +786,7 @@ if(due.length||r.length||note)h+=heading('待辦',btn('全部提醒','go(4,7)','
 h+=heading('最近紀錄',btn('看全部','go(1)','sub'))+list(a.filter(x=>x.t!==7&&!due.includes(x)).slice(0,5))
 }else if(page===5)h+=periodUI('統計')+report(a)
 else if(page===4&&tab===10){
-h+='<h1>愛車</h1><div class=photo><img src="'+picUrl()+'" alt="'+esc(car().model)+'"></div><div class="row edit"><label class=pick>更換車照<input style="display:none" type=file accept="image/*" onchange="this.files[0]&&setPic(this.files[0]);this.value=null"></label>'+(myPic()?btn('恢復預設','setPic()'):'')+'</div>'+list([car()])+menu.map(([i,n])=>btn(glyph(i===9?'shield':'bell')+'<span>'+n+'</span>›','go(4,'+i+')','list')).join('')+heading('設定')+btn('<span>帳號與同步<small>'+(S.email?esc(S.email):API?'尚未登入':'尚未連接 Google')+'</small></span>›','accountUI()','list')+[['車輛資料與常用選項',"edit(6,car().id)"],['圖片辨識設定','smartUI()'],['匯出報表與備份','exportsUI()']].map(([n,f])=>btn('<span>'+n+'</span>›',f,'list')).join('')+'<p class=credit>版本 V1.5.2'+(myPic()?'':'<br>預設車照：<a href="https://commons.wikimedia.org/wiki/File:Model_Y_Junifer_Stealth_Grey_(6).jpg" target=_blank rel=noopener>Damian B Oh</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/" target=_blank rel=noopener>CC BY-SA 4.0</a>，已裁切、模糊背景車牌並加上暗色漸層')+'</p>'
+h+='<h1>愛車</h1><div class=photo><img src="'+picUrl()+'" alt="'+esc(car().model)+'"></div><div class="row edit"><label class=pick>更換車照<input style="display:none" type=file accept="image/*" onchange="this.files[0]&&setPic(this.files[0]);this.value=null"></label>'+(myPic()?btn('恢復預設','setPic()'):'')+'</div>'+list([car()])+menu.map(([i,n])=>btn(glyph(i===9?'shield':'bell')+'<span>'+n+'</span>›','go(4,'+i+')','list')).join('')+heading('設定')+btn('<span>帳號與同步<small>'+(S.email?esc(S.email):API?'尚未登入':'尚未連接 Google')+'</small></span>›','accountUI()','list')+[['車輛資料與常用選項',"edit(6,car().id)"],['圖片辨識設定','smartUI()'],['匯出報表與備份','exportsUI()']].map(([n,f])=>btn('<span>'+n+'</span>›',f,'list')).join('')+'<p class=credit>版本 V1.6'+(myPic()?'':'<br>預設車照：<a href="https://commons.wikimedia.org/wiki/File:Model_Y_Junifer_Stealth_Grey_(6).jpg" target=_blank rel=noopener>Damian B Oh</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/" target=_blank rel=noopener>CC BY-SA 4.0</a>，已裁切、模糊背景車牌並加上暗色漸層')+'</p>'
 }else{
 if(page===4)h+=btn('‹ 愛車','go(4)','sub')
 h+=periodUI(page===4?menu.find(v=>v[0]===tab)[1]:'紀錄')
@@ -926,10 +926,21 @@ const KIND=[['trip',0,'行程'],['charge',1,'充電'],['expense',2,'費用'],['s
 RL={date:['日期'],from:['出發地'],to:['目的地'],km:['里程','km'],min:['時間',v=>v>=60?Math.floor(v/60)+' 小時 '+v%60+' 分（'+v+' 分鐘）':v+' 分鐘'],speed:['平均時速','km/h'],pct:['電量消耗','%'],kwh:['耗電','kWh'],wh:['平均能耗','Wh/km'],vendor:['業者'],place:['站點'],start:['開始'],end:['結束'],s:['開始電量','%'],e:['結束電量','%'],sec:['秒','秒'],bill:['計費總額','元'],invoice:['發票金額','元'],paid:['實付','元'],method:['付款方式'],cat:['類別'],amount:['金額','元'],title:['項目'],odo:['里程','km']},
 ORDER={0:'date from to km min speed pct kwh wh',1:'date vendor place start end min sec kwh s e cat bill invoice paid method',2:'date cat amount vendor title method until',5:'date title cat odo amount vendor',6:'odo'}
 const cap=()=>car().capacity>0?car().capacity:0
-const cloudCfg=()=>{try{return JSON.parse(localStorage.tll13cloud||'{}')}catch{return {}}}
 function known(k){return [...new Set(k==='place'?all(1).map(x=>x.place):all(0).flatMap(x=>[x.from,x.to]))].filter(Boolean)}
 function distanceOf(a,b){let p=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let q=[i];for(let j=1;j<=b.length;j++)q[j]=Math.min(q[j-1]+1,p[j]+1,p[j-1]+(a[i-1]!==b[j-1]));p=q}return p[b.length]}
 function similar(k,v){return known(k).filter(x=>x!==v).map(x=>[distanceOf(x,v),x]).filter(([d])=>d<=(v.length>=8?2:1)&&d<v.length*.4).filter(([,x])=>x.replace(/\D/g,'')===v.replace(/\D/g,'')).sort((a,b)=>a[0]-b[0])[0]?.[1]}
+/* ---- V1.6 AI 辨識：圖片 → 自己的 Google 後端 → Gemini。金鑰只在後端 ---- */
+const aiReady=()=>!!(S.token&&S.ai)&&!viewer(),aiOn=()=>aiReady()&&store('ai')===1&&navigator.onLine,byAI=()=>smart?.res.engine==='雲端 AI'
+const AI_NOTE='圖片會經由您的 Google 後端傳給 Google 的 Gemini。帳單上的車牌、地址等內容也會一起送出；使用免費額度時，Google 可能用來改進產品，也可能由人工檢視。'
+function askAI(){if(aiReady()&&store('ai')===null)store('ai',confirm('要用 AI 辨識圖片嗎？\n\n'+AI_NOTE+'\n\n按「取消」會改在手機上辨識。之後可到「愛車 › 圖片辨識設定」更改。')?1:0)}
+async function aiRead(q){
+ let im=await decodePhoto(q.file),k=Math.min(1,2000/Math.max(im.width,im.height)),cv=document.createElement('canvas'),g=cv.getContext('2d');cv.width=Math.round(im.width*k);cv.height=Math.round(im.height*k)
+ g.fillStyle='#fff';g.fillRect(0,0,cv.width,cv.height);g.drawImage(im,0,0,cv.width,cv.height)
+ let b=await new Promise(ok=>cv.toBlob(ok,'image/jpeg',.9)),e=$('#busyText');if(e&&q.on)e.textContent=q.label+' · AI 辨識中';else q.msg='AI 辨識中'
+ let o=await Promise.race([api('ai',{mime:'image/jpeg',image:await b64(b)}),new Promise((_,no)=>setTimeout(()=>no(Error('等候逾時')),75000))])
+ return SMART.cloud(o,{capacity:cap()})
+}
+function aiSection(){return '<section><b>AI 辨識</b><p class=note>'+AI_NOTE+'結果仍須您確認才會儲存。</p>'+(aiReady()?'<label class=ck><input type=checkbox '+(store('ai')===1?'checked':'')+' onchange="store(\'ai\',this.checked?1:0)">使用 AI 辨識圖片</label>':'<p class=warn>'+(!S.token?'登入 Google 同步後才能使用。':viewer()?'您的權限是只能看，不需要辨識圖片。':'後端還沒有設定 Gemini 金鑰。設定好後，回到首頁等右上角出現「已同步」，再打開這裡。')+'</p>')+'</section>'}
 function toDraft(res,files,base){
  let k=KIND.find(x=>x[0]===res.type);if(!k)return null
  let t=k[1],x
@@ -938,12 +949,16 @@ function toDraft(res,files,base){
  for(let n of ['from','to','place'])if(x[n]&&t<2&&res.state[n]!=='check'){let y=similar(n,x[n]);if(y){res.state[n]='check';res.why[n]='與常用地點「'+y+'」相近，請確認';res.near={...res.near,[n]:y}}else if(!known(n).includes(x[n])){res.state[n]='new';res.why[n]='第一次出現的地點'}}
  return x
 }
-function busy(msg){popup('<div class=row><h2>智慧匯入</h2>'+btn('取消','cancelRun()')+'</div><section class=scan><div class=run><i></i></div><b id=busyText>'+esc(msg)+'</b><p class=note>圖片在這支手機上辨識，不會上傳。第一次使用需下載約 6 MB 的辨識元件。</p></section>')}
+function busy(msg){popup('<div class=row><h2>智慧匯入</h2>'+btn('取消','cancelRun()')+'</div><section class=scan><div class=run><i></i></div><b id=busyText>'+esc(msg)+'</b><p class=note id=how></p></section>')
+ $('#how').textContent=(smart?.q.ai??aiOn())?'只有這張圖片會傳到您的 Google 後端，再交給 Gemini 辨識，不含其他紀錄。':'圖片在這支手機上辨識，不會上傳。第一次使用需下載約 6 MB 的辨識元件。'}
 function cancelRun(){if(queue.length&&!confirm('還有 '+queue.length+' 張未處理，確定全部放棄？'))return;runId++;queue=[];smart=null;box.close()}
 function job(q){return q.job=q.job||(async()=>{
  let files=[await fileObj(q.file)],res
+ let ai=q.ai??aiOn(),miss=''
+ if(ai)try{res=await aiRead(q);return {files,res}}catch(e){miss='AI 辨識失敗（'+e.message+'），以下是本機辨識的結果，請仔細核對。'}
  try{res=await SMART.image(q.file,{capacity:cap(),progress:m=>{q.msg=m;let e=$('#busyText');if(e&&q.on)e.textContent=q.label+' · '+m}})}
  catch(e){res={type:'unknown',f:{},state:{},why:{},raw:'',error:e.message}}
+ if(miss)res.note=miss
  return {files,res}})()}
 async function nextDraft(){
  let q=queue.shift(),id=runId;smart=null
@@ -960,7 +975,7 @@ function show(res,files,q){
  edit(x.t,null,x);decorate()
 }
 function kinds(sel){return '<div class=chips>'+KIND.map(([k,,n])=>'<button type=button class="'+(k===sel?'active':'')+'" onclick="setKind(\''+k+'\')">'+n+'</button>').join('')+'</div>'}
-function tools(){return '<div class=chips>'+'<button type=button onclick="again()">↻ 重新辨識</button><button type=button onclick="pasteUI()">貼上原況文字</button>'+(cloudCfg().url&&cloudCfg().on?'<button type=button onclick="viaCloud()">雲端辨識（上傳此圖）</button>':'')+'</div>'}
+function tools(){return '<div class=chips>'+'<button type=button onclick="again()">↻ 重新辨識</button><button type=button onclick="pasteUI()">貼上原況文字</button>'+(aiReady()?'<button type=button onclick="again('+!byAI()+')">'+(byAI()?'改用本機辨識':'改用 AI 辨識')+'</button>':'')+'</div>'}
 function unknownCard(){
  let {files,res}=smart
  popup('<div class=row><h2>這張圖片是哪一種？</h2>'+btn('關閉','discard()')+'</div><p class=warn>'+esc(res.error||'未能判斷圖片類型，請選擇後填寫。')+'</p><img class=thumb onclick="zoom(this)" src="'+url(files[0])+'">'+kinds('')+tools()+(res.raw?'<details><summary>辨識原文</summary><pre>'+esc(res.raw)+'</pre></details>':'')+'<div class="row foot">'+btn(queue.length?'跳過':'取消','closeEdit()')+'</div>')
@@ -971,10 +986,10 @@ function setKind(k){
  let r=SMART.text(res.raw||'',{capacity:cap(),type:k});for(let n in r.f)if(r.state[n]==='ok'){r.state[n]='check';r.why[n]='更改類型後重新解析，請核對'}
  show(r,files,q)
 }
-async function again(){
+async function again(ai){
  let {q,files}=smart;if(dirty()&&!confirm('重新辨識會清除已修改的內容，要繼續嗎？'))return
  let id=runId;if(!q.file)return alert('找不到原圖，請重新匯入')
- q.job=null;q.on=true;q.label='重新辨識';busy('重新辨識')
+ q.job=null;if(ai!=null)q.ai=ai;q.on=true;q.label='重新辨識';busy('重新辨識')
  try{let r=await job(q);if(id===runId){q.on=false;show(r.res,files,q)}}catch(e){if(id===runId){alert(e.message);show(smart.res,files,q)}}
 }
 function pasteUI(){
@@ -983,17 +998,6 @@ function pasteUI(){
 }
 async function readClip(){try{$('#live').value=await navigator.clipboard.readText()}catch{alert('無法讀取剪貼簿，請長按輸入框貼上')}}
 function useText(){let s=$('#live').value;if(!s.trim())return alert('請先貼上文字');let r=SMART.text(s,{capacity:cap()});if(r.type==='unknown')r.error='文字中找不到可辨識的內容，請選擇類型後填寫。';show(r,smart.files,smart.q)}
-async function viaCloud(){
- let c=cloudCfg(),{q,files}=smart,id=runId;if(dirty()&&!confirm('重新辨識會清除已修改的內容，要繼續嗎？'))return
- let keep=smart.res;busy('雲端辨識中');$('.scan .note').textContent='只會上傳這一張圖片到您自己的後端，不含其他用車紀錄。'
- try{
- let im=await decodePhoto(q.file),k=Math.min(1,1600/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=im.width*k;cv.height=im.height*k;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height)
- let b=await new Promise(ok=>cv.toBlob(ok,'image/jpeg',.88)),ctl=new AbortController,tm=setTimeout(()=>ctl.abort(),45000)
- let r=await fetch(c.url,{method:'POST',signal:ctl.signal,headers:{'content-type':'application/json',authorization:'Bearer '+(c.key||'')},body:JSON.stringify({mime:'image/jpeg',image:await b64(b)})}).finally(()=>clearTimeout(tm))
- let o=await r.json().catch(()=>({}));if(!r.ok)throw Error(o.error||'雲端服務錯誤 '+r.status)
- if(id===runId)show(SMART.cloud(o,{capacity:cap()}),files,q)
- }catch(e){if(id===runId){alert('雲端辨識失敗：'+(e.name==='AbortError'?'逾時':e.message)+'。可繼續手動修正。');show(keep,files,q)}}
-}
 function zoom(i){i.classList.toggle('full')}
 const shown=(k,v)=>{if(!has(v))return '—';let u=RL[k]?.[1];if(typeof u==='function')return u(+v);if(k==='kwh'&&draft.t===1)u='度';return String(v)+(u?' '+u:'')}
 function decorate(){
@@ -1012,13 +1016,14 @@ function decorate(){
  for(let el of [...fs.children])if(el!==d&&!el.querySelector('#syncOdo')&&!(el.matches('input[type=hidden]')))d.prepend(el)
  d.querySelector('summary').textContent='其他欄位（選填）';fs.prepend(recs)
  let c=res.checks||{},v=[c.energy&&x.t===0?'里程 × 平均能耗 = 耗電':'',c.speed?'里程 ÷ 時間 = 時速':'',c.energy&&x.t===1?'功率 × 時間 = 度數':'',c.time?'起訖時間 = 充電時長':'',c.money?'計費總額 = 發票金額':''].filter(Boolean)
- $('#photos').className='mini';$('#photos').insertAdjacentHTML('beforebegin','<p class="'+(n?'warn':'good')+'">'+(n?'有 '+n+' 欄需要確認，其餘已帶入。':'已帶入全部欄位，確認後即可儲存。')+'</p>'+kinds(res.type))
+ $('#photos').className='mini';$('#photos').insertAdjacentHTML('beforebegin','<p class="'+(n?'warn':'good')+'">'+(n?'有 '+n+' 欄需要確認，其餘已帶入。':'已帶入全部欄位，確認後即可儲存。')+'</p>'+(res.note?'<p class=warn>'+esc(res.note)+'</p>':byAI()?'<p class=note>由 AI 辨識，請核對後再儲存。</p>':'')+kinds(res.type))
  fs.insertAdjacentHTML('beforeend',(v.length?'<p class=note>已通過交叉檢查：'+v.join('、')+'</p>':'')+tools()+'<details><summary>辨識原文（'+esc(res.engine||'')+'）</summary><pre>'+esc(res.raw||'無')+'</pre></details>')
  let h=box.querySelector('h2');h.textContent=(x.t===6?'更新愛車里程':'確認'+types[x.t])+(queue.length?'（還有 '+queue.length+' 張）':'')
  let a=form.querySelector('#attach')?.closest('p');if(a)d.append(a)
  preview();initial=formState()
 }
 async function intake(fs,hint){
+ askAI()
  try{
  if(!fs.length)return
  queue=[];runId++
@@ -1038,10 +1043,9 @@ async function pasteImage(){
 }
 document.addEventListener('paste',e=>{if(box.open||e.target.matches?.('input,textarea'))return;let fs=[...(e.clipboardData?.files||[])].filter(f=>f.type.startsWith('image/'));if(fs.length){e.preventDefault();intake(fs)}})
 async function smartUI(){
- let c=cloudCfg(),p=await navigator.storage?.persisted?.().catch(()=>null)
- popup('<div class=row><h2>智慧匯入設定</h2>'+btn('關閉','box.close()')+'</div><section><b>本機辨識（預設）</b><p class=note>圖片留在這支手機。辨識元件第一次使用時從 jsDelivr 下載，之後由瀏覽器快取。</p></section><section><b>iPhone 原況文字（備援）</b><p class=note>捷徑：接收影像 → 從影像擷取文字 → 拷貝到剪貼板。匯入圖片後在確認卡片點「貼上原況文字」。</p></section><section><b>雲端 AI（選用，預設關閉）</b><p class=note>只在您點「雲端辨識」時上傳該張圖片到您自己的後端，再轉交 AI 服務商。不會自動上傳，也不含其他紀錄。服務商的保留規則見設定說明。</p><label>後端網址<input id=cu type=url placeholder="https://…/api/recognize" value="'+esc(c.url||'')+'"></label><label>存取密碼<input id=ck type=password autocomplete=off value="'+esc(c.key||'')+'"></label><label><input id=co type=checkbox '+(c.on?'checked':'')+'> 顯示雲端辨識按鈕</label>'+btn('儲存設定','saveCloud()','primary')+'</section><section><b>本機資料保存</b><p class=note>'+(p?'瀏覽器已同意長期保存本機資料。':'瀏覽器尚未承諾長期保存。建議加入主畫面使用，並定期完整備份。')+'</p>'+(p?'':btn('要求長期保存','keepData()'))+'</section>')
+ let p=await navigator.storage?.persisted?.().catch(()=>null)
+ popup('<div class=row><h2>智慧匯入設定</h2>'+btn('關閉','box.close()')+'</div>'+aiSection()+'<section><b>本機辨識（備援）</b><p class=note>圖片留在這支手機。辨識元件第一次使用時從 jsDelivr 下載，之後由瀏覽器快取。</p></section><section><b>iPhone 原況文字（備援）</b><p class=note>捷徑：接收影像 → 從影像擷取文字 → 拷貝到剪貼板。匯入圖片後在確認卡片點「貼上原況文字」。</p></section><section><b>本機資料保存</b><p class=note>'+(p?'瀏覽器已同意長期保存本機資料。':'瀏覽器尚未承諾長期保存。建議加入主畫面使用，並定期完整備份。')+'</p>'+(p?'':btn('要求長期保存','keepData()'))+'</section>')
 }
-function saveCloud(){let u=$('#cu').value.trim();if(u&&!/^https:\/\//.test(u))return alert('後端網址須為 https');localStorage.tll13cloud=JSON.stringify({url:u,key:$('#ck').value,on:$('#co').checked&&!!u});box.close()}
 async function keepData(){let ok=await navigator.storage?.persist?.().catch(()=>false);alert(ok?'已取得長期保存。':'瀏覽器未同意，請加入主畫面並定期備份。');smartUI()}
 const enc=new TextEncoder(),dec=new TextDecoder(),le=(v,n=4)=>Uint8Array.from({length:n},(_,i)=>v>>>(8*i)&255),two=v=>le(v,2)
 function crc(bytes){let c=-1;for(let b of bytes){c^=b;for(let i=0;i<8;i++)c=c>>>1^(c&1?0xedb88320:0)}return ~c>>>0}
@@ -1142,7 +1146,8 @@ async function snapshot(){
 }
 
 init().catch(e=>$('main').textContent='本機儲存無法開啟，請使用一般瀏覽器視窗。'+e)
-</script><details id=log hidden style="max-width:540px;margin:0 auto 120px"><summary>版本變更表</summary><table style="table-layout:fixed;width:100%;text-align:left;font-size:13px;overflow-wrap:anywhere"><thead><tr><th style="width:17%">項目</th><th style="width:32%">函式或設定</th><th>修改摘要</th></tr></thead><tbody><tr><td style="vertical-align:top;padding:6px 2px">V1.5</td><td style="vertical-align:top;padding:6px 2px">cloud.js、cal.js、render、hero</td><td style="vertical-align:top;padding:6px 2px">Google 試算表與雲端硬碟同步、家人帳號與多台車、點選式日曆。行車、充電、生活合併為「紀錄」，新增入口集中在「＋」。改為沉穩的車照與里程錶介面，可換成自己的車照。</td></tr>
+</script><details id=log hidden style="max-width:540px;margin:0 auto 120px"><summary>版本變更表</summary><table style="table-layout:fixed;width:100%;text-align:left;font-size:13px;overflow-wrap:anywhere"><thead><tr><th style="width:17%">項目</th><th style="width:32%">函式或設定</th><th>修改摘要</th></tr></thead><tbody><tr><td style="vertical-align:top;padding:6px 2px">V1.6</td><td style="vertical-align:top;padding:6px 2px">ai.js、Code.gs</td><td style="vertical-align:top;padding:6px 2px">AI 圖片辨識：圖片經您自己的 Google 後端交給 Gemini，金鑰不放在網頁。可隨時改用本機辨識，失敗時自動退回本機，所有結果仍須確認才儲存。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">V1.5</td><td style="vertical-align:top;padding:6px 2px">cloud.js、cal.js、render、hero</td><td style="vertical-align:top;padding:6px 2px">Google 試算表與雲端硬碟同步、家人帳號與多台車、點選式日曆。行車、充電、生活合併為「紀錄」，新增入口集中在「＋」。改為沉穩的車照與里程錶介面，可換成自己的車照。</td></tr>
 <tr><td style="vertical-align:top;padding:6px 2px">V1.4</td><td style="vertical-align:top;padding:6px 2px">hero、carArt、report、addUI</td><td style="vertical-align:top;padding:6px 2px">繪本風格畫面與小電車。新增統計分頁，首頁不再重複新增按鈕與統計數字。</td></tr>
 <tr><td style="vertical-align:top;padding:6px 2px">V1.3.1</td><td style="vertical-align:top;padding:6px 2px">pasteImage</td><td style="vertical-align:top;padding:6px 2px">首頁可直接貼上拷貝的圖片，不必先存到照片。支援從主畫面獨立開啟。</td></tr>
 <tr><td style="vertical-align:top;padding:6px 2px">V1.3-1</td><td style="vertical-align:top;padding:6px 2px">SMART、intake、nextDraft</td><td style="vertical-align:top;padding:6px 2px">本機繁體中文辨識，自動判斷行程、充電、費用、保養、里程。取代固定座標的 ocr 與 billLayout。</td></tr>
