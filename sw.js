@@ -1,5 +1,5 @@
 // 離線也能開啟：App 檔案優先取網路最新版，沒有網路時用上次的版本；辨識元件固定版本，存一次即可
-const C = 'tll-v6';
+const C = 'tll-v7';
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(['./', 'config.js', 'manifest.webmanifest', 'icon.png', 'car.jpg']))); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('tll-') && x !== C).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
