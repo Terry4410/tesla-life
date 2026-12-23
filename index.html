@@ -1,0 +1,1175 @@
+
+<!doctype html><html lang="zh-Hant"><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1, viewport-fit=cover"><title>我的電車生活</title><meta name="theme-color" content="#f1f3f1"><link rel=manifest href=manifest.webmanifest><link rel=apple-touch-icon href=icon.png><link rel=icon href=icon.png><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="電車生活">
+<style>
+*{box-sizing:border-box}body{--bg:#f2f5f8;--card:white;--ink:#122941;--dim:#607387;--line:#dbe4ec;--a:#007963;--soft:#def6ed;margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,"Microsoft JhengHei",sans-serif}body.dark{color-scheme:dark;--bg:#0c1521;--ink:#eff6ff;--dim:#a2b6cb;--line:#314359;--card:#162334;--a:#63e1ba;--soft:#183f40}header,nav,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header,nav,main{max-width:1100px;margin:auto;padding:14px 20px}header b{letter-spacing:1px;font-size:17px}header b i{background:#00b68f;color:#092c36;padding:5px 10px;border-radius:11px;margin-right:8px}nav{padding-block:4px;gap:4px}button,select,input,textarea,.pick{font:inherit;color:inherit;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:10px 13px;max-width:100%;min-width:0;min-height:44px}button,.pick{cursor:pointer;font-weight:600}button:hover,.active{background:var(--soft);color:var(--a);border-color:var(--a)}nav button{border:0;background:none;flex:1;color:var(--dim)}.primary{background:#007964;color:white;border-color:transparent}svg{width:21px;height:21px;vertical-align:middle;margin-right:6px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+main{padding-bottom:115px}h1,h2,h3,p{margin:10px 0}h1{font-size:26px}h2{font-size:18px;margin-top:20px}small,.muted,label{color:var(--dim);font-size:13px}label{display:block}input,textarea,select{color:var(--ink);width:100%;display:block;font-size:16px}input[type=checkbox]{display:inline;width:20px;min-height:20px;vertical-align:middle}.row>*:first-child{margin-right:auto}.row select,.row input{width:auto;flex:1}.grid,.quick,.fields{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr))}.fields{grid-template-columns:repeat(2,minmax(0,1fr))}.quick{grid-template-columns:repeat(6,1fr);margin:14px 0}.quick svg{color:var(--a)}section,article,details{background:var(--card);padding:16px;border-radius:18px;border:1px solid var(--line);margin:10px 0;overflow-wrap:anywhere}article{margin:0}strong{font-size:23px;display:block;letter-spacing:-.5px}.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 81% 105%,#288a8d,transparent 58%),linear-gradient(120deg,#0d1c34,#174659);padding:24px;color:white;border:none}.hero strong{font-size:42px}.hero small{color:#aff5db}.hero svg,.hero img{position:absolute;right:3%;width:45%;height:85%;top:8%;object-fit:contain;margin:0}.list{display:flex;width:100%;text-align:left;align-items:center;gap:10px;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:14px 2px;overflow-wrap:anywhere}.list span{flex:1}.list small{display:block;font-weight:400}.list svg{color:var(--a)}.list em{font-style:normal;text-align:right;font-size:14px;max-width:38%}dialog{background:var(--bg);color:inherit;border:0;border-radius:21px;width:min(680px,97vw);max-width:97vw;padding:18px;max-height:94vh;max-height:94dvh}dialog::backdrop{background:#081726aa}.wide{grid-column:1/-1}.foot{position:sticky;bottom:-18px;padding:12px 0;background:var(--bg)}img{max-width:100%;max-height:360px;border-radius:12px}summary{cursor:pointer;font-weight:bold}.warn{color:#bf5d29}.dark .warn{color:#ffbb8e}.bar{height:6px;background:var(--soft);border-radius:6px;margin:6px 0 14px}.bar div{height:100%;background:#12b690;border-radius:6px}#printout{display:none}
+@media(max-width:750px){header,main{padding-inline:12px}header{padding-bottom:2px}header b{font-size:15px}nav{position:fixed;bottom:0;left:0;right:0;background:var(--card);z-index:2;padding:7px 4px calc(7px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}nav button{padding:6px 0;font-size:12px}nav svg{display:block;margin:0 auto 3px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quick{grid-template-columns:repeat(3,1fr)}.grid,.fields,.quick{gap:8px}.quick button{padding:12px 3px}.hero{padding:16px}.hero strong{font-size:32px}.hero svg,.hero img{width:39%;right:2%}article{padding:12px}strong{font-size:20px}.row input[type=date]{max-width:48%}dialog{padding:12px}.foot{bottom:-12px}button{padding:9px}.row{gap:5px}}
+@media print{body>*{display:none!important}#printout{display:block!important;color:black;background:white;padding:12mm;font:11pt/1.6 "Microsoft JhengHei","PingFang TC",sans-serif}#printout p{break-inside:avoid;border-bottom:1px solid #ccc;overflow-wrap:anywhere}}
+body{--bg:#f5f5f1;--ink:#172d35;--line:#e1e5e2;--dim:#57696e;--a:#006c5f;--soft:#dcefe7}
+header,nav,main{max-width:570px;margin:auto}header{padding:calc(9px + env(safe-area-inset-top)) 17px 0}header b{font-size:19px;letter-spacing:-.5px}header button{border-radius:50%;width:44px;background:transparent}main{padding:8px 16px calc(118px + env(safe-area-inset-bottom))}
+nav{position:fixed;bottom:0;left:0;right:0;inset:auto 0 0;background:var(--card);padding:7px 6px calc(7px + env(safe-area-inset-bottom));z-index:4;border-top:1px solid var(--line);border-radius:20px 20px 0 0;box-shadow:0 -6px 24px #152d3510}
+nav button{padding:6px 0;font-size:12px}nav svg{display:block;margin:0 auto 4px;width:22px;height:22px}nav .active{background:var(--soft)}
+h1{font-size:23px;margin:8px 0}h2{margin:16px 0 8px;font-size:17px}
+.hero{background:linear-gradient(115deg,#122e39,#185254);padding:17px 18px;border-radius:22px;margin:6px 0 12px}
+.hero svg{width:43%;right:3%;top:2%;height:62%}.hero strong{font-size:31px}.hero small{color:#bcebdc}
+.metrics{display:flex;border-top:1px solid #ffffff40;padding-top:11px;margin-top:10px;gap:10px}.metrics>div{flex:1}.metrics b{display:block;font-size:16px}
+.twos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.twos>*{text-align:center;font-size:15px;padding:13px 4px;cursor:pointer;color:var(--ink)}.twos .primary{color:white}.twos svg{width:18px}
+.list{border:1px solid var(--line);border-radius:17px;margin:8px 0;padding:13px 12px;font-weight:600}.list svg{width:39px;height:39px;padding:9px;background:var(--soft);border-radius:13px;margin:0}.list small{margin-top:3px}.list em{font-weight:600}.list span{min-width:0}
+.fields{display:block}.fields label{margin:9px 0;color:var(--ink);font-size:14px;font-weight:500}.fields input,.fields select{margin-top:4px}.fields input[type=date],.fields input[type=time]{appearance:none;min-height:47px}body:focus-within #find:focus{scroll-margin-bottom:110px}
+dialog{width:min(540px,100%);max-width:100%;max-height:91vh;max-height:91dvh;border-radius:22px 22px 0 0;margin:auto auto 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom));overscroll-behavior:contain}
+.foot{bottom:-16px;padding-bottom:calc(12px + env(safe-area-inset-bottom))}.foot .primary{flex:1}summary{min-height:32px}details{padding:13px}#calc{font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0}.chips button{border-radius:24px;font-size:14px;padding:8px 12px;overflow-wrap:anywhere}
+.note{font-size:12px;color:var(--dim);margin:3px 0 8px}.sub{background:none;border:0;color:var(--a);padding:5px;font-size:14px}
+header small{font-size:12px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}article{padding:10px}article strong{font-size:17px}
+#links label{display:flex;gap:7px;align-items:center;min-height:44px}#links input{flex:none}.fields [hidden]{display:none!important}#photos img{max-height:26vh}.list img{width:52px;height:52px;object-fit:cover}.row select{max-width:132px}
+@media(max-width:360px){main{padding-inline:10px}.twos>*{font-size:14px}.metrics b{font-size:14px}.list{font-size:14px}header b{font-size:16px}}
+@media print{nav,header,main{display:none!important}}
+.rec{border-bottom:1px solid var(--line)}.rec>button{display:flex;width:100%;align-items:center;gap:10px;border:0;background:none;border-radius:0;padding:10px 2px;text-align:left}.rec span{color:var(--dim);font-weight:400;font-size:14px;flex:0 0 78px}.rec b{flex:1;font-size:16px;overflow-wrap:anywhere;min-width:0}.rec i{font-style:normal;font-size:12px;color:var(--a);flex:none}.rec small{display:block;padding:0 2px 8px;font-size:12px}.rec .in{padding:0 0 10px}.rec.check i,.rec.miss i,.rec.check small,.rec.miss small{color:#a8481a}.rec.infer i,.rec.new i{color:var(--dim)}.dark .rec.check i,.dark .rec.miss i,.dark .rec.check small,.dark .rec.miss small{color:#ffbb8e}.rec.check,.rec.miss{border-left:3px solid #d9803f;padding-left:9px}
+.good{color:var(--a);font-weight:600}.thumb{width:92px;height:92px;object-fit:cover;object-position:bottom;display:block}.thumb.full{width:100%;height:auto;max-height:none}pre{white-space:pre-wrap;font:13px/1.6 ui-monospace,monospace;overflow-wrap:anywhere}.scan{text-align:center;padding:34px 16px}.spin{width:34px;height:34px;border:3px solid var(--line);border-top-color:var(--a);border-radius:50%;margin:0 auto 16px;animation:sp 1s linear infinite}@keyframes sp{to{transform:rotate(1turn)}}@media(prefers-reduced-motion:reduce){.spin{animation-duration:4s}}
+#recs+*{margin-top:12px}.primary:hover{background:#00685a;color:#fff;border-color:transparent}.mini a,.mini a+button{display:none}.mini button{padding:4px;border-radius:14px}.mini br{display:none}[hidden]{display:none!important}
+/* ===== V1.5 旅行車日誌：賽車綠、象牙白、黃銅 ===== */
+body{--bg:#f1f3f1;--card:#fff;--ink:#17211d;--dim:#5a6761;--line:#d9dfdb;--a:#1b4d3b;--soft:#e2ebe6;--brass:#96672a;--bar:#2c6e55;--hi:#96672a;font-family:Barlow,"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;font-size:16px;line-height:1.5}
+body.dark{--bg:#0e1412;--card:#18201d;--ink:#e8ece9;--dim:#9daaa3;--line:#2b3732;--a:#8fc6ae;--soft:#22332c;--brass:#d2a365;--bar:#5f9f86;--hi:#d2a365}
+h1,h2,b,strong{font-weight:600}h1{font-size:23px;margin:6px 0}h2{font-size:17px;margin:24px 0 6px}header{padding-top:calc(10px + env(safe-area-inset-top))}header b{font-size:17px;letter-spacing:.3px}header button{border:0;color:var(--dim)}
+main{padding-bottom:calc(118px + env(safe-area-inset-bottom))}
+button,.pick,select,input,textarea{border-radius:10px;border-width:1px;font-size:16px}button,.pick{font-weight:600}button:hover{background:var(--soft);color:inherit;border-color:var(--line)}button:focus-visible,.pick:focus-within,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--brass);outline-offset:2px}dialog:focus{outline:none}
+.primary,.primary:hover{background:#1b4d3b;border-color:#1b4d3b;color:#fff}.primary:active{background:#143a2c}.dark .primary{background:#2c6e55;border-color:#2c6e55}.twos>*{border-radius:10px;padding:12px 6px;min-height:50px;font-size:16px}
+svg.ic{width:22px;height:22px;stroke-width:1.6}
+#cloud{width:auto;border-radius:20px;min-height:36px;padding:4px 10px;font-size:13px;font-weight:500;color:var(--dim);display:flex;align-items:center;gap:6px}#cloud i{width:8px;height:8px;border-radius:50%;background:#9aa6a0}#cloud.ok i{background:#2f8f68}#cloud.run i{background:var(--brass)}#cloud.warn i{background:#c2512c}#cloud.warn{color:#a8431f}.dark #cloud.warn{color:#ffb797}
+/* 首頁：車影與里程錶 */
+.hero{position:relative;background:linear-gradient(168deg,#1a3d31 0,#10271f 58%,#0b1a15);color:#eef2ef;border-radius:14px;padding:18px 18px 16px;margin:8px 0 12px;overflow:hidden;border:0}.hero small{color:#a9bdb3;font-size:13.5px}
+.hero svg.car{position:static;display:block;width:calc(100% + 16px);height:auto;margin:2px -8px 0;stroke:none;fill:none}
+.odo{display:flex;align-items:flex-end;gap:3px;margin:9px 0 0}.odo b{font-size:34px;line-height:1;font-weight:600;background:#0a1512;color:#f3f1e8;border-radius:4px;padding:7px 0 8px;width:31px;text-align:center;font-variant-numeric:tabular-nums;box-shadow:inset 0 0 0 1px #ffffff14}.odo b.d{background:#d9b57c;color:#17211d;margin-left:4px}.odo span{font-size:15px;color:#cbd8d1;margin:0 0 5px 7px}.odo.none{font-size:22px;font-weight:600;padding:8px 0}
+.metrics{border-top:1px solid var(--line);margin:14px 0 10px;padding-top:12px;gap:14px}.metrics small{font-size:13px;display:block}.metrics b{font-size:20px;line-height:1.3;font-weight:600}.metrics b i{font-style:normal;font-weight:500;font-size:13px;margin-left:3px;white-space:nowrap;opacity:.8}.hero .metrics{border-color:#ffffff24;margin:6px 0 0}
+.tip{margin:10px 0 0;color:#cbd8d1;font-size:14.5px;border-top:1px solid #ffffff24;padding-top:11px}.links{display:flex;gap:4px 18px;margin:8px 0 0}.sub,.sub:hover{border:0;background:none;color:var(--a);font-size:15px;padding:5px 0;font-weight:600}
+.wide1{display:block;width:100%;min-height:52px}
+/* 分類與清單 */
+.filter{display:flex;gap:6px;overflow-x:auto;margin:10px -16px 4px;padding:2px 16px 6px;scrollbar-width:none}.filter::-webkit-scrollbar{display:none}.filter button{flex:none;border-radius:18px;min-height:38px;padding:6px 15px;font-size:15px;background:none}.filter .active,.chips .active{background:var(--a);border-color:var(--a);color:#fff}.dark .filter .active,.dark .chips .active{color:#0e1412}
+.chips button{border-radius:18px;font-size:14.5px;font-weight:500}
+.list,.list:hover{border:0;border-bottom:1px solid var(--line);border-radius:0;margin:0;padding:12px 0;background:none;font-size:16px;color:var(--ink)}.list:active{background:var(--soft)}.list svg.ic{width:38px;height:38px;padding:8px;border-radius:8px;background:var(--soft);color:var(--a);flex:none}.list span{font-weight:600}.list small{font-size:13.5px;line-height:1.45;font-weight:400}.list em{font-size:15px;font-weight:600}.list img{width:48px;height:48px;border-radius:8px}
+section,details{border:1px solid var(--line);border-radius:12px;background:var(--card)}details{padding:12px 14px}
+/* 下方選單 */
+nav{border-radius:0;border-top:1px solid var(--line);box-shadow:none;background:var(--card);padding:0 6px calc(4px + env(safe-area-inset-bottom));flex-wrap:nowrap;gap:0;align-items:flex-start}nav button{border-radius:0;font-size:12.5px;font-weight:500;padding:9px 0 5px;min-width:0;border-top:2px solid transparent;color:var(--dim)}nav button:hover{background:none;color:var(--dim)}nav svg.ic{width:24px;height:24px;margin-bottom:3px}nav .active,nav .active:hover{background:none;color:var(--a);border-top-color:var(--a)}nav .plus{flex:0 0 66px;padding:7px 0 0}nav .plus span{display:grid;place-items:center;width:50px;height:46px;margin:auto;border-radius:12px;background:#1b4d3b;color:#fff}.dark nav .plus span{background:#2c6e55}nav .plus svg.ic{margin:0;width:26px;height:26px;stroke-width:2}
+dialog{background:var(--card);border-radius:16px 16px 0 0}.foot{background:var(--card)}.foot .primary{min-height:50px}
+.add{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:6px 0}.add button{display:flex;flex-direction:column;align-items:center;gap:7px;border:0;background:none;padding:13px 2px;font-size:14.5px;font-weight:500}.add svg.ic{width:26px;height:26px;margin:0;color:var(--a)}
+/* 確認卡片 */
+.rec{border-bottom:1px solid var(--line)}.rec b{font-size:16.5px;font-weight:600}.rec i{color:var(--dim)}.rec.ok i{color:var(--a)}.rec.check,.rec.miss{border-left:3px solid #c2512c}.good{font-weight:600}
+.scan{border:0;padding:26px 4px 12px}.scan .run{height:3px;background:var(--line);border-radius:2px;overflow:hidden;margin:0 auto 20px;max-width:260px}.scan .run i{display:block;height:100%;width:38%;background:var(--a);animation:run 1.15s ease-in-out infinite}@keyframes run{from{transform:translateX(-100%)}to{transform:translateX(265%)}}
+.empty{padding:26px 6px 8px;color:var(--dim)}.empty p{margin:0 0 14px;max-width:32em}
+/* 統計 */
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px;margin:12px 0 4px}.tile{padding:11px 0;border-bottom:1px solid var(--line);color:var(--dim);font-size:14px;display:flex;flex-direction:column}.tile b{font-size:25px;color:var(--ink);line-height:1.25;font-weight:600}.tile b i{font-style:normal;font-size:14px;font-weight:500;margin-left:3px;color:var(--dim)}
+.chart{padding:15px 15px 12px;margin:12px 0}.chart h2{margin:0;font-size:16px}.chart h2 svg{display:none}.chart output{display:block;color:var(--dim);font-size:14.5px;min-height:23px}.chart>svg{width:100%;height:auto;margin:6px 0 0;stroke:none;overflow:visible;touch-action:pan-y}.chart text{fill:var(--dim);font-size:12px;stroke:none}.chart .base{stroke:var(--dim);stroke-opacity:.5;stroke-width:1}.chart .grid{stroke:var(--line);stroke-width:1}.chart .hit{fill:transparent;cursor:pointer}.chart .mk{fill:var(--bar)}.chart g:focus{outline:none}.chart g:focus .mk,.chart g.on .mk{fill:var(--hi)}.chart .ln{fill:none;stroke:var(--bar);stroke-width:2;stroke-linejoin:round}.chart .dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.chart .dot.q{opacity:0}.chart g.on .dot,.chart g:focus .dot{opacity:1;fill:var(--hi)}
+.hb{margin:11px 0}.hb div:first-child{display:flex;justify-content:space-between;gap:12px;font-size:15px}.hb .data{overflow-wrap:anywhere;min-width:0}.hb em{font-style:normal;white-space:nowrap;color:var(--dim)}.hb .rail{height:8px;margin-top:5px}.hb .rail i{display:block;height:100%;min-width:3px;border-radius:0 4px 4px 0;background:var(--bar)}
+.all{width:100%;border-collapse:collapse;font-size:14.5px}.all td{padding:7px 0;border-bottom:1px solid var(--line)}.all td+td{text-align:right}
+/* 日曆 */
+input.dt{cursor:pointer;background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235a8a76' stroke-width='1.7'%3E%3Cpath d='M4 6H20V20H4ZM4 10H20M8 3.500V7.500M16 3.500V7.500'/%3E%3C/svg%3E") right 11px center/21px no-repeat;padding-right:40px}
+.cal{border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);padding:10px;margin:8px 0 12px;max-width:360px;flex-basis:100%;touch-action:manipulation}.cal button{border:0;background:none;padding:0;min-height:42px;font-weight:500;font-size:16px;border-radius:9px;color:inherit}.calh,.calf{display:flex;justify-content:space-between;align-items:center}.calh button{width:46px;font-size:20px}.calh .calt{width:auto;padding:0 12px;font-size:16px;font-weight:600}.calt i{font-style:normal;font-size:12px;color:var(--dim)}.calg{display:grid;grid-template-columns:repeat(7,1fr);text-align:center}.calg span{font-size:13px;color:var(--dim);padding:5px 0}.calg button{position:relative}.calm{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.cal .now{color:var(--brass);font-weight:700}.cal .mk:after{content:"";position:absolute;left:50%;bottom:5px;width:5px;height:5px;margin-left:-2.500px;border-radius:50%;background:var(--bar)}.cal .sel,.cal .sel:hover{background:#1b4d3b;color:#fff}.cal .sel:after{background:#fff}.calf{border-top:1px solid var(--line);margin-top:6px;padding-top:4px}.calf button{padding:0 12px;color:var(--a);font-weight:600}
+.range{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}.range .cal{grid-column:1/-1}.range label{font-size:13.5px}
+/* 登入與家人 */
+.login{max-width:400px;margin:0 auto;padding:4px 0 10px}main>.login{padding-top:12vh}.login h1{font-size:27px}.login form{margin:20px 0 0}.login .primary{width:100%;margin:14px 0 4px;min-height:50px}.login input{margin-top:5px}#lgcode{letter-spacing:.35em;font-size:22px}.me b{display:block;font-size:19px}.ck{display:flex!important;align-items:center;gap:9px;min-height:44px;color:var(--ink);font-size:16px}.ck input{flex:none}fieldset{border:0;padding:0;margin:14px 0 0}legend{color:var(--dim);font-size:13.5px;padding:0}dialog form>label{margin:11px 0}
+#toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translate(-50%,12px);background:#17211d;color:#fff;padding:10px 18px;border-radius:9px;font-size:15px;opacity:0;pointer-events:none;transition:.2s;z-index:9;max-width:88vw}#toast.on{opacity:1;transform:translate(-50%,0)}.dark #toast{background:#e8ece9;color:#17211d}
+.viewer .edit,.viewer .foot .primary,.viewer nav .plus{display:none!important}.gate nav{display:none}a{color:var(--a)}
+@media(max-width:360px){.odo b{width:27px;font-size:29px}.metrics b{font-size:17px}.add button{font-size:13.5px}}
+@media(prefers-reduced-motion:reduce){.scan .run i{animation-duration:3s}#toast{transition:none}}
+.list span{text-wrap:pretty}.row:has(>h2){align-items:flex-end}.row>h2+.sub{padding:0 0 6px}dialog .row:has(>h2){align-items:center}dialog .row>h2{margin:0}
+/* 首頁車照 */
+.hero{padding:0;background:#0b1a15}.hero .pic{position:relative;height:0;padding-bottom:74%;overflow:hidden}.hero .pic img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;object-position:50% 62%;border-radius:0;right:auto;top:0}.hero .pic:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,16,.86) 0,rgba(8,20,16,.55) 27%,rgba(8,20,16,0) 50%,rgba(8,20,16,0) 84%,#0b1a15 100%)}.hero .top{position:absolute;left:18px;right:18px;top:16px;z-index:1}.hero .top small{color:#dfe8e3}.hero .odo span{color:#eef2ef}.hero .metrics,.hero .tip{margin:0 18px;padding:10px 0 16px;border:0}
+.photo{position:relative;border-radius:12px;overflow:hidden;margin:10px 0 4px}.photo img{display:block;width:100%;height:200px;max-height:none;object-fit:cover;object-position:50% 62%;border-radius:0}.photo+.row{margin:0 0 8px}.photo+.row>*{flex:1;margin:0;text-align:center}.credit{font-size:12.5px;color:var(--dim)}
+/* 數字與英文字型：Barlow，Copyright 2017 The Barlow Project Authors，SIL Open Font License 1.1 */
+@font-face{font-family:Barlow;font-weight:400 500;font-display:swap;src:url(data:font/woff2;base64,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) format("woff2")}
+@font-face{font-family:Barlow;font-weight:600 700;font-display:swap;src:url(data:font/woff2;base64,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) format("woff2")}
+</style>
+<header class=row><b>我的電車生活</b><button id=cloud hidden onclick="accountUI()"></button><button aria-label="深淺色" onclick="toggleTheme()">◐</button></header><nav></nav><main>正在開啟本機資料…</main><dialog id=box></dialog><div id=printout></div><div id=toast role=status></div>
+<script src=config.js></script><script>
+'use strict'
+/* ===== V1.3 Smart Import：影像在手機本機辨識，不上傳 ===== */
+const SMART=(()=>{
+const CDN='https://cdn.jsdelivr.net/npm/',CJK='\u3400-\u9fff'
+let engine=null
+/* ---- 文字正規化：只處理空白與全形，不改寫內容 ---- */
+function norm(s){
+ s=String(s||'').replace(/[\uff01-\uff5e]/g,c=>String.fromCharCode(c.charCodeAt(0)-65248)).replace(/[\u3000\t]/g,' ')
+ for(let i=0;i<2;i++)s=s.replace(new RegExp('(['+CJK+'])\\s+(?=['+CJK+'0-9(])','g'),'$1').replace(new RegExp('([0-9)])\\s+(?=['+CJK+'])','g'),'$1')
+ return s.replace(/ {2,}/g,' ').trim()
+}
+const num=s=>{let v=Number(String(s).replace(/,/g,''));return Number.isFinite(v)?v:null}
+const pad=v=>String(v).padStart(2,'0')
+function isoDate(y,m,d){
+ y=+y;if(y<200)y+=1911
+ let s=y+'-'+pad(+m)+'-'+pad(+d),t=new Date(s)
+ return y>=2012&&y<2100&&Number.isFinite(+t)&&t.toISOString().slice(0,10)===s?s:null
+}
+const DATE=/(20\d\d|1[01]\d)\s*[.\/年-]\s*(\d{1,2})\s*[.\/月-]\s*(\d{1,2})(?!\d)/
+const DATES=new RegExp(DATE.source+'(?:\\s*日)?\\s*(?:([01]?\\d|2[0-3]):([0-5]\\d)(?::([0-5]\\d))?)?','g')
+function dateTimes(s){return [...s.matchAll(DATES)].map(m=>({date:isoDate(m[1],m[2],m[3]),time:m[4]!=null?pad(m[4])+':'+m[5]:null,sec:m[6]!=null})).filter(x=>x.date)}
+const lines=t=>String(t||'').split(/\r?\n/).map(norm).filter(Boolean)
+/* EVOASIS 充電報告：以多個版面用語共同判斷，不依賴單一標題 */
+const isEvo=s=>/evoasis/i.test(s)||[/充電報告/,/工作階段/,/起.{0,2}電量/,/結束電量/,/峰值功率/,/更多詳情/].filter(x=>x.test(s)).length>=3
+/* ---- 類型判斷 ---- */
+function classify(text){
+ let s=norm(text.replace(/\n/g,' '))
+ if(/dash[l1i]a/i.test(s)||/km\s*\/?\s*h/i.test(s)&&/wh\s*\/?\s*km/i.test(s))return 'trip'
+ if(isEvo(s)||/充電(度數|報告|總金額|費|金額|紀錄|明細|時間|站)|起始電量|超級充電|supercharg|EVOASIS|特急電/i.test(s)||/充電/.test(s)&&/kwh|度/i.test(s))return 'charge'
+ if(/工單|保養|維修|工資|零件|輪胎|服務中心|鈑金|煞車|濾網|雨刷/.test(s))return 'service'
+ if(/總里程|里程表|里程數|odometer|\bodo\b/i.test(s)&&/km|公里/i.test(s))return 'odo'
+ if(/發票|合計|總計|總額|停車|通行費|etag|洗車|保險|保費|收據|應繳|實付|NT\$|\$\s?\d|元/i.test(s))return 'expense'
+ return 'unknown'
+}
+/* ---- 各類文字解析：回傳 {欄位:值} ---- */
+function after(ls,re,val,skip=2){
+ if(val===MONEY)ls=ls.map(x=>DATE.test(x)?'':x)
+ for(let i=0;i<ls.length;i++){let m=ls[i].match(re);if(!m)continue
+ let rest=ls[i].slice(m.index+m[0].length),v=rest.match(val);if(v)return v
+ for(let k=1;k<=skip&&ls[i+k];k++){if(LABEL.test(ls[i+k]))break;v=ls[i+k].match(val);if(v)return v}}
+ return null
+}
+const LABEL=/^\W{0,3}(發票|開立|消.站|車牌|買受|開始|結束充|充電度|充電總|週.週|銷售|稅額|付款|電量|平均|峰值|總金額|工作階段|費率|合計|總計)/
+const MONEY=/(?:NT\$?|\$|＄)?\s*(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)\s*(?:元)?/
+function parseTrip(text){
+ let ls=lines(text),s=ls.join('\n'),f={},m
+ let dt=dateTimes(s)[0];if(dt)f.date=dt.date
+ if(m=s.match(/(\d+(?:\.\d+)?)\s*km(?!\s*\/?\s*h)/i))f.km=num(m[1])
+ if(m=s.match(/(\d{1,3})\s*%/))f.pct=num(m[1])
+ if(m=s.match(/(\d{1,2})\s*(?:h|hr|小時|時)\s*(\d{1,2})\s*(?:m|分)/i))f.min=+m[1]*60+ +m[2]
+ else if(m=s.match(/(\d{1,3})\s*(?:min|mn|分)/i))f.min=+m[1]
+ else if(m=s.match(/(?:^|\s)(\d{1,2})\s*(?:h|hr|小時)(?![a-z])/im))f.min=+m[1]*60
+ if(m=s.match(/(\d{1,3})\s*km\s*\/?\s*h/i))f.speed=num(m[1])
+ if(m=s.match(/(-?\d+(?:\.\d+)?)\s*kwh/i))f.kwh=num(m[1])
+ if(m=s.match(/(-?\d+(?:\.\d+)?)\s*w+h\s*\/?\s*km/i))f.wh=num(m[1])
+ let ad=ls.map(x=>x.replace(new RegExp('^[^'+CJK+'A-Za-z0-9]+'),'')).filter(x=>new RegExp('['+CJK+']{2}').test(x)&&!/分|小時|平均|里程|電量|時速|能耗|google/i.test(x))
+ if(ad.length>=2){f.from=ad[0];f.to=ad[1]}
+ return f
+}
+function parseCharge(text){
+ let ls=lines(text),s=ls.join('\n'),f={},inf={},m,sub=null
+ let te=/特急電/.test(s),ev=!te&&isEvo(s),tesla=/超級充電|supercharg|tesla/i.test(s)
+ if(te)f.vendor='全國特急電';else if(ev){f.vendor='EVOASIS';if(!/evoasis/i.test(s))inf.vendor='依版面判斷，圖上沒有業者名稱'}else if(tesla)f.vendor='特斯拉超充'
+ let KW='(\\d+(?:\\.\\d+)?)\\s*(?:度|kwh)'
+ if(m=after(ls,/充電度數|充電量|^電量|用電量|能量/,new RegExp('(\\d+(?:\\.\\d+)?)\\s*(?:度|kwh)','i'))||s.match(new RegExp(KW,'i')))f.kwh=num(m[1])
+ let all=dateTimes(s),st=after(ls,/開始(充電)?(時間)?/,DATES_ONE,1),en=after(ls,/結束(充電)?(時間)?/,DATES_ONE,1)
+ if(st&&st[4]){f.date=isoDate(st[1],st[2],st[3]);f.start=pad(st[4])+':'+st[5]}
+ if(en&&en[4])f.end=pad(en[4])+':'+en[5]
+ if(te&&!f.start){let c=all.filter(x=>x.time&&!x.sec);if(c.length>=2){f.date=c[0].date;f.start=c[0].time;f.end=c[1].time}}
+ if(ev){let i=ls.findIndex(x=>/^\W*工作階段/.test(x)),tail=(i<0?ls:ls.slice(i)).join('\n').replace(/[0Oo]{1,3}(?=\d:\d\d)/g,'0')
+ let c=[...tail.replace(new RegExp(DATE.source,'g'),' ').matchAll(/(?:^|[^\d:])([01]\d|2[0-3]):([0-5]\d)(?![\d:])/g)].map(x=>x[1]+':'+x[2])
+ if(c.length>=2){f.start=c[0];f.end=c[1]}
+ if(m=s.match(/(\d{1,3})\s*分鐘\s*(\d{1,2})\s*秒/)){f.min=+m[1];f.sec=+m[2]}
+ let p=[...s.matchAll(/(\d{1,3})\s*%/g)].map(x=>+x[1]).filter(x=>x<=100)
+ if(p.length>=2){f.s=p[0];f.e=p[1]}}
+ else{if(m=after(ls,/充電時長|充電時間|時長/,/(?:(\d{1,2})\s*(?:小時|時|h)\s*)?(\d{1,3})\s*(?:分|min)/i,1))f.min=(+m[1]||0)*60+ +m[2]
+ let a=after(ls,/(起始|開始)(電量|SOC)/i,/(\d{1,3})\s*%/),b=after(ls,/(結束|完成)(電量|SOC)/i,/(\d{1,3})\s*%/);if(a&&b){f.s=+a[1];f.e=+b[1]}}
+ if(!f.date&&all.length)f.date=all[0].date
+ if(!f.date&&(m=s.match(DATE)))f.date=isoDate(m[1],m[2],m[3])
+ if(m=after(ls,/充電總金額|總金額|應付金額/,MONEY))f.bill=num(m[1])
+ if(m=after(ls,/發.金額|發票金額/,/(\d[\d ,]*(?:\.\d+)?)/)){let v=num(m[1].trim().split(' ')[0]),j=num(m[1].replace(/ /g,'')),a=after(ls,/銷售額/,MONEY),b=after(ls,/稅額/,MONEY),t=a&&b?num(a[1])+num(b[1]):null
+ f.invoice=j!==v&&(j===t||f.bill!=null&&Math.abs(j-f.bill)<=1)?j:v;if(t&&f.invoice!==t&&f.bill!=null&&Math.abs(t-f.bill)<=1)sub=t}
+ if(!f.bill&&!f.invoice&&(m=after(ls,/合計|總計|總額|total/i,MONEY)))f.bill=num(m[1])
+ /* 標籤與數值分欄輸出時，以「銷售額＋稅額＝發票金額」與小數金額定位 */
+ if(te){let y=[...s.matchAll(/(?:^|[^\d.])(\d[\d,]*(?:\.\d+)?)\s*元/g)].map(x=>x[1]),n=y.filter(x=>!x.includes('.')).map(num),d=y.filter(x=>x.includes('.')).map(num);for(let i=0;i+2<n.length;i++)if(n[i]+n[i+1]===n[i+2]&&n[i+1]>0)f.invoice=n[i+2]
+ if((f.bill==null||!d.includes(f.bill))&&d.length)f.bill=d[d.length-1]
+ if(!f.place||!/全國|特急/.test(f.place)){let i=ls.findIndex(x=>/^\W*全國特急電.{2,}/.test(x)&&!/資訊/.test(x));if(i>=0){f.place=ls[i].slice(ls[i].indexOf('全國'));if(!/站$/.test(f.place)&&/^[\u3400-\u9fff]{1,4}站$/.test(ls[i+1]||''))f.place+=ls[i+1]}}}
+ let paid=f.invoice??f.bill;if(paid!=null){f.paid=paid;inf.paid=f.invoice!=null?'以發票金額帶入，若有折扣請改':'以總金額帶入，若有折扣請改'}
+ let i=ls.findIndex(x=>/消.站別|充電站名|站點|^地點/.test(x))
+ if(i>=0){let v=ls[i].replace(/^.*?(消.站別|充電站名稱?|站點|地點)[:\s。.]*/,'');for(let k=i+1;ls[k]&&!LABEL.test(ls[k])&&!/\d/.test(ls[k])&&k<i+3;k++)if(new RegExp('^['+CJK+']+$').test(ls[k]))v+=ls[k];if(v&&new RegExp('['+CJK+']{3}').test(v))f.place=v}
+ if(ev&&!f.place){let k=ls.findIndex(x=>/[路街道巷段].{0,8}號/.test(x)&&!/消/.test(x));if(k<1)k=ls.findIndex(x=>/更多詳情/.test(x))
+ for(k--;k>=0&&k<8;k--){let v=ls[k].replace(new RegExp('^[^'+CJK+']+'),'').replace(/(\s+\S{1,2})+$/,'').replace(new RegExp('[^'+CJK+'A-Za-z0-9()]+$'),'').replace(/\s+[a-z]$/i,'');if(new RegExp('^['+CJK+'][^\\n]{2,}').test(v)&&!/報告|更多|詳情|號$/.test(v)){f.place=v;break}}}
+ i=ls.findIndex(x=>/付款方式/.test(x))
+ if(i>=0){let v=ls[i].replace(/^.*?付款方式[:\s。.]*/,'');if(!v&&ls[i+1])v=ls[i+1],i++;if(ls[i+1]&&/^中信|^國泰|^玉山|^台新|^富邦|卡號/.test(ls[i+1]))v+=' '+ls[i+1]
+ let l4=v.match(/\*{2,}\s*(\d{4})/)||(!/\*/.test(v)?null:v.match(/(\d{4})\s*$/));v=l4?'信用卡末四碼 '+l4[1]:v.replace(/\(?卡號.*$/,'').replace(/[(\s]+$/,'');if(v&&v.length>1)f.method=v}
+ let kw=[...s.matchAll(/(\d+(?:\.\d+)?)\s*kw(?!h)/gi)].map(x=>+x[1]);let dur=f.min!=null?f.min+(f.sec||0)/60:mins(f.start,f.end),avg=f.kwh&&dur?f.kwh/dur*60:null,pk=Math.max(0,...kw,avg||0)
+ if(/\bDC\b|直流|快充|超級充電|supercharg/i.test(s))f.cat='DC';else if(/\bAC\b|交流電|交流充|慢充/i.test(s))f.cat='AC'
+ else if(pk>43){f.cat='DC';inf.cat='充電功率約 '+Math.round(pk)+' kW，超過 AC 上限'}
+ return {f,inf,kw,sub}
+}
+const DATES_ONE=new RegExp(DATE.source+'(?:\\s*日)?\\s*(?:([01]?\\d|2[0-3]):([0-5]\\d))?')
+const mins=(a,b)=>{if(!a||!b)return null;let v=(+b.slice(0,2)*60+ +b.slice(3))-(+a.slice(0,2)*60+ +a.slice(3));return v<0?v+1440:v}
+const VENDOR=/公司|中心|車業|輪胎|汽車|商行|企業|停車場|保險|產險|洗車|門市|加油站|有限|Tesla|特斯拉|遠通/i
+function vendorOf(ls){let l=ls.find(x=>/(店名|商家|特約商店|服務廠|廠商|保險公司|賣方)/.test(x)&&/[:：]/.test(x));if(l)return l.replace(/^.*?[:：]\s*/,'');l=ls.slice(0,8).find(x=>VENDOR.test(x)&&x.length<=30&&!/[:：]|日期|電話|地址/.test(x));return l||null}
+function amountOf(ls){let m;for(let re of [/實付|實收|應付|應繳/,/發票金額|總金額|合計|總計|總額|應收/,/保險費|保費|停車費|通行費|費用|金額|小計/,/total/i])if((m=after(ls,re,MONEY))&&num(m[1])>0)return num(m[1]);m=[...ls.join('\n').matchAll(/(?:NT\$?|\$)\s*(\d[\d,]*(?:\.\d+)?)|(\d[\d,]*(?:\.\d+)?)\s*元/g)];return m.length===1?num(m[0][1]||m[0][2]):null}
+function parseExpense(text){
+ let ls=lines(text),s=ls.join('\n'),f={},inf={},d=dateTimes(s)[0];if(d)f.date=d.date
+ let a=amountOf(ls);if(a!=null)f.amount=a
+ let c=[['ETC',/etag|etc|通行費|遠通/i],['停車費',/停車/],['保險',/保險|保費|產險/],['洗車',/洗車|美容|鍍膜/],['車宿',/營地|露營/],['配件',/配件|腳踏墊|行車記錄/]].find(x=>x[1].test(s))
+ if(c){f.cat=c[0];inf.cat='依圖中關鍵字判斷'}
+ let v=vendorOf(ls);if(v)f.vendor=v
+ return {f,inf}
+}
+function parseService(text){
+ let ls=lines(text),s=ls.join('\n'),f={},inf={},d=dateTimes(s)[0],m;if(d)f.date=d.date
+ if(m=after(ls,/里程/,/(\d{1,3}(?:,\d{3})+|\d{2,6})\s*(?:km|公里)?/i))f.odo=num(m[1])
+ let a=amountOf(ls);if(a!=null)f.amount=a
+ let v=vendorOf(ls),body=ls.filter(x=>!v||!x.includes(v)).join('\n')
+ let c=[['輪胎對調',/對調|調胎|換位/],['輪胎更換',/換胎|輪胎更換|更換輪胎|輪胎/],['HEPA濾網',/hepa/i],['空調濾網',/空調濾|冷氣濾|濾網/],['煞車系統',/煞車/],['雨刷',/雨刷/],['低壓電池',/低壓電|12V|電瓶/i],['高壓電池',/高壓電/],['車身維修',/鈑金|烤漆|車身/]].find(x=>x[1].test(body))
+ if(c){f.title=c[0];f.cat=c[0];inf.title='依工單關鍵字判斷'}
+ if(v)f.vendor=v
+ return {f,inf}
+}
+function parseOdo(text){let s=lines(text).join('\n'),f={},d=dateTimes(s)[0],v=[...s.replace(DATES,' ').matchAll(/(\d{1,3}(?:,\d{3})+|\d{1,6})(?:\.\d)?\s*(?:km|公里)/gi)].map(x=>num(x[1]));if(d)f.odoDate=d.date;if(v.length)f.odo=Math.max(...v);return {f,inf:{}}}
+/* ---- 物理關係檢查：用圖上顯示值的捨入區間互相驗證 ---- */
+function checkTrip(f,cap){
+ let c={},ok=v=>v!=null&&Number.isFinite(v)
+ if(ok(f.km)&&ok(f.kwh)&&ok(f.wh)&&f.km>0.1){let lo=(f.kwh-.051)*1000/(f.km+(f.kwh>.05?.051:-.051)),hi=(f.kwh+.051)*1000/(f.km-.051);c.energy=f.wh+1>=lo&&f.wh-1<=hi}
+ if(ok(f.km)&&ok(f.min)&&ok(f.speed)&&f.min>0){let lo=(f.km-.051)*60/(f.min+1),hi=(f.km+.051)*60/Math.max(.5,f.min-.5);c.speed=f.speed+1>=lo&&f.speed-1<=hi}
+ if(ok(f.pct)&&ok(f.kwh)&&f.kwh>0){let lo=f.kwh/((f.pct+1.1)/100),hi=f.pct>1?f.kwh/((f.pct-1.1)/100):1e9;c.pct=cap>0?lo<=cap*1.12&&hi>=cap*.85:lo<=125&&hi>=45}
+ return c
+}
+function checkCharge(f,kw){
+ let c={},d=f.min!=null?f.min+(f.sec||0)/60:null,span=mins(f.start,f.end)
+ if(d&&f.kwh&&kw&&kw.length){c.energy=kw.some(p=>Math.abs(p*d/60-f.kwh)<=Math.max(.06,f.kwh*.004))}
+ if(d&&span!=null)c.time=Math.abs(span-d)<=1.1
+ if(f.invoice!=null&&f.bill!=null)c.money=Math.abs(f.invoice-f.bill)<=1
+ let p=f.kwh&&(f.bill??f.invoice)!=null?(f.bill??f.invoice)/f.kwh:null;if(p!=null)c.price=p>=1&&p<=25
+ if(f.s!=null&&f.e!=null){c.soc=f.e>=f.s;if(f.kwh&&f.e-f.s>=5){let g=f.e-f.s;c.pack=f.kwh/((g+1)/100)<=130&&f.kwh/((g-1)/100)>=45}}
+ return c
+}
+/* ---- 影像處理 ---- */
+async function bitmap(file){
+ let im=new Image(),u=URL.createObjectURL(file)
+ try{await new Promise((ok,no)=>{im.onload=ok;im.onerror=()=>no(Error('無法讀取照片，請改選 JPEG、PNG 或 WebP'));im.src=u})}finally{setTimeout(()=>URL.revokeObjectURL(u),5000)}
+ return im
+}
+function canvas(w,h){let c=document.createElement('canvas');c.width=Math.max(1,Math.round(w));c.height=Math.max(1,Math.round(h));let g=c.getContext('2d',{willReadFrequently:true});g.imageSmoothingQuality='high';return [c,g]}
+/* 以墨色與背景對比建立字跡圖，深色與淺色主題都轉成白底黑字；彩色路線與圖示排除 */
+function inkMap(im){
+ let W=1080,H=Math.round(im.height*1080/im.width),[c,g]=canvas(W,H);g.drawImage(im,0,0,W,H)
+ let p=g.getImageData(0,0,W,H).data,n=W*H,L=new Uint8Array(n),S=new Uint8Array(n),hist=new Uint32Array(256),half=n>>1
+ for(let i=0,j=0;i<n;i++,j+=4){let r=p[j],a=p[j+1],b=p[j+2],mx=Math.max(r,a,b),mn=Math.min(r,a,b);L[i]=(r*77+a*150+b*29)>>8;S[i]=mx-mn>70?1:0;if(i>half)hist[L[i]]++}
+ let q=t=>{let s=0,T=(n-half)*t;for(let v=0;v<256;v++){s+=hist[v];if(s>=T)return v}return 255}
+ let bg=q(.5),dark=bg<118,ext=dark?q(.998):q(.002),span=Math.max(30,Math.abs(ext-bg)),I=new Uint8Array(n)
+ for(let i=0;i<n;i++){let v=dark?L[i]-bg:bg-L[i];I[i]=S[i]?0:Math.max(0,Math.min(255,Math.round(v*255/span)))}
+ return {W,H,I,S,dark}
+}
+function comps(m,th,y0,y1){
+ let {W,I}=m,seen=new Uint8Array(W*(y1-y0)),out=[],st=[]
+ for(let y=y0;y<y1;y++)for(let x=0;x<W;x++){let k=(y-y0)*W+x;if(seen[k]||I[y*W+x]<th)continue
+ let a=x,b=x,t=y,d=y,n=0;seen[k]=1;st.push(k)
+ while(st.length){let q=st.pop(),qx=q%W,qy=(q/W|0)+y0;n++;if(qx<a)a=qx;if(qx>b)b=qx;if(qy<t)t=qy;if(qy>d)d=qy
+ for(let dy=-1;dy<2;dy++)for(let dx=-1;dx<2;dx++){let nx=qx+dx,ny=qy+dy;if(nx<0||nx>=W||ny<y0||ny>=y1)continue;let r=(ny-y0)*W+nx;if(!seen[r]&&I[ny*W+nx]>=th){seen[r]=1;st.push(r)}}}
+ if(n>=6)out.push({x0:a,x1:b+1,y0:t,y1:d+1,w:b+1-a,h:d+1-t,n})}
+ return out
+}
+function crop(m,b,scale,th,pad=14){
+ let w=b.x1-b.x0,h=b.y1-b.y0,[c,g]=canvas(w,h),o=g.createImageData(w,h)
+ for(let y=0;y<h;y++)for(let x=0;x<w;x++){let v=m.I[(y+b.y0)*m.W+x+b.x0],k=(y*w+x)*4;v=v<=th?0:Math.min(255,(v-th)*255/(215-th));o.data[k]=o.data[k+1]=o.data[k+2]=255-v;o.data[k+3]=255}
+ g.putImageData(o,0,0);let [c2,g2]=canvas(w*scale+pad*2,h*scale+pad*2);g2.fillStyle='#fff';g2.fillRect(0,0,c2.width,c2.height);g2.drawImage(c,pad,pad,w*scale,h*scale);return c2
+}
+/* ---- Tesseract（首次約需下載 5 MB，之後由瀏覽器快取） ---- */
+async function load(progress){
+ if(engine)return engine
+ engine=(async()=>{
+ if(!window.Tesseract)await new Promise((ok,no)=>{let s=document.createElement('script');s.src=CDN+'tesseract.js@7.0.0/dist/tesseract.min.js';s.integrity='sha384-2BQ3U3OdKOb0Uczxqr41I9UvZkzr4V9Hv8uSzMMZAlmhsFClvdZX5wi5fDCzG+tM';s.crossOrigin='anonymous';s.onload=ok;s.onerror=()=>no(Error('辨識元件無法下載，請確認網路後再試'));document.head.append(s)})
+ let w=await Tesseract.createWorker('chi_tra',1,{workerPath:CDN+'tesseract.js@7.0.0/dist/worker.min.js',corePath:CDN+'tesseract.js-core@7.0.0',langPath:CDN+'@tesseract.js-data/chi_tra@1.0.0/4.0.0_best_int',logger:m=>progress&&/load/.test(m.status)&&progress('下載辨識元件 '+Math.round(m.progress*100)+'%')})
+ return w})()
+ engine.catch(()=>{engine=null})
+ return engine
+}
+async function read(w,img,psm,white='',out){
+ await w.setParameters({tessedit_pageseg_mode:psm,tessedit_char_whitelist:white,user_defined_dpi:'300'})
+ let r=await w.recognize(img,{},out||{text:true});return out?r.data:r.data.text
+}
+async function digits(w,m,box){ /* 同一數字以兩種尺寸各讀一次 */
+ let h=box.y1-box.y0,res=[];for(let [t,psm] of [[44,'7'],[64,'8']]){let s=(await read(w,crop(m,box,t/h,110,18),psm,'0123456789.')).replace(/\s/g,'').replace(/^\.+|\.+$/g,'');res.push(/^\d+(\.\d+)?$/.test(s)?s:null)}
+ return res
+}
+async function dashla(w,im){
+ let m=inkMap(im),f={},alt={},half=Math.round(m.H*.5),cs=comps(m,170,half,m.H).filter(c=>c.h<m.H*.12&&c.w<m.W*.2)
+ let solid=cs.filter(c=>c.h>m.H*.045&&c.w<c.h*1.15&&c.w>c.h*.15);if(!solid.length)return {f,alt}
+ let hm=Math.max(...solid.map(c=>c.h)),big=solid.filter(c=>c.h>hm*.8),by0=Math.min(...big.map(c=>c.y0)),by1=Math.max(...big.map(c=>c.y1))
+ let row=(a,b)=>cs.filter(c=>c.y0>=a-3&&c.y1<=b+3).sort((x,y)=>x.x0-y.x0)
+ let clusters=(r,gap)=>{let o=[];for(let c of r){let l=o[o.length-1];if(l&&c.x0-l.x1<gap){l.x1=Math.max(l.x1,c.x1);l.y0=Math.min(l.y0,c.y0);l.y1=Math.max(l.y1,c.y1);l.hm=Math.max(l.hm,c.h)}else o.push({x0:c.x0,x1:c.x1,y0:c.y0,y1:c.y1,hm:c.h})}return o}
+ let bg=clusters(row(by0,by1),hm*.24).filter(c=>c.hm>hm*.8)
+ let kr=bg[0]&&await digits(w,m,bg[0]),pr=bg[1]&&await digits(w,m,bg[1])
+ if(kr)alt.km=kr;if(pr)alt.pct=pr.map(v=>v&&+v<=100?v:null)
+ /* 日期：上方區域去除地圖後單獨讀取 */
+ {let t=await read(w,crop(m,{x0:Math.round(m.W*.17),x1:Math.round(m.W*.62),y0:Math.round(m.H*.04),y1:Math.round(m.H*.17)},1.6,70),'6'),x=dateTimes(norm(t))[0];if(x)alt.date=x.date;alt.dateText=norm(t)}
+ /* 數據列：大數字下方第一列 */
+ let below=cs.filter(c=>c.y0>by1&&c.y0<by1+hm*1.1&&c.h>hm*.18&&c.h<hm*.6&&c.w<c.h*1.2)
+ if(below.length){let sy0=Math.min(...below.map(c=>c.y0)),sh=Math.max(...below.filter(c=>c.y0<sy0+hm*.25).map(c=>c.h)),sr=row(sy0,sy0+sh+4),cl=clusters(sr,sh*.3).filter(c=>c.hm>sh*.75)
+ let rd=[];for(let c of cl)rd.push(await digits(w,m,c))
+ if(rd.length===5){let mk=k=>rd[0][k]!=null&&rd[1][k]!=null&&+rd[1][k]<60?String(+rd[0][k]*60+ +rd[1][k]):null;alt.min=[mk(0),mk(1)];rd.splice(0,2)}
+ else if(rd.length===4){alt.min=rd[0];alt.h=1;rd.splice(0,1)}
+ if(rd.length===3){alt.speed=rd[0];alt.kwh=rd[1];alt.wh=rd[2]}
+ }
+ /* 地址列：大數字上方兩列，去除左側圓點與圖示欄 */
+ let up=comps(m,150,Math.max(half,by0-Math.round(hm*3.2)),by0-4).filter(c=>c.h<hm*.75&&c.h>4),rows=[]
+ for(let c of up.slice().sort((a,b)=>b.h-a.h)){let cy=(c.y0+c.y1)/2,r=rows.find(r=>cy>r.y0-2&&cy<r.y1+2);if(r){r.cs.push(c);r.y0=Math.min(r.y0,c.y0);r.y1=Math.max(r.y1,c.y1)}else rows.push({y0:c.y0,y1:c.y1,cs:[c]})}
+ rows=rows.filter(r=>r.y1-r.y0>hm*.28&&r.y1-r.y0<hm*.8&&r.cs.length>1).sort((a,b)=>a.y0-b.y0).slice(-2)
+ let left=0
+ for(let r of rows){let h=r.y1-r.y0,s=r.cs.sort((a,b)=>a.x0-b.x0),dot=s.find((c,i)=>i<3&&c.h<h*.6&&c.w/c.h>.8&&c.w/c.h<1.25&&c.n>c.w*c.h*.68&&c.x0<m.W*.15&&!s.some(o=>o!==c&&o.x0<=c.x0+2&&o.x1>=c.x1-2));if(dot){let nx=s.find(c=>c.x0>=dot.x1);if(nx&&nx.x0>left)left=nx.x0}}
+ for(let [i,r] of rows.entries()){let s=r.cs.filter(c=>c.x0>=left-8),h=r.y1-r.y0;if(!s.length)continue
+ let end=s[0].x1,keep=[];for(let c of s){if(c.x0-end>h*1.1)break;keep.push(c);end=Math.max(end,c.x1)}
+ let b={x0:Math.max(0,keep[0].x0-2),x1:Math.min(m.W,end+2),y0:Math.max(0,r.y0-2),y1:r.y1+2},rr=[]
+ for(let t of [48,38])rr.push(clean(await read(w,crop(m,b,t/h,60,16),'7')))
+ alt[rows.length===1?'from':i?'to':'from']=rr}
+ return {f,alt}
+}
+const clean=s=>norm(s).replace(new RegExp('^[^'+CJK+'A-Za-z0-9]+|[^'+CJK+'A-Za-z0-9)]+$','g'),'')
+/* 從實際讀到的候選值中挑出能通過物理檢查的組合；不產生沒讀到的數字 */
+function settle(alt,base,cap){
+ let keys=['km','kwh','wh','min','speed','pct'],opt={},f={},state={},why={}
+ for(let k of keys){let v=[...(alt[k]||[]).map(x=>x==null?null:+x),base[k]].filter(x=>x!=null&&Number.isFinite(x));if(alt.h&&k==='min')v.push(...(alt.min||[]).filter(Boolean).filter(x=>+x<24).map(x=>+x*60));opt[k]=[...new Set(v)]}
+ let best=null,pick=(a,fn)=>{for(let x of a)if(fn(x))return x}
+ for(let km of opt.km.length?opt.km:[null])for(let kwh of opt.kwh.length?opt.kwh:[null])for(let wh of opt.wh.length?opt.wh:[null])for(let min of opt.min.length?opt.min:[null])for(let speed of opt.speed.length?opt.speed:[null]){let t={km,kwh,wh,min,speed},c=checkTrip(t),sc=(c.energy?2:0)+(c.speed?2:0);if(!best||sc>best.sc)best={sc,t,c}}
+ Object.assign(f,best.t);let c=best.c
+ let agree=k=>{let a=(alt[k]||[]);return a.length===2&&a[0]!=null&&+a[0]===+a[1]}
+ f.pct=pick(opt.pct,p=>checkTrip({...f,pct:p},cap).pct)??opt.pct[0]??null;c=checkTrip(f,cap)
+ for(let k of keys)if(f[k]!=null){let grp=k==='pct'?c.pct:k==='kwh'||k==='wh'?c.energy:k==='min'||k==='speed'?c.speed:c.energy||c.speed
+ state[k]=k==='pct'?(agree(k)&&grp!==false?'ok':'check'):grp||grp===undefined&&agree(k)?'ok':'check'
+ if(state[k]==='check')why[k]=k==='pct'?'與耗電度數不相符或讀數不一致':k==='min'||k==='speed'?'里程、時間、時速互相不符':'里程、耗電、平均能耗互相不符'}
+ for(let k of keys)if(f[k]==null)delete f[k]
+ return {f,state,why,checks:c}
+}
+const CORE={trip:['date','from','to','km','min','speed','pct','kwh','wh'],charge:['date','vendor','place','kwh','paid'],expense:['date','cat','amount'],service:['date','title','amount'],odo:['odo'],unknown:[]}
+const RARE=/[靂瀆]/
+function finish(type,f,state,why,raw,extra){
+ for(let k of ['from','to','place'])if(RARE.test(f[k]||'')&&state[k]!=='check'){state[k]='check';why[k]='含少見字，請核對（例如「壢」易被讀成「靂」）'}
+ for(let k of CORE[type]||[])if(f[k]==null){state[k]='miss';why[k]='圖上未能讀出'}
+ for(let k in f)if(f[k]!=null&&!state[k])state[k]='ok'
+ return {type,f,state,why,raw,...extra}
+}
+function weekday(f,s,state,why){let m=s.match(/(20\d\d)[.\/-]\d+[.\/-]\d+\s*(Sun|Mon|Tue|Wed|Thu|Fri|Sat)/i);if(f.date&&m){let ok=['sun','mon','tue','wed','thu','fri','sat'][new Date(f.date).getUTCDay()]===m[2].toLowerCase();if(!ok){state.date='check';why.date='日期與星期不符'}}}
+/* ---- 入口 ---- */
+let chain=Promise.resolve()
+function image(file,o){let p=chain.then(()=>recognize(file,o||{}));chain=p.catch(()=>{});return p}
+async function recognize(file,{progress,capacity}){
+ let im=await bitmap(file),t0=performance.now(),w=await load(progress),tl=performance.now();progress&&progress('辨識文字')
+ let sc=Math.min(1.35,1500/im.width,3200/im.height);if(im.width<700)sc=Math.min(2,1300/im.width);let [c,g]=canvas(im.width*sc,im.height*sc);g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(im,0,0,c.width,c.height)
+ let a=await read(w,c,'6'),type=classify(a),b=''
+ if(type==='trip'||type==='unknown'){b=await read(w,c,'11');if(type==='unknown')type=classify(a+'\n'+b)}
+ let raw=lines(a).join('\n'),ms=()=>({ms:Math.round(performance.now()-tl),loadMs:Math.round(tl-t0),engine:'本機 OCR'})
+ if(type==='trip'){
+ let p1=parseTrip(a),p2=parseTrip(b),d=await dashla(w,im),base={...p2,...p1};for(let k of ['km','pct','min','speed','kwh','wh'])if(!d.alt[k]&&p1[k]==null&&p2[k]!=null)base[k]=p2[k]
+ let s=settle(d.alt,base,capacity),f=s.f,st=s.state,why=s.why
+ let dt=p1.date||p2.date||d.alt.date;if(dt){f.date=dt;{let q=[p1.date,p2.date,d.alt.date].filter(Boolean),n=q.filter(x=>x===dt).length;if(new Set(q).size>1){let b2=q.find((x,i)=>q.indexOf(x)!==i);if(b2)f.date=b2}if(new Set(q).size>1&&n<2&&!q.find((x,i)=>q.indexOf(x)!==i)){st.date='check';why.date='多次讀取結果不同'}}}weekday(f,norm([a,b,d.alt.dateText].find(x=>/20\d\d.{6,8}\s*[A-Z][a-z]{2}/.test(norm(x||'')))||''),st,why)
+ for(let k of ['from','to']){let v=(d.alt[k]||[]).filter(Boolean),o=[p1[k],p2[k]].filter(Boolean);if(v.length){f[k]=v[0];if(!(v[1]===v[0]||o.some(x=>x.endsWith(v[0])))){st[k]='check';why[k]='兩次讀取結果不同：'+[...new Set([...v,...o])].slice(1,3).join('／')}}else if(o.length){f[k]=o[0];st[k]='check';why[k]='僅讀到一次'}}
+ raw=[f.date?norm(a).match(/20\d\d[^\n]*/)?.[0]:'',f.from,f.to].filter(Boolean).join('\n')+'\n'+raw
+ return finish('trip',f,st,why,raw,{checks:s.checks,...ms()})}
+ if(type==='charge'){
+ let R=[parseCharge(a),parseCharge(await read(w,c,'3'))],v=vote(R)
+ if(Object.keys(v.st).length||CORE.charge.some(k=>v.f[k]==null)){R.push(parseCharge(await read(w,c,'11')));v=vote(R)}
+ let f=v.f,st=v.st,why=v.why,inf=Object.assign({},...R.map(x=>x.inf)),sub=R.map(x=>x.sub).find(x=>x!=null)
+ if(sub!=null&&!(f.bill!=null&&f.invoice!=null&&Math.abs(f.bill-f.invoice)<=1)){f.invoice=f.paid=sub;st.invoice=st.paid='check';why.invoice=why.paid='發票金額讀取不清，以圖上銷售額加稅額代入'}
+ if(isEvo(norm(a))){let p=await percents(w,c);if(p)for(let [i,k] of ['s','e'].entries())if(p[i]!=null){f[k]=p[i];delete st[k];delete why[k]}else if(f[k]!=null){st[k]='check';why[k]='百分比讀取不清'}}
+ let kw=[...new Set(R.flatMap(x=>x.kw))],ck=checkCharge(f,kw)
+ if(ck.energy&&st.kwh)delete st.kwh,delete why.kwh
+ if(ck.time)for(let k of ['start','end','min','sec'])if(st[k])delete st[k],delete why[k]
+ if(ck.money)for(let k of ['bill','invoice'])if(st[k])delete st[k],delete why[k]
+ if(ck.energy===false){st.kwh='check';why.kwh='度數與功率、時間不符'}
+ if(ck.time===false){st.start=st.end='check';why.start=why.end='起訖時間與充電時長不符'}
+ if(ck.money===false){st.bill=st.invoice='check';why.bill=why.invoice='計費總額與發票金額差距過大'}
+ if(ck.price===false){st.paid='check';why.paid='每度單價不合理'}
+ if(ck.soc===false||ck.pack===false){st.s=st.e='check';why.s=why.e=ck.soc===false?'結束電量低於開始電量':'電量變化與充電度數不相稱'}
+ for(let k in inf)if(f[k]!=null&&st[k]!=='check'){st[k]='infer';why[k]=inf[k]}
+ return finish('charge',f,st,why,raw,{checks:ck,...ms()})}
+ if(type==='unknown')return finish('unknown',{},{},{},raw,ms())
+ let P={expense:parseExpense,service:parseService,odo:parseOdo}[type],R=[P(a),P(await read(w,c,type==='odo'?'11':'3'))],v=vote(R)
+ if(Object.keys(v.st).length){R.push(P(await read(w,c,type==='odo'?'3':'11')));v=vote(R)}
+ let {f,st,why}=v;for(let x of R)for(let k in x.inf)if(f[k]!=null&&!st[k]){st[k]='infer';why[k]=x.inf[k]}
+ return finish(type,f,st,why,raw,ms())
+}
+/* 依字形把 % 的小圓圈切掉，只留數字再讀，避免 54% 被讀成 542 */
+async function beforePercent(w,c,t){
+ let p=6,W=t.x1-t.x0+p*2,H=t.y1-t.y0+p*2,[k,g]=canvas(W,H);g.drawImage(c,t.x0-p,t.y0-p,W,H,0,0,W,H);W=k.width;H=k.height
+ let d=g.getImageData(0,0,W,H).data,L=Uint8Array.from({length:W*H},(_,i)=>(d[i*4]*77+d[i*4+1]*150+d[i*4+2]*29)>>8),s=L.slice().sort(),bg=s[s.length>>1],lo=s[s.length*.01|0],hi=s[s.length*.99|0],ext=bg-lo>hi-bg?lo:hi,I=L.map(v=>Math.max(0,Math.min(255,(v-bg)*255/(ext-bg||1))))
+ let cs=comps({W,I},120,0,H).sort((a,b)=>a.x0-b.x0),mh=Math.max(...cs.map(x=>x.h)),i=cs.findIndex(x=>x.h<mh*.66&&x.h>mh*.25);if(i<1)return null
+ let ds=cs.slice(0,i).filter(x=>x.h>mh*.8&&(x.x0+x.x1)/2<cs[i].x0);if(!ds.length||ds.length>3)return null
+ let v=await digits(w,{W,H,I},{x0:ds[0].x0,x1:ds[ds.length-1].x1,y0:Math.min(...ds.map(x=>x.y0)),y1:Math.max(...ds.map(x=>x.y1))})
+ let gd=v.filter(x=>x!=null&&+x<=100&&x.length===ds.length),lead=(t.t.match(/^\D*(\d+)/)||[])[1]||''
+ return gd.length===2&&gd[0]===gd[1]||gd.length===1&&lead.startsWith(gd[0])?+gd[0]:null
+}
+/* 多次讀取取多數；沒有兩次相同就要求確認 */
+function vote(R){
+ let f={},st={},why={}
+ for(let k of new Set(R.flatMap(x=>Object.keys(x.f)))){let vs=R.map(x=>x.f[k]).filter(x=>x!=null),n=new Map;for(let v of vs)n.set(v,(n.get(v)||0)+1);let [v,c]=[...n].sort((a,b)=>b[1]-a[1])[0];f[k]=v
+ if(c<2){if(k==='bill'||k==='invoice'||k==='kwh'||k==='paid'){let good=x=>Object.values(checkCharge({...f,[k]:x},R.flatMap(y=>y.kw||[]))).reduce((s,t)=>s+(t===true?1:t===false?-2:0),0);for(let x of n.keys())if(good(x)>good(f[k]))f[k]=x}
+ st[k]='check';why[k]=n.size>1?'多次讀取結果不同：'+[...n.keys()].join('／'):'僅讀到一次'}}
+ return {f,st,why}
+}
+/* 百分比符號易被讀成數字，單獨裁切後以數字白名單重讀 */
+async function percents(w,c){
+ let d=await read(w,c,'11','',{blocks:true}),ws=[];for(let bl of d.blocks||[])for(let p of bl.paragraphs)for(let l of p.lines)ws.push({t:norm(l.words.map(x=>x.text).join(' ')),...l.bbox})
+ let lab=[ws.find(x=>/起.{0,2}電量/.test(x.t)),ws.find(x=>/結束電量/.test(x.t))];if(!lab[0]||!lab[1])return null
+ let o=[];for(let l of lab){let h=l.y1-l.y0,t=ws.filter(x=>x!==l&&x.y1<=l.y0+h*.3&&x.y0>l.y0-h*3&&x.x0<l.x1&&x.x1>l.x0&&/\d/.test(x.t)).pop();if(!t){o.push(null);continue}
+ let v=await beforePercent(w,c,t),r=v==null?[]:[v]
+ o.push(r.length?r[0]:null)}
+ return o
+}
+/* iPhone 原況文字（捷徑）貼上後走相同解析 */
+function text(s,{capacity,type:force}={}){
+ let type=force||classify(s),raw=lines(s).join('\n'),x={engine:'原況文字'}
+ if(type==='trip'){let p=parseTrip(s),r=settle({},p,capacity),f=r.f,st=r.state,why=r.why,seen=v=>v!=null
+ for(let k of ['date','from','to'])if(p[k])f[k]=p[k]
+ let c=r.checks,g={km:c.energy||c.speed,kwh:c.energy,wh:c.energy,min:c.speed,speed:c.speed,pct:c.pct};for(let k in g)if(f[k]!=null){if(g[k]){st[k]='ok';delete why[k]}else{st[k]='check';why[k]=why[k]||'無法交叉驗證'}}
+ weekday(f,norm(s),st,why);return finish('trip',f,st,why,raw,{checks:c,...x})}
+ if(type==='unknown')return finish('unknown',{},{},{},raw,x)
+ let p={charge:parseCharge,expense:parseExpense,service:parseService,odo:parseOdo}[type](s),st={},why={};for(let k in p.inf)if(p.f[k]!=null){st[k]='infer';why[k]=p.inf[k]}
+ let ck=type==='charge'?checkCharge(p.f,p.kw):null;if(ck){if(ck.energy===false){st.kwh='check';why.kwh='度數與功率、時間不符'}if(ck.time===false){st.start=st.end='check';why.start=why.end='起訖時間與充電時長不符'}if(ck.price===false){st.paid='check';why.paid='每度單價不合理'}}
+ return finish(type,p.f,st,why,raw,{checks:ck,...x})
+}
+/* 雲端結果仍需通過相同檢查；不採用模型自稱的信心值 */
+const CLOUD={trip:['date','from','to','km','min','speed','pct','kwh','wh'],charge:['date','start','end','vendor','place','cat','s','e','min','sec','kwh','bill','invoice','paid','method'],expense:['date','cat','amount','vendor','title'],service:['date','odo','title','cat','vendor','amount'],odo:['odo','odoDate'],unknown:[]}
+function cloud(o,{capacity}={}){
+ let type=CLOUD[o&&o.type]?o.type:'unknown',f={},st={},why={};for(let k of CLOUD[type])if(o.fields&&o.fields[k]!=null&&o.fields[k]!=='')f[k]=o.fields[k]
+ let c=type==='trip'?checkTrip(f,capacity):type==='charge'?checkCharge(f,[]):{},mark=(ks,w)=>{for(let k of ks)if(f[k]!=null){st[k]='check';why[k]=w}}
+ if(c.energy===false)mark(['km','kwh','wh'],'里程、耗電、平均能耗互相不符');if(c.speed===false)mark(['min','speed'],'里程、時間、時速互相不符');if(c.pct===false)mark(['pct'],'與耗電度數不相符');if(c.time===false)mark(['start','end','min'],'起訖時間與充電時長不符');if(c.price===false)mark(['paid'],'每度單價不合理');if(c.money===false)mark(['bill','invoice'],'計費總額與發票金額差距過大');if(c.soc===false)mark(['s','e'],'結束電量低於開始電量')
+ return finish(type,f,st,why,String(o.rawText||''),{checks:c,engine:'雲端 AI'})
+}
+return {image,text,cloud,classify,parseTrip,parseCharge,checkTrip,checkCharge,load}
+})()
+if(!String.prototype.replaceAll)String.prototype.replaceAll=function(a,b){return this.split(a).join(b)}
+const $=s=>document.querySelector(s),box=$('#box'),esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;'),uid=()=> 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{let n=crypto.getRandomValues(new Uint8Array(1))[0]&15;return (c==='x'?n:(n&3)|8).toString(16)}),now=()=>new Date().toISOString(),today=()=>new Date(Date.now()+28800000).toISOString().slice(0,10),has=x=>x!==undefined&&x!==null&&x!=='',fmt=x=>has(x)&&Number.isFinite(x)?x.toLocaleString('zh-TW',{maximumFractionDigits:3}):'資料不足',money=x=>has(x)?'NT$ '+fmt(x):'資料不足',sum=(a,f)=>{let v=a.map(f).filter(Number.isFinite);return v.length?v.reduce((x,y)=>x+y,0):null},ratio=(x,y,m=1)=>has(x)&&y>0?x*m/y:null
+/* ===== V1.5 圖示、車影、統計報表 ===== */
+const ICO={home:['M4 11L12 4L20 11V20H4Z','M3 11.5L12 4L21 11.5M5.5 10V20H18.5V10M10 20V15Q12 13 14 15V20'],trip:['','M6 9A3 3 0 1 0 6 3A3 3 0 1 0 6 9V15Q6 19 10 19H13M18 21Q13.500 16.500 13.500 13.500A4.500 4.500 0 0 1 22.500 13.500Q22.500 16.500 18 21ZM18 13.500V13.600'],log:['','M5 4H19V20H5ZM9 8.500H15M9 12H15M9 15.500H13'],plus:['','M12 5V19M5 12H19'],charge:['M13 2.5L5 13.5H11L9.5 21.5L19 9.5H12.5Z','M13 2.5L5 13.5H11L9.5 21.5L19 9.5H12.5Z'],
+expense:['M5 3H19V21L16.5 19L14.3 21L12 19L9.7 21L7.5 19L5 21Z','M5 3H19V21L16.5 19L14.3 21L12 19L9.7 21L7.5 19L5 21ZM9 8H15M9 12H15'],travel:['M2 19L9 7L13 13L15.5 9.5L22 19Z','M2 19L9 7L13 13L15.5 9.5L22 19ZM17.5 6.2A1.8 1.8 0 1 0 17.5 2.6A1.8 1.8 0 1 0 17.5 6.2'],camp:['M12 5L21 20H3Z','M12 5L21 20H3ZM12 5L10.5 2.5M12 5L13.5 2.5M9 20Q11.5 16 12 11Q12.5 16 15 20'],service:['M14.5 9.5L6 18A2 2 0 0 0 6 21Q4 21 3 19.500Q2 17.500 4 16L12.500 7.500Z','M20.500 6.500L17 10L14 7L17.500 3.500Q13 2 11 5.500Q10 7.500 11 9.500L3.800 16.700A2.500 2.500 0 0 0 7.300 20.200L14.500 13Q17 14 19 12.500Q22 10 20.500 6.500'],
+car:['M3 17V12.500L5.500 7Q6 6 7.200 6H16.800Q18 6 18.500 7L21 12.500V17Z','M3 17V12.500L5.500 7Q6 6 7.200 6H16.800Q18 6 18.500 7L21 12.500V17ZM5 12H19M6.800 14.600H7M17 14.600H17.200M5.500 17V19.500M18.500 17V19.500'],bell:['M5 17Q7 15 7 10A5 5 0 0 1 17 10Q17 15 19 17Z','M5 17Q7 15 7 10A5 5 0 0 1 17 10Q17 15 19 17ZM10 20Q12 22 14 20M12 5V3'],book:['M4 5Q8 3 12 5.500Q16 3 20 5V19Q16 17 12 19.500Q8 17 4 19Z','M12 5.500Q8 3 4 5V19Q8 17 12 19.500Q16 17 20 19V5Q16 3 12 5.500ZM12 5.500V19.500'],shield:['M12 3L20 6Q20 16 12 21Q4 16 4 6Z','M12 3L20 6Q20 16 12 21Q4 16 4 6ZM8.500 11.500L11 14L15.500 9.500'],
+stats:['M4 20V13H8V20ZM10 20V5H14V20ZM16 20V9H20V20Z','M4 20V14Q4 13 5 13H7Q8 13 8 14V20M10 20V6Q10 5 11 5H13Q14 5 14 6V20M16 20V10Q16 9 17 9H19Q20 9 20 10V20M3 20.500H21'],paste:['M5 5H19V21H5Z','M9 5H6.500Q5 5 5 6.500V19.500Q5 21 6.500 21H17.500Q19 21 19 19.500V6.500Q19 5 17.500 5H15M9 3H15V7H9ZM8 17L11 13L13 15L14.500 13.500L16.500 17Z'],photo:['M3 6H21V19H3Z','M4.500 6H7.500L9 4H15L16.500 6H19.500Q21 6 21 7.500V17.500Q21 19 19.500 19H4.500Q3 19 3 17.500V7.500Q3 6 4.500 6ZM12 15.800A3.300 3.300 0 1 0 12 9.200A3.300 3.300 0 1 0 12 15.800']}
+const glyph=n=>'<svg class=ic viewBox="0 0 24 24" aria-hidden=true><path d="'+ICO[n][1]+'"/></svg>'
+const OLD=['home','book','travel','stats','car','trip','charge','expense','travel','camp','service','car','bell','book'],icon=i=>glyph(OLD[i]||'car')
+/* 車照：使用者自己的照片優先，否則用預設照片 */
+const CARPIC='愛車照片',myPic=()=>car()?.files.find(f=>f.name.startsWith(CARPIC)&&f.blob),picUrl=()=>{let f=myPic();return f?url(f):'car.jpg'}
+async function setPic(file){
+ try{let c=car(),keep=c.files.filter(f=>!f.name.startsWith(CARPIC)),add=[];if(file){let f=await fileObj(file);add=[{...f,name:CARPIC+(/\.[a-z]+$/i.exec(f.name)||[''])[0]}];keep=keep.filter(x=>x.hash!==f.hash)}
+ let x={...c,files:[...add,...keep],updatedAt:now()};delete x.placeholder;await commit(data.rows.map(y=>y.t===6?x:y));render();toast(file?'已更換車照':'已恢復預設車照')}catch(e){alert(e.message)}
+}
+const mv=(v,u)=>fmt(v>=1000?Math.round(v):r1(v))+'<i>'+u+'</i>',cv=a=>chargeLabel(a).replace(/（.*/,m=>'<i>'+m+'</i>')
+function odoDigits(v){let [a,b]=v.toFixed(1).split('.');return '<div class=odo role=img aria-label="'+fmt(v)+' 公里">'+[...a.padStart(a.length<3?3:a.length,'0')].map(d=>'<b>'+d+'</b>').join('')+'<b class=d>'+b+'</b><span>公里</span></div>'}
+function hero(s,a){let k=s['行駛里程 km'],chg=a.filter(x=>x.t===1),n=a.filter(x=>!x.t).length,m=[['平均能耗',has(s['加權 Wh/km'])?mv(s['加權 Wh/km'],'Wh/km'):''],['充電花費',chg.length?cv(chg):''],['車宿',s['車宿晚數']?mv(s['車宿晚數'],'晚'):'']].filter(x=>x[1])
+ return '<section class=hero><div class=pic><img src="'+picUrl()+'" alt="'+esc(car().model)+'" onerror="this.remove()"></div><div class=top><small>'+esc(car().model)+(n?'，'+n+' 趟':'')+'</small>'+(has(k)?odoDigits(k):'<div class="odo none">尚無行程</div>')+'</div>'+(m.length?'<div class=metrics>'+m.map(([k,v])=>'<div><small>'+k+'</small><b>'+v+'</b></div>').join('')+'</div>':'<p class=tip>在 Dashla 拷貝行程圖，再點「貼上圖片」即可記錄。</p>')+'</section>'}
+function addUI(){popup('<div class=row><h2>新增紀錄</h2>'+btn('關閉','box.close()')+'</div><div class=twos>'+btn(glyph('paste')+'貼上圖片','pasteImage()','primary')+pick()+'</div><h2>手動填寫</h2><div class=add>'+[[0,'trip','行車'],[1,'charge','充電'],[2,'expense','費用'],[5,'service','保養'],[4,'camp','車宿'],[3,'travel','旅遊'],[7,'bell','提醒'],[8,'log','其他事件']].map(([t,g,n])=>btn(glyph(g)+n,'edit('+t+')')).join('')+'</div>'+(all(0).length?btn('再記一次上一趟行程','repeatTrip()','sub'):''))}
+const emptyArt=(t,b='')=>'<div class=empty><p>'+t+'</p>'+b+'</div>'
+/* ---- 統計報表 ---- */
+function buckets(a){
+ let ds=a.map(x=>x.date).filter(Boolean).sort();if(!ds.length)return null
+ let d=today(),l,h;if(period==='本月'){l=d.slice(0,7)+'-01';h=new Date(Date.UTC(+d.slice(0,4),+d.slice(5,7),0)).toISOString().slice(0,10)}else if(period==='上月'){let m=new Date(d.slice(0,7)+'-01');m.setUTCDate(0);h=m.toISOString().slice(0,10);l=h.slice(0,7)+'-01'}else if(period==='本年度'){l=d.slice(0,4)+'-01-01';h=d.slice(0,4)+'-12-31'}else{l=period==='自訂'&&lo||ds[0];h=period==='自訂'&&hi||ds[ds.length-1]}
+ let days=(Date.parse(h)-Date.parse(l))/864e5+1,n=days<=45?10:days<=1200?7:4,o=[]
+ if(n===10)for(let t=Date.parse(l);t<=Date.parse(h);t+=864e5)o.push(new Date(t).toISOString().slice(0,10))
+ else if(n===7){let [y,m]=l.split('-').map(Number);while(y+'-'+String(m).padStart(2,'0')<=h.slice(0,7)){o.push(y+'-'+String(m).padStart(2,'0'));if(++m>12){m=1;y++}}}
+ else for(let y=+l.slice(0,4);y<=+h.slice(0,4);y++)o.push(String(y))
+ return {n,keys:o}
+}
+const klab=(k,s)=>k.length===10?(s?String(+k.slice(8)):+k.slice(5,7)+'月'+ +k.slice(8)+'日'):k.length===7?(s?+k.slice(5)+'月':+k.slice(0,4)+'年'+ +k.slice(5)+'月'):k+(s?'':'年')
+function nice(v){if(!(v>0))return 1;let p=10**Math.floor(Math.log10(v));return [1,1.5,2,3,4,5,8,10].map(x=>x*p).find(x=>x>=v)}
+function pickBar(g){let c=g.closest('.chart');c.querySelectorAll('.on').forEach(x=>x.classList.remove('on'));g.classList.add('on');c.querySelector('output').textContent=g.dataset.v}
+const mxv=v=>Math.max(...v.filter(has))
+function timeChart(t,ic,name,a,val,label,total,line){
+ let b=buckets(a);if(!b)return '';let v=b.keys.map(k=>{let z=a.filter(x=>x.date?.startsWith(k));return z.length?val(z):null}),ok=v.filter(has).length;if(!ok||line&&ok<2)return ''
+ let W=320,H=136,T=16,B=22,mx=nice(Math.max(...v.filter(has))),n=b.keys.length,st=W/n,bw=Math.min(24,Math.max(3,st-2.500)),lo0=line?Math.floor(Math.min(...v.filter(has))*.95/20)*20:0,hi0=line?Math.ceil(mxv(v)*1.05/20)*20:mx,y=q=>T+(H-T-B)*(1-(q-lo0)/(hi0-lo0)),step=Math.ceil(n/7),s='<line class=grid x1=0 x2=320 y1='+T+' y2='+T+' /><text x=0 y='+(T-5)+'>'+fmt(hi0)+'</text>'+(line?'<text x=0 y='+(H-B-4)+'>'+lo0+'</text>':''),pts=[]
+ b.keys.forEach((k,i)=>{let cx=st*(i+.5),q=v[i];if(i%step===0)s+='<text x='+cx.toFixed(1)+' y='+(H-6)+' text-anchor=middle>'+klab(k,1)+'</text>';if(!has(q))return
+ let z=a.filter(x=>x.date?.startsWith(k)),tx=klab(k)+'　'+label(z),yy=y(q);pts.push(cx.toFixed(1)+' '+yy.toFixed(1));let r=Math.min(4,bw/2,H-B-yy)
+ s+='<g tabindex=0 role=img aria-label="'+esc(tx)+'" data-v="'+esc(tx)+'" onclick="pickBar(this)" onfocus="pickBar(this)" onpointerenter="pickBar(this)">'+(line?'':'<path class=mk d="M'+(cx-bw/2).toFixed(1)+' '+(H-B)+'V'+(yy+r).toFixed(1)+'q0 '+-r+' '+r+' '+-r+'h'+(bw-2*r).toFixed(1)+'q'+r+' 0 '+r+' '+r+'V'+(H-B)+'Z"/>')+(line?'<circle class="dot'+(ok>14?' q':'')+'" cx='+cx.toFixed(1)+' cy='+yy.toFixed(1)+' r=5 />':'')+'<rect class=hit x='+(cx-Math.max(st,10)/2).toFixed(1)+' y=0 width='+Math.max(st,10).toFixed(1)+' height='+(H-B)+' /></g>'})
+ return '<section class="chart '+t+'"><h2>'+glyph(ic)+name+'</h2><output>'+esc(total)+'</output><svg viewBox="0 0 320 '+H+'">'+(line?'<path class=ln d="M'+pts.join('L')+'"/>':'')+s+'<line class=base x1=0 x2=320 y1='+(H-B)+' y2='+(H-B)+' /></svg></section>'
+}
+function barList(t,ic,name,a,key,val,show,max=6){
+ let g=new Map;for(let x of a){let k=key(x)||'未分類';g.set(k,[...(g.get(k)||[]),x])}
+ let r=[...g].map(([k,z])=>[k,z,val(z)]).filter(x=>x[2]>0).sort((x,y)=>y[2]-x[2]);if(!r.length)return ''
+ let mx=r[0][2],rest=r.length-max;return '<section class="chart '+t+'"><h2>'+glyph(ic)+name+'</h2>'+r.slice(0,max).map(([k,z,v])=>'<div class=hb><div><span class=data>'+esc(k)+'</span><em>'+esc(show(z,v))+'</em></div><div class=rail><i style="width:'+(v*100/mx).toFixed(1)+'%"></i></div></div>').join('')+(rest>0?'<small>另有 '+rest+' 項</small>':'')+'</section>'
+}
+function hours(m){return m>=60?Math.floor(m/60)+' 小時 '+Math.round(m%60)+' 分':Math.round(m)+' 分鐘'}
+function report(a){
+ let s=stats(a),t=a.filter(x=>!x.t),c=a.filter(x=>x.t===1),b=a.filter(x=>x.t===4),km=z=>sum(z,x=>x.km),pay=z=>sum(z,fee),spent=s['已記支出 NT$'],h=''
+ let ti=[['行駛里程',s['行駛里程 km'],'公里',1],['行駛時間',s['行駛分鐘'],hours],['平均能耗',s['加權 Wh/km'],'Wh/km',1],['充電',s['充電 kWh'],'度',1],['充電花費',s['充電實付 NT$'],'元',0],['平均每度',s['回饋後 NT$/度'],'元',1],['每公里電費約',has(s['回饋後 NT$/度'])&&has(s['加權 Wh/km'])?s['回饋後 NT$/度']*s['加權 Wh/km']/1000:null,'元',2],['車宿',s['車宿晚數'],'晚',0],['保養維修',s['保養維修 NT$'],'元',0],['總支出',spent,'元',0]].filter(x=>x[1]>0)
+ if(!ti.length){let none=!data.rows.some(x=>x.t!==6&&x.t!==7);return emptyArt(none?'還沒有任何紀錄。匯入第一張圖片後，這裡會出現里程、能耗和花費圖表。':'這段期間還沒有可以統計的紀錄。','<div class=twos>'+btn('新增紀錄','addUI()','primary edit')+(none||period==='全部期間'?'':btn('看全部期間',"period='全部期間';render()"))+'</div>')}
+ let val=(v,u,d)=>typeof u==='function'?u(v).replace(/(\d+) (小時|分鐘|分)/g,'$1<i>$2</i>'):(Math.round(v*10**d)/10**d).toLocaleString('zh-TW')+'<i>'+u+'</i>'
+ h+='<div class=tiles>'+ti.map(([n,v,u,d])=>'<div class=tile>'+n+'<b>'+val(v,u,d)+'</b></div>').join('')+'</div>'
+ let due=s['待補實付筆數'];if(due)h+='<p class=warn>還有 '+due+' 筆充電沒有實付金額，花費會偏低。</p>'
+ let en=t.filter(x=>x.km>0&&has(tripKwh(x))),w=z=>ratio(sum(z,tripKwh),km(z),1000)
+ h+=timeChart('t0','trip','里程',t.filter(x=>x.km>0),km,z=>fmt(r1(km(z)))+' 公里，'+z.length+' 趟','共 '+fmt(r1(km(t)))+' 公里，'+t.length+' 趟')
+ h+=timeChart('t0','stats','平均能耗',en,w,z=>fmt(r1(w(z)))+' Wh/km','平均 '+fmt(r1(w(en)))+' Wh/km'+(en.length<t.length?'，'+(t.length-en.length)+' 趟沒有耗電資料':''),true)
+ h+=barList('t0','trip','常用路線',t.filter(x=>x.from&&x.to),x=>alias(x.from)+' → '+alias(x.to),z=>z.length,(z,v)=>v+' 趟，'+fmt(r1(km(z)))+' 公里',5)
+ h+=barList('t0','car','用車目的',t.filter(x=>x.cat),x=>['上班','下班'].includes(x.cat)?'通勤':x.cat,km,(z,v)=>fmt(r1(v))+' 公里')
+ h+=timeChart('t1','charge','充電花費',c.filter(x=>has(x.paid)),z=>sum(z,x=>x.paid),z=>money(sum(z,x=>x.paid))+'，'+unit(r1(sum(z,x=>x.kwh)),'度'),'共 '+chargeLabel(c))
+ h+=barList('t1','charge','充電業者',c.filter(x=>x.kwh>0),x=>x.vendor,z=>sum(z,x=>x.kwh),(z,v)=>{let p=z.filter(x=>has(x.paid)),u=ratio(sum(p,x=>x.paid-(x.reward||0)),sum(p,x=>x.kwh));return fmt(r1(v))+' 度'+(has(u)?'，每度 '+fmt(r1(u))+' 元':'')})
+ h+=barList('t2','expense','支出分布',a.filter(x=>fee(x)>0),x=>x.t===2?x.cat:x.t===1?'充電（含停車）':types[x.t],pay,(z,v)=>money(Math.round(v))+'，'+Math.round(v*100/spent)+'%',8)
+ h+=barList('t4','camp','車宿季節',b,x=>'冬春夏秋'[Math.floor(+x.date.slice(5,7)%12/3)]+'天',z=>sum(z,x=>x.nights),(z,v)=>v+' 晚'+(pay(z)>0?'，'+money(pay(z)):''))
+ h+=barList('t5','service','保養維修',a.filter(x=>x.t===5||x.t===2&&['保養','維修'].includes(x.cat)),x=>x.title||x.cat,pay,(z,v)=>money(v))
+ let ys=new Set(a.filter(x=>x.date).map(x=>x.date.slice(0,4)));if(ys.size>1)h+=barList('t8','book','每年里程',t,x=>x.date.slice(0,4)+' 年',km,(z,v)=>fmt(r1(v))+' 公里',12)
+ return h+'<details><summary>全部指標</summary><table class=all>'+Object.entries(s).map(([k,v])=>'<tr><td>'+esc(k)+'</td><td>'+(has(v)?typeof v==='string'?v:fmt(v):'尚無資料')+'</td></tr>').join('')+'</table><p class=muted>只加總已填的數值。每度電費已扣信用卡回饋，不含停車。上方「每公里電費約」是每度電費乘以平均能耗；此表的 NT$/km 是期間電費除以已記錄里程，行程沒記齊時會偏高。購車金額要另外記在費用才會計入。</p></details>'
+}
+/* ===== V1.5 點選式日曆 ===== */
+const CAL={}
+function dateBox(attr,v){return '<input type=text readonly inputmode=none class=dt data-dt placeholder="選擇日期" '+attr+' value="'+esc(v||'')+'">'}
+document.addEventListener('click',e=>{let d=e.target.closest?.('[data-dt]');if(d){e.preventDefault();return openCal(d)}if(CAL.el&&!e.target.closest?.('.cal')&&!e.target.closest?.('label')?.contains(CAL.el))closeCal()})
+document.addEventListener('keydown',e=>{if(e.target.matches?.('[data-dt]')&&(e.key==='Enter'||e.key===' '||e.key==='ArrowDown')){e.preventDefault();openCal(e.target)}else if(CAL.el&&e.key==='Escape'){e.preventDefault();e.stopPropagation();let el=CAL.el;closeCal();el.focus()}},true)
+function closeCal(){CAL.box?.remove();CAL.el?.removeAttribute('aria-expanded');CAL.el=CAL.box=null}
+function openCal(el){
+ if(CAL.el===el)return closeCal();closeCal();CAL.el=el;CAL.box=document.createElement('div');CAL.box.className='cal';CAL.box.setAttribute('role','group');CAL.box.setAttribute('aria-label','選擇日期');el.setAttribute('aria-expanded','true')
+ let v=/^\d{4}-\d\d-\d\d$/.test(el.value)?el.value:today();CAL.y=+v.slice(0,4);CAL.m=+v.slice(5,7)-1;CAL.months=false
+ CAL.marks=new Set(data.rows.filter(x=>x.t!==6&&x.date&&(!draft||!box.open||x.id!==draft.id)).map(x=>x.date))
+ let host=el.closest('label')||el;host.after(CAL.box);CAL.box.onclick=e=>{let b=e.target.closest('button');if(!b)return;e.preventDefault();e.stopPropagation();let a=b.dataset
+ if(a.d!=null)return setCal(a.d);if(a.n){CAL[CAL.months?'y':'m']+=+a.n;if(CAL.m<0){CAL.m=11;CAL.y--}if(CAL.m>11){CAL.m=0;CAL.y++}}else if(a.g)CAL.months=!CAL.months;else if(a.mo!=null){CAL.m=+a.mo;CAL.months=false}drawCal()}
+ drawCal();setTimeout(()=>CAL.box?.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}),30)
+}
+function setCal(v){let el=CAL.el;closeCal();el.value=v;el.dispatchEvent(new Event('input',{bubbles:true}));el.dispatchEvent(new Event('change',{bubbles:true}));if(el.isConnected)el.focus()}
+function drawCal(){
+ let {y,m}=CAL,b=(t,a,c='')=>'<button type=button '+a+' class="'+c+'">'+t+'</button>',h='<div class=calh>'+b('‹','data-n=-1 aria-label="往前"')+b(CAL.months?y+' 年':y+' 年 '+(m+1)+' 月 <i>▾</i>','data-g=1','calt')+b('›','data-n=1 aria-label="往後"')+'</div>'
+ if(CAL.months)h+='<div class=calm>'+Array.from({length:12},(_,i)=>b(i+1+' 月','data-mo='+i,i===m?'sel':'')).join('')+'</div>'
+ else{let f=new Date(Date.UTC(y,m,1)).getUTCDay(),n=new Date(Date.UTC(y,m+1,0)).getUTCDate(),t=today();h+='<div class=calg>'+[...'日一二三四五六'].map(x=>'<span>'+x+'</span>').join('')+'<span></span>'.repeat(f)+Array.from({length:n},(_,i)=>{let d=y+'-'+String(m+1).padStart(2,'0')+'-'+String(i+1).padStart(2,'0');return b(i+1,'data-d='+d+' aria-label="'+(m+1)+'月'+(i+1)+'日'+(CAL.marks.has(d)?'，已有紀錄':'')+'"',[d===CAL.el.value?'sel':'',d===t?'now':'',CAL.marks.has(d)?'mk':''].join(' '))}).join('')+'</div>'}
+ CAL.box.innerHTML=h+'<div class=calf>'+b('今天','data-d='+today())+(CAL.el.required||CAL.el.dataset.keep!=null?'':b('清除','data-d=""'))+'</div>'
+}
+/* ===== V1.5 Google 雲端同步（Apps Script → Google Sheets／Drive） ===== */
+const API=(window.TLL_CONFIG?.apiUrl||'').trim(),store=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage['tll15'+k]||'null');if(v===null)delete localStorage['tll15'+k];else localStorage['tll15'+k]=JSON.stringify(v)}catch{return null}}
+let S=store('session')||{},cl={seq:0,synced:{},up:{},by:{}},tombs={},syncing=false,again2=false,cloudMsg='',syncTimer=0,backoff=0
+const carId=()=>S.car||'main',dbName=(c=carId())=>'TeslaLifeLog12'+(c==='main'?'':'_'+c),ck=x=>x.t===6?'car':x.id,viewer=()=>!!S.email&&S.role==='只能看'
+const needLogin=()=>/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(API)&&!S.email&&!store('local')
+const pendingRows=()=>S.email&&!viewer()?data.rows.filter(x=>!(x.t===6&&x.placeholder)&&cl.synced[ck(x)]!==x.updatedAt):[],pendingCount=()=>S.email?pendingRows().length+Object.keys(tombs).length:0
+class ApiError extends Error{constructor(m,c){super(m);this.code=c}}
+async function api(a,body={}){
+ let r;try{r=await fetch(API,{method:'POST',redirect:'follow',headers:{'content-type':'text/plain;charset=utf-8'},body:JSON.stringify({a,token:S.token,car:carId(),...body})})}catch{throw new ApiError('目前連不上雲端','net')}
+ let o;try{o=await r.json()}catch{throw new ApiError('雲端沒有正確回應，請確認部署設定','net')}
+ if(o.error){if(o.code==='auth'){S.token='';store('session',S)}throw new ApiError(o.error,o.code)}
+ return o
+}
+async function metaPut(){let tx=db.transaction('meta','readwrite'),m=tx.objectStore('meta');m.put(cl,'cloud');await new Promise((ok,no)=>{tx.oncomplete=ok;tx.onabort=no})}
+function paintCloud(){
+ let e=$('#cloud');if(!e)return;if(!API||needLogin()){e.hidden=true;return}
+ let n=data?pendingCount():0,[c,t]=!S.email?['off','未登入']:!S.token?['warn','重新登入']:syncing?['run','同步中']:!navigator.onLine?['warn',n?n+' 筆待同步':'離線']:cloudMsg?['warn',n?n+' 筆待同步':'同步失敗']:n?['run',n+' 筆待同步']:['ok','已同步']
+ e.hidden=false;e.className=c;e.innerHTML='<i></i>'+t
+}
+function queueSync(ms=900){clearTimeout(syncTimer);if(S.token&&navigator.onLine)syncTimer=setTimeout(()=>syncNow(),ms);paintCloud()}
+async function commitRemote(fn){for(let i=0;;i++){while(writing)await new Promise(ok=>setTimeout(ok,60));try{let rows=fn(data.rows);if(rows)await commit(rows,true);return}catch(e){if(i>4)throw e;await new Promise(ok=>setTimeout(ok,120))}}}
+function photoName(x,f,i){return [x.date||today(),types[x.t],title(x)].filter(Boolean).join('_').slice(0,80)+(i?'_'+(i+1):'')+(/\.[a-z0-9]{2,5}$/i.exec(f.name)||[''])[0]}
+async function syncNow(manual){
+ if(!S.token)return manual&&loginUI();if(syncing){again2=true;return}if(!navigator.onLine){if(manual)alert('目前沒有網路，連線後會自動同步。');return}
+ syncing=true;cloudMsg='';paintCloud()
+ try{
+ let dirty=pendingRows()
+ for(let x of dirty)for(let [i,f] of x.files.entries())if(f.blob&&!cl.up[f.hash]){
+  try{await api('put',{hash:f.hash,name:photoName(x,f,i),type:f.type||'application/octet-stream',b64:await b64(f.blob)});cl.up[f.hash]=1}catch(e){if(e.code!=='file')throw e;cl.up[f.hash]=2}
+  await metaPut()}
+ let ch=[...dirty.map(x=>({id:ck(x),t:x.t,at:x.updatedAt,row:{...x,files:x.files.map(({name,type,hash,originalHash})=>({name,type,hash,originalHash}))}})),...Object.entries(tombs).map(([id,v])=>({id,t:v.t,at:v.at,del:true}))]
+ for(let more=true;more||ch.length;){let part=ch.splice(0,100),o=await api('sync',{since:cl.seq,changes:part});await applyRemote(o,part);more=o.more}
+ backoff=0
+ if(manual)toast('已同步')
+ }catch(e){cloudMsg=e.message;if(manual&&e.code!=='auth')alert(e.message);if(e.code==='auth'&&manual)loginUI();if(['net','busy','server'].includes(e.code)&&navigator.onLine){backoff=Math.min(300,(backoff||5)*2);queueSync(backoff*1000)}}
+ finally{syncing=false;paintCloud();fillPhotos();if(again2){again2=false;queueSync(300)}}
+}
+async function applyRemote(o,part){
+ let sent=new Map(part.map(c=>[c.id,c.at])),bad=0
+ S={...S,name:o.name,role:o.role,cars:o.cars,names:o.names};store('session',S);document.body.classList.toggle('viewer',viewer())
+ await commitRemote(rows=>{
+ let m=new Map(rows.map(x=>[ck(x),x])),hit=false
+ for(let r of o.rows){
+  let l=m.get(r.id);cl.by[r.id]=r.by
+  if(r.del){if(l&&l.updatedAt<=r.at){m.delete(r.id);hit=true}if(tombs[r.id])delete tombs[r.id];delete cl.synced[r.id];continue}
+  if(tombs[r.id]){if(tombs[r.id].at>=r.at)continue;delete tombs[r.id]}
+  if(l&&!l.placeholder&&l.updatedAt>=r.at){if(l.updatedAt===r.at)cl.synced[r.id]=r.at;continue}
+  try{
+  let x={id:r.t===6?car().id:r.id,t:r.t,createdAt:r.row.createdAt,updatedAt:r.at,source:r.row.source},have=new Map((l?.files||[]).map(f=>[f.hash,f]))
+  if(!has(x.source))delete x.source;for(let [k] of fields[r.t])if(has(r.row[k]))x[k]=r.row[k];if(r.t===6&&r.row.odoDate)x.odoDate=r.row.odoDate
+  x.files=(r.row.files||[]).filter(f=>/^[a-f0-9]{64}$/.test(f.hash)).map(f=>have.get(f.hash)||{name:String(f.name||'照片'),type:String(f.type||''),hash:f.hash,...(f.originalHash?{originalHash:String(f.originalHash)}:{})});x.files.forEach(f=>cl.up[f.hash]=1)
+  if(!Date.parse(x.createdAt))x.createdAt=x.updatedAt;valid(x);m.set(r.id,x);cl.synced[r.id]=r.at;hit=true
+  }catch{bad++}
+ }
+ return hit?[...m.values()]:null})
+ for(let c of part)if(c.del)delete tombs[c.id];else if(!o.rows.some(r=>r.id===c.id))cl.synced[c.id]=c.at
+ cl.seq=o.seq;await metaPut();let tx=db.transaction('meta','readwrite');tx.objectStore('meta').put(tombs,'tombs');await new Promise(ok=>tx.oncomplete=ok)
+ if(bad)cloudMsg=bad+' 筆雲端資料格式不符，未匯入'
+ if(!box.open||!$('#editor'))render();paintCloud()
+}
+/* 其他手機記的照片，背景逐張下載 */
+let filling=false
+const missing=()=>data.rows.flatMap(x=>x.files.filter(f=>!f.blob).map(f=>f.hash))
+async function fillPhotos(){
+ if(filling||!S.token)return;filling=true;let skip=new Set
+ try{for(;;){let h=missing().find(h=>!skip.has(h));if(!h||!navigator.onLine)break
+ try{let o=await api('get',{hash:h}),b=new Blob([Uint8Array.from(atob(o.b64),c=>c.charCodeAt(0))],{type:o.type});if(await hash(b)!==h)throw Error()
+ await commitRemote(rows=>rows.map(x=>x.files.some(f=>f.hash===h&&!f.blob)?{...x,files:x.files.map(f=>f.hash===h?{...f,blob:b,type:o.type}:f)}:x));if(!box.open)render()}
+ catch(e){skip.add(h);if(e.code==='auth'||e.code==='net')break}}}finally{filling=false}
+}
+/* ---- 登入 ---- */
+function loginForm(first){return '<div class=login>'+(first?'<h1>我的電車生活</h1><p>用 Gmail 登入後，紀錄會存到 Google 試算表，照片存到 Google 雲端硬碟。</p>':'')+'<form id=lg1 onsubmit="askCode(event)"><label>Gmail<input id=lgmail type=email autocomplete=email autocapitalize=off required placeholder="name@gmail.com" value="'+esc(S.email||'')+'"></label><button class=primary>寄送驗證碼</button></form><form id=lg2 hidden onsubmit="doLogin(event)"><p id=lgnote></p><label>6 位數驗證碼<input id=lgcode inputmode=numeric autocomplete=one-time-code maxlength=6 pattern="[0-9]{6}" required></label><button class=primary>登入</button><button type=button class=sub onclick="$(\'#lg2\').hidden=true;$(\'#lg1\').hidden=false">換一個 Gmail</button></form><p id=lgerr class=warn role=alert></p>'+(first?'<button class=sub onclick="store(\'local\',1);render()">先不登入，只存在這支手機</button>':'')+'</div>'}
+function loginUI(){popup('<div class=row><h2>登入</h2>'+btn('關閉','box.close()')+'</div>'+loginForm(false))}
+async function askCode(e){e.preventDefault();let b=e.target.querySelector('button'),m=$('#lgmail').value.trim().toLowerCase();b.disabled=true;$('#lgerr').textContent=''
+ try{await api('code',{email:m});$('#lg1').hidden=true;$('#lg2').hidden=false;$('#lgnote').textContent='如果 '+m+' 在名單內，一分鐘內會收到驗證碼。沒收到請檢查垃圾郵件。';$('#lgcode').value='';$('#lgcode').focus()}catch(x){$('#lgerr').textContent=x.message}finally{b.disabled=false}}
+async function doLogin(e){e.preventDefault();let b=e.target.querySelector('button'),m=$('#lgmail').value.trim().toLowerCase();b.disabled=true;$('#lgerr').textContent=''
+ try{
+ let o=await api('login',{email:m,code:$('#lgcode').value}),old=S.email,n=data.rows.filter(x=>x.t!==6).length
+ if(!o.cars.length)throw Error('管理者還沒有指定您可以使用的車輛')
+ let wipe=false
+ if(old&&old!==o.email){let p=pendingCount();if(!confirm('這支手機目前是 '+old+' 的資料'+(p?'，還有 '+p+' 筆沒有同步':'')+'。要清除後改用 '+o.email+' 嗎？')){return}wipe=true}
+ else if(!old&&n){let mine=o.role!=='只能看'&&confirm('這支手機有 '+n+' 筆紀錄，要加入「'+o.cars[0].name+'」嗎？\n\n按「取消」會從這支手機清除這些紀錄。');if(!mine){if(!confirm('確定清除這支手機的 '+n+' 筆紀錄？無法復原。'))return;wipe=true}}
+ S={token:o.token,email:o.email,name:o.name,role:o.role,cars:o.cars,names:o.names,car:o.cars.some(c=>c.id===S.car)&&!wipe?S.car:o.cars[0].id};store('session',S);store('local',null)
+ if(wipe||carId()!=='main'){if(wipe)await wipeLocal();else if(n)await moveLocal();return location.reload()}
+ if(box.open)box.close();document.body.classList.toggle('viewer',viewer());render();syncNow()
+ }catch(x){$('#lgerr').textContent=x.message}finally{b.disabled=false}}
+async function wipeLocal(){db.close();let l=['main',...(S.cars||[]).map(c=>c.id)];for(let c of new Set(l))await new Promise(ok=>{let q=indexedDB.deleteDatabase(dbName(c));q.onsuccess=q.onerror=q.onblocked=ok})}
+async function moveLocal(){let rows=data.rows;db.close();await openDb();await commit(rows.map(x=>({...x})));}
+async function logout(){
+ let p=pendingCount();if(p&&!confirm('還有 '+p+' 筆沒有同步，登出會遺失這些紀錄。確定登出？'))return
+ if(!p&&!confirm('登出後會清除這支手機上的紀錄，雲端資料不受影響。確定登出？'))return
+ try{await api('logout')}catch{}await wipeLocal();store('session',null);location.reload()
+}
+/* ---- 帳號與家人 ---- */
+function accountUI(){
+ if(!API)return popup('<div class=row><h2>雲端同步</h2>'+btn('關閉','box.close()')+'</div><p>尚未連接 Google。完成設定說明的步驟後，把網址填入 GitHub 上的 config.js，這裡就會出現登入畫面。</p>')
+ if(!S.email)return loginUI()
+ let n=pendingCount(),pics=missing().length
+ popup('<div class=row><h2>帳號與同步</h2>'+btn('關閉','box.close()')+'</div><section class=me><b>'+esc(S.name)+'</b><small>'+esc(S.email)+'，'+esc(S.role)+'</small></section><p class="'+(cloudMsg||!S.token?'warn':'muted')+'">'+esc(!S.token?'登入已過期，請重新登入。資料仍可在這支手機查看與記錄。':cloudMsg||(n?n+' 筆等待同步':'所有紀錄都已同步')+(pics?'，'+pics+' 張照片下載中':''))+'</p><div class=twos>'+(S.token?btn('立即同步','box.close();syncNow(true)','primary'):btn('重新登入','loginUI()','primary'))+btn('登出','logout()')+'</div>'+(S.cars?.length>1?'<h2>切換車輛</h2><div class=chips>'+S.cars.map(c=>'<button class="'+(c.id===carId()?'active':'')+'" onclick="switchCar(\''+esc(c.id)+'\')">'+esc(c.name)+'</button>').join('')+'</div>':'')+(S.role==='管理者'&&S.token?'<h2>管理</h2>'+btn('<span>家人與車輛</span>›','familyUI()','list'):''))
+}
+function switchCar(id){if(id===carId())return box.close();if(syncing)return alert('正在同步，請稍候再切換。');S.car=id;store('session',S);location.reload()}
+let fam=null
+async function familyUI(o){
+ popup('<div class=row><h2>家人與車輛</h2>'+btn('返回','accountUI()')+'</div><div id=fam><p class=muted>讀取中</p></div>')
+ try{fam=o||await api('admin')}catch(e){return $('#fam').innerHTML='<p class=warn>'+esc(e.message)+'</p>'}
+ let nm=c=>c==='*'?'所有車輛':c.split(',').map(i=>fam.cars.find(x=>x.id===i)?.name||i).join('、')
+ $('#fam').innerHTML=fam.users.map((u,i)=>btn('<span>'+esc(u.name)+(u.on?'':'（已停用）')+'<small>'+esc(u.email)+'<br>'+esc(nm(u.cars))+(u.last?'，上次登入 '+esc(u.last.slice(0,10)):'')+'</small></span><em>'+esc(u.role)+'</em>','userUI('+i+')','list')).join('')+'<p>'+btn('新增家人','userUI(-1)','primary')+'</p><h2>車輛</h2>'+fam.cars.map((c,i)=>btn('<span>'+esc(c.name)+'</span>改名','carUI('+i+')','list')).join('')+'<p>'+btn('新增車輛','carUI(-1)')+'</p><p><a href="'+esc(fam.sheet)+'" target=_blank rel=noopener>開啟 Google 試算表</a></p>'
+}
+function userUI(i){
+ let u=fam.users[i]||{email:'',name:'',role:'可記錄',cars:fam.cars[0].id,on:true},me=u.email===S.email
+ popup('<div class=row><h2>'+(i<0?'新增家人':'編輯家人')+'</h2>'+btn('返回','familyUI(fam)')+'</div><form onsubmit="saveUserUI(event,'+i+')"><label>姓名<input id=un required maxlength=30 value="'+esc(u.name)+'"></label><label>Gmail<input id=ue type=email required autocapitalize=off '+(i<0?'':'readonly')+' value="'+esc(u.email)+'"></label><label>權限<select id=ur '+(me?'disabled':'')+'>'+opts(['管理者','可記錄','只能看'],u.role)+'</select></label><fieldset '+(me?'disabled':'')+'><legend>可以使用的車輛</legend>'+fam.cars.map(c=>'<label class=ck><input type=checkbox name=uc value="'+esc(c.id)+'" '+(u.cars==='*'||u.cars.split(',').includes(c.id)?'checked':'')+'>'+esc(c.name)+'</label>').join('')+'</fieldset>'+(i<0||me?'':'<label class=ck><input id=uo type=checkbox '+(u.on?'checked':'')+'>帳號啟用中</label><p class=note>停用後，對方所有裝置會立即無法同步。已經下載到對方手機的紀錄不會被清除。</p>')+'<p id=lgerr class=warn role=alert></p><div class="row foot"><button class=primary>儲存</button></div></form>')
+}
+async function saveUserUI(e,i){e.preventDefault();let b=e.submitter,cs=[...e.target.querySelectorAll('[name=uc]:checked')].map(x=>x.value),old=fam.users[i];b.disabled=true
+ try{let o=await api('user',{user:{name:$('#un').value,email:$('#ue').value,role:$('#ur').value,cars:old?.cars==='*'&&cs.length===fam.cars.length?'*':cs.join(','),on:$('#uo')?$('#uo').checked:true}});familyUI(o);if(i<0)toast('已新增。請對方打開 App，用這個 Gmail 登入。')}catch(x){$('#lgerr').textContent=x.message;b.disabled=false}}
+async function carUI(i){let c=fam.cars[i],n=prompt(c?'車輛名稱':'新增車輛的名稱，例如「太太的 Model 3」',c?.name||'');if(!n?.trim())return;try{let o=await api('car',{id:c?.id,name:n.trim()});S.cars=o.cars.filter(()=>true);store('session',S);familyUI(o)}catch(e){alert(e.message)}}
+function toast(t){let e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),3200)}
+window.addEventListener('online',()=>queueSync(300));window.addEventListener('offline',paintCloud);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&data)queueSync(500)})
+const types=['行程','充電','費用','旅遊','車宿','保養維修','愛車資料','提醒','履歷事件'],pages=['首頁','紀錄','','','愛車','統計'],groups=[[],[8],[1],[4],[10],[13]],classes=['上班 下班 公務 日常生活 旅遊 車宿相關行程 其他','AC DC','ETC 停車費 保險 洗車 配件 改裝 保養 維修 車宿 購車相關費用 其他','','營地 停車場 其他','輪胎對調 輪胎更換 空調濾網 HEPA濾網 煞車系統 雨刷 低壓電池 高壓電池 車身維修 其他','','','配件安裝 改裝 保險 保固 軟體更新 其他']
+const fields=[
+'start:開始:t end:結束:t from:出發地 to:目的地 km:里程km!:n odoEnd:結束總里程km:n min:行駛分鐘:n speed:平均km/h:n pct:耗電%:p kwh:行車kWh:n wh:原圖Wh/km:n cat:行程類型 cost:預估電費:n source:資料來源',
+'start:開始:t end:結束:t vendor:充電業者! place:站點 cat:AC／DC:ac s:開始SOC%:p e:結束SOC%:p min:分鐘:n sec:秒:z kwh:計費kWh:n price:每度單價:n bill:計費總額:n invoice:發票金額:n paid:實付（已扣折扣）:n discount:折扣備查:n reward:信用卡回饋:n park:額外停車:n method:付款方式 rate:評價:r',
+'cat:費用類別! amount:實付金額!:n vendor:廠商 title:用途 method:付款方式',
+'title:旅遊名稱! until:結束日期:d place:旅遊地點 sights:景點 km:未關聯時里程:n amount:未另記帳的支出:n fav:收藏地點:b rate:評價:r links:關聯紀錄:l',
+'title:車宿名稱 place:地點! start:入住:t until:離開日期:d end:離開:t nights:晚數!:i people:同行人數:i cat:車宿類型 gps:GPS alt:海拔m:f weather:天氣 temp:室外°C:f air:空調°C:f hours:露營模式小時:n s:開始SOC%:p e:結束SOC%:p charged:期間充電:q kwh:實測kWh:n site:營位費:n park:停車費:n other:其他支出:n wc:廁所:b shower:淋浴:b water:水源:b power:電源:b net:網路:b quiet:安靜度:r safe:安全性:r sleep:睡眠品質:r rate:綜合評價:r again:願再訪:q',
+'odo:總里程km:n cat:保養維修類別 vendor:服務廠 title:項目 brand:零件品牌 amount:實付金額:n warranty:保固期限:d next:下次日期:d target:下次里程km:n done:本次提醒已完成:b',
+'model:車型! made:出廠年月:m plate:車牌 color:顏色 odo:目前總里程km:n capacity:可用電池kWh:n price:預設每度電價:n purchase:購車金額（備查）:n warranty:保固說明 vendors:業者（每行一個）:a stations:常用站點（每行一個）:a aliases:地點別名（原名=簡稱，每行一組）:a',
+'title:提醒事項! target:到期里程km:n done:已完成:b',
+'cat:事件類型! title:事件名稱! until:到期日期:d'].map((s,t)=>('date:'+(t===6?'交車日期!':t===7?'到期日期':'日期!')+':d '+s+' note:備註／心得:a').split(' ').map(x=>x.split(':')))
+let db,data,page=0,tab=0,period='本月',lo='',hi='',query='',kind='',grain='月',urls=[],queue=[]
+const fresh=t=>({id:uid(),t,createdAt:now(),updatedAt:now(),files:[],date:t===7?'':today()}),car=()=>data.rows.find(x=>x.t===6),by=id=>data.rows.find(x=>x.id===id),all=t=>data.rows.filter(x=>x.t===t)
+
+let rev=0,lastBackup='',writing=false
+function toggleTheme(){localStorage.tll12theme=document.body.classList.toggle('dark')?'dark':'light';render()}
+async function commit(rows,remote=false){
+ if(!remote&&viewer())throw Error('您的權限是只能看，無法變更紀錄')
+ if(writing)throw Error('正在儲存，請稍候')
+ writing=true
+ try{
+ const prev=new Map((data?.rows||[]).map(x=>[x.id,x])),ids=new Set(rows.map(x=>x.id))
+ if(ids.size!==rows.length||rows.filter(x=>x.t===6).length!==1)throw Error('資料識別碼衝突')
+ let dead={...tombs}
+ if(!remote&&data){
+ const old=data.rows.find(x=>x.t===6)
+ rows=rows.map(x=>{let p=prev.get(x.id)||(x.t===6?old:null);if(p===x||x.placeholder)return x;return p&&x.updatedAt<=p.updatedAt?{...x,updatedAt:new Date(Date.parse(p.updatedAt)+1).toISOString()}:!p&&dead[x.id]?{...x,updatedAt:now()}:x})
+ if(S.email)for(let x of data.rows)if(x.t!==6&&!ids.has(x.id))dead[x.id]={t:x.t,at:new Date(Math.max(Date.now(),Date.parse(x.updatedAt)+1)).toISOString()}
+ for(let k of ids)delete dead[k]
+ }
+ await new Promise((ok,no)=>{
+ let tx=db.transaction(['rows','meta'],'readwrite'),m=tx.objectStore('meta'),store=tx.objectStore('rows'),q=m.get('revision')
+ tx.oncomplete=ok;tx.onabort=()=>no(Error('未儲存，請檢查空間或其他視窗的變更，再重新載入。'))
+ q.onsuccess=()=>{
+ if((q.result||0)!==rev)return tx.abort()
+ for(let key of prev.keys())if(!ids.has(key))store.delete(key)
+ for(let x of rows)if(prev.get(x.id)!==x)store.put(x)
+ m.put(rev+1,'revision');m.put(dead,'tombs')
+ }})
+ rev++;data={schemaVersion:1,rows};tombs=dead
+ if(!remote)queueSync()
+ }finally{writing=false}
+}
+async function openDb(){
+ db=await new Promise((ok,no)=>{let q=indexedDB.open(dbName(),1)
+ q.onupgradeneeded=()=>{q.result.createObjectStore('rows',{keyPath:'id'});q.result.createObjectStore('meta')}
+ q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)})
+ let tx=db.transaction(['rows','meta']),m=tx.objectStore('meta'),rows=tx.objectStore('rows').getAll(),v=m.get('revision'),b=m.get('backup'),c=m.get('cloud'),d=m.get('tombs')
+ await new Promise((ok,no)=>{tx.oncomplete=ok;tx.onabort=no})
+ rev=v.result||0;lastBackup=b.result||'';cl={seq:0,synced:{},up:{},by:{},...c.result};tombs=d.result||{};data=undefined
+ if(rows.result.length)data={schemaVersion:1,rows:rows.result.sort((x,y)=>x.updatedAt.localeCompare(y.updatedAt))}
+ else await commit([{...fresh(6),model:'Model Y Long Range',made:'2026-09',date:'2026-12-04',placeholder:true}],true)
+}
+async function init(){
+ document.body.classList.toggle('dark',localStorage.tll12theme==='dark');document.body.classList.toggle('viewer',viewer())
+ await openDb();render();queueSync(200)
+ if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{})
+}
+async function markBackup(){
+ let t=now(),tx=db.transaction('meta','readwrite')
+ tx.objectStore('meta').put(t,'backup')
+ await new Promise((ok,no)=>{tx.oncomplete=ok;tx.onabort=no})
+ lastBackup=t;render()
+}
+function backupNote(){
+ if(!lastBackup)return data.rows.length>1||!car().placeholder?btn('尚未完整備份 ›','exportsUI()','sub'):''
+ let d=Math.max(0,(Date.parse(today())-Date.parse(new Date(Date.parse(lastBackup)+28800000).toISOString().slice(0,10)))/86400000)
+ return btn('距上次備份 '+d+' 天','exportsUI()',d>30?'warn':'sub')
+}
+function tripKwh(x){return has(x.kwh)?x.kwh:has(x.pct)&&car().capacity>0?x.pct*car().capacity/100:null}
+const auto='家充自動估算',home=x=>x.t===1&&x.vendor==='家充',homePrice=x=>home(x)&&has(x.kwh)&&has(car().price)?Math.round(x.kwh*car().price):null
+function mileage(){
+ let max=-1,base=-1,date=''
+ for(let x of data.rows){
+ let n=Math.max(x.odo??-1,x.odoEnd??-1),d=x.odoDate||x.date
+ max=Math.max(max,n)
+ if(n>=0&&d&&(d>date||d===date&&n>base)){date=d;base=n}
+ }
+ return base<0?max:Math.max(max,base+(sum(all(0).filter(x=>x.date>date),x=>x.km)||0))
+}
+
+
+const linked=x=>(x.links||[]).map(by).filter(Boolean),distance=x=>x.t===3&&linked(x).some(y=>!y.t)?sum(linked(x),y=>!y.t?y.km:null):x.km,
+fee=x=>x.t===1?sum([has(x.paid)?x.paid-(x.reward||0):null,x.park],v=>v):x.t===4?sum([x.site,x.park,x.other],v=>v):x.amount,
+total=x=>x.t===3?sum([x,...linked(x)],fee):fee(x),
+estimate=x=>x.t===4&&x.charged==='否'&&car().capacity>0&&has(x.s)&&has(x.e)&&x.s>=x.e?(x.s-x.e)*car().capacity/100:null,
+energy=x=>x.t===0?tripKwh(x):x.kwh??estimate(x),cost=x=>x.cost??(has(energy(x))&&has(car().price)?energy(x)*car().price:null),
+alias=x=>car().aliases?.split('\n').find(y=>y.split('=')[0]===x)?.split('=')[1]||x,
+title=x=>[[alias(x.from),alias(x.to)].filter(Boolean).join(' → ')||x.cat||'行車紀錄',[x.vendor,x.place].filter(Boolean).join(' · '),x.cat==='保險'?x.vendor||'保險':x.cat,x.title,x.title||x.place,x.title||x.cat,x.model,x.title,x.title][x.t],
+odo=mileage,
+status=x=>{if(x.done)return '已完成';let d=(Date.parse(x.next||x.date)-Date.parse(today()))/86400000;if(x.t===5&&!x.next)d=NaN;let k=odo()<0?NaN:x.target-odo();return d<=0||k<=0?'已到期':d<=30||k<=500?'即將到期':isNaN(d)&&isNaN(k)?'待補里程':'未到期'},
+url=f=>{if(!f.blob)return 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg"/%3E'.replace(/"/g,'%22');let u=URL.createObjectURL(f.blob);urls.push(u);return u},
+opts=(a,v)=>a.map(x=>'<option '+(x===v?'selected':'')+'>'+esc(x)+'</option>').join(''),
+btn=(s,a,c='')=>'<button class="'+c+'" onclick="'+a+'">'+s+'</button>',
+sorted=a=>a.slice().sort((a,b)=>((b.date||'')+(b.start||'')).localeCompare((a.date||'')+(a.start||''))),
+periods=['全部期間','本月','上月','本年度','自訂'],
+range=(x,p=period,l=lo,h=hi)=>{let d=today(),m=new Date(d.slice(0,7)+'-01');m.setUTCMonth(m.getUTCMonth()-1);return p==='全部期間'||(x.date&& (p==='自訂'?(!l||x.date>=l)&&(!h||x.date<=h):x.date.startsWith(p==='本月'?d.slice(0,7):p==='上月'?m.toISOString().slice(0,7):d.slice(0,4))))},
+view=()=>sorted(data.rows.filter(x=>x.t!==6&&range(x))),
+cards=a=>'<div class=grid>'+a.map(([k,v])=>'<article><small>'+esc(k)+'</small><strong>'+esc(v)+'</strong></article>').join('')+'</div>',
+unit=(n,u)=>has(n)?fmt(n)+' '+u:'資料不足'
+function stats(a){let t=a.filter(x=>!x.t),c=a.filter(x=>x.t===1),b=a.filter(x=>x.t===4),k=sum(t,x=>x.km),e=sum(t,tripKwh),covered=t.filter(x=>x.km>0&&has(tripKwh(x))),paid=c.filter(x=>has(x.paid)),net=sum(paid,x=>x.paid-(x.reward||0)),paired=paid.filter(x=>x.kwh>0)
+return {'行駛里程 km':k,'行車耗電 kWh':e,'加權 Wh/km':ratio(sum(covered,tripKwh),sum(covered,x=>x.km),1000),'耗電資料涵蓋':covered.length+'/'+t.length,'行駛分鐘':sum(t,x=>x.min),'充電 kWh':sum(c,x=>x.kwh),'充電實付 NT$':sum(c,x=>x.paid),'其中家充估算實付 NT$':sum(c.filter(x=>x.source===auto),x=>x.paid),'待補實付筆數':c.filter(x=>!home(x)&&!has(x.paid)).length,'回饋後 NT$':net,'含停車 NT$':c.length===paid.length?sum(c,fee):null,'回饋後 NT$/度':ratio(sum(paired,x=>x.paid-(x.reward||0)),sum(paired,x=>x.kwh)),'回饋後 NT$/km':c.length===paid.length?ratio(net,k):null,'車宿次數':b.length,'車宿晚數':sum(b,x=>x.nights),'保養維修 NT$':sum(a.filter(x=>x.t===5||x.t===2&&['保養','維修'].includes(x.cat)),fee),'已記支出 NT$':sum(a,fee)}}
+
+const r1=x=>has(x)?Math.round(x*10)/10:x
+function chargeLabel(a){
+ let paid=sum(a,x=>x.paid)
+ return !a.length?'無紀錄':!has(paid)?'金額未知':money(paid)+(a.some(x=>x.source===auto)?'（含估算）':'')+(a.some(x=>!has(x.paid))?'（部分）':'')
+}
+function list(a,rem=false){return a.map(x=>{
+ let img=[3,4].includes(x.t)&&x.files.find(f=>f.type.startsWith('image/'))
+ let right=rem?status(x):x.t===0?unit(x.km,'km'):x.t===6?(odo()>=0?'總里程推算 '+unit(odo(),'km'):'交車'):x.t===1?has(x.paid)?(x.source===auto?'估算 ':'')+(has(x.park)?'含停車 ':'')+money(fee(x)):has(x.park)?'停車費 '+money(x.park)+' · 實付未知':home(x)?'實付未知':'待補實付':x.t===7?status(x):x.t===8?x.cat:has(total(x))?money(total(x)):''
+ let note=rem?(x.next||x.date||'')+' '+(has(x.target)?unit(x.target,'km'):''):(x.date||'')+' '+types[x.t]+(x.start?' '+x.start:'')
+ if(!rem&&x.t===0){let k=tripKwh(x),w=x.wh??ratio(k,x.km,1000);if(has(k))note+='，'+(has(x.kwh)?'':'估 ')+unit(k,'kWh');if(has(w))note+='，'+unit(r1(w),'Wh/km')}
+ if(!rem&&x.t===6&&tab===9)note+=' · '+(x.warranty||'')
+ if(!rem&&x.t===1&&has(x.kwh))note+='，'+unit(r1(x.kwh),'度')+(has(x.paid)&&has(x.park)?'，充電 '+money(x.paid):'')
+ let who=S.names&&cl.by[ck(x)];if(!rem&&who&&who!==S.email)note+='，'+(S.names[who]||who)+' 記錄'
+ return btn((img?'<img src="'+url(img)+'">':icon(x.t+5))+'<span>'+esc(title(x))+'<small>'+esc(note)+'</small></span><em>'+esc(right)+'</em>',"edit("+x.t+",'"+x.id+"')",'list t'+x.t)
+}).join('')||(query?'<p class=muted>找不到「'+esc(query)+'」，換個關鍵字試試。</p>':emptyArt(page?'這裡還沒有紀錄。':'還沒有紀錄，從一張圖片開始吧。'))}
+function repeatTrip(){
+ let y=all(0).sort((a,b)=>((b.date+(b.start||'00:00'))+(b.createdAt)).localeCompare((a.date+(a.start||'00:00'))+a.createdAt))[0]
+ if(!y)return
+ let x={...fresh(0),source:'手動'}
+ for(let k of ['from','to','cat','km','min','kwh','pct'])if(has(y[k]))x[k]=y[k]
+ edit(0,null,x)
+}
+function repeatBtn(){return all(0).length?btn('↻ 再記上一筆','repeatTrip()','sub'):''}
+
+function go(i,t=groups[i][0]){if(i===2||i===3||i===4&&[2,5,8].includes(t))i=1;if(box.open)box.close();page=i;tab=t;query=kind='';render();scrollTo(0,0)}
+fields[2].push(['until','保險到期日','d'])
+fields[4].push(['fav','收藏地點','b'])
+const choices=(a,action,sel)=>'<div class=chips>'+a.map(([i,n])=>btn(esc(n),action+'('+i+')',i===sel?'active':'')).join('')+'</div>'
+function pick(t){return '<label class="pick '+(t===undefined?'':'primary')+'">'+glyph(t===undefined?'photo':t?'charge':'trip')+(t===undefined?'從照片選取':t?'匯入充電帳單':'匯入 Dashla')+'<input style="display:none" type=file accept="image/*,.zip" multiple onchange="intake([...this.files]);this.value=null"></label>'}
+function heading(n,b=''){return '<div class=row><h2>'+n+'</h2>'+b+'</div>'}
+function periodUI(n){if(tab===7)return '<h1>到期提醒</h1><p class=note>提醒不受期間篩選</p>';return '<div class=row><h1>'+n+'</h1>'+btn('‹','monthStep(-1)')+'<select onchange="period=this.value;render()">'+opts(periods,period)+'</select>'+btn('›','monthStep(1)')+'</div>'+(period==='自訂'?'<div class=range><label>開始'+dateBox('onchange="lo=this.value;render()"',lo)+'</label><label>結束'+dateBox('onchange="hi=this.value;render()"',hi)+'</label></div>':'')}
+
+function monthStep(n){
+ let d=new Date((period==='自訂'&&lo?lo:today()).slice(0,7)+'-01')
+ d.setUTCMonth(d.getUTCMonth()+n-(period==='上月'?1:0));lo=d.toISOString().slice(0,10)
+ d.setUTCMonth(d.getUTCMonth()+1);hi=new Date(+d-86400000).toISOString().slice(0,10)
+ period=lo.slice(0,7)===today().slice(0,7)?'本月':'自訂';render()
+}
+function reminders(){
+ let pol=new Map
+ for(let x of all(2))if(x.cat==='保險'&&x.until){
+ let k=JSON.stringify([x.vendor||'',x.title||'']),prev=pol.get(k)
+ if(!prev||prev.until<x.until)pol.set(k,{...x,next:x.until})
+ }
+ return [...data.rows.filter(x=>!x.done&&(x.t===7||x.t===5&&(x.next||has(x.target)))),...pol.values()]
+}
+
+const menu=[[9,'保險保固'],[7,'到期提醒']],KINDS=[[8,'全部'],[0,'行車'],[1,'充電'],[2,'費用'],[5,'保養'],[4,'車宿'],[3,'旅遊'],[11,'收藏'],[12,'照片']]
+function render(){
+urls.forEach(URL.revokeObjectURL);urls=[];paintCloud()
+let gate=needLogin();document.body.classList.toggle('gate',gate);if(gate){$('#log').hidden=true;return $('main').innerHTML=loginForm(true)}
+$('nav').innerHTML=[['home',0],['log',1],['plus',-1],['stats',5],['car',4]].map(([g,i])=>i<0?'<button class=plus aria-label="新增紀錄" onclick="addUI()"><span>'+glyph(g)+'</span></button>':btn(glyph(g)+pages[i],'go('+i+')',page===i?'active':'')).join('')
+let a=view(),h=''
+if(!page){
+let due=all(1).filter(x=>!home(x)&&!has(x.paid)),r=reminders().filter(x=>status(x)!=='未到期'),note=S.email?'':backupNote()
+h+=periodUI('用車概況')+hero(stats(a),a)+btn(glyph('paste')+'貼上圖片','pasteImage()','primary wide1 edit')
+if(due.length||r.length||note)h+=heading('待辦',btn('全部提醒','go(4,7)','sub'))+(due.length?list(due):'')+(r.length?list(r,true):'')+note
+h+=heading('最近紀錄',btn('看全部','go(1)','sub'))+list(a.filter(x=>x.t!==7&&!due.includes(x)).slice(0,5))
+}else if(page===5)h+=periodUI('統計')+report(a)
+else if(page===4&&tab===10){
+h+='<h1>愛車</h1><div class=photo><img src="'+picUrl()+'" alt="'+esc(car().model)+'"></div><div class="row edit"><label class=pick>更換車照<input style="display:none" type=file accept="image/*" onchange="this.files[0]&&setPic(this.files[0]);this.value=null"></label>'+(myPic()?btn('恢復預設','setPic()'):'')+'</div>'+list([car()])+menu.map(([i,n])=>btn(glyph(i===9?'shield':'bell')+'<span>'+n+'</span>›','go(4,'+i+')','list')).join('')+heading('設定')+btn('<span>帳號與同步<small>'+(S.email?esc(S.email):API?'尚未登入':'尚未連接 Google')+'</small></span>›','accountUI()','list')+[['車輛資料與常用選項',"edit(6,car().id)"],['圖片辨識設定','smartUI()'],['匯出報表與備份','exportsUI()']].map(([n,f])=>btn('<span>'+n+'</span>›',f,'list')).join('')+'<p class=credit>版本 V1.5.2'+(myPic()?'':'<br>預設車照：<a href="https://commons.wikimedia.org/wiki/File:Model_Y_Junifer_Stealth_Grey_(6).jpg" target=_blank rel=noopener>Damian B Oh</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/" target=_blank rel=noopener>CC BY-SA 4.0</a>，已裁切、模糊背景車牌並加上暗色漸層')+'</p>'
+}else{
+if(page===4)h+=btn('‹ 愛車','go(4)','sub')
+h+=periodUI(page===4?menu.find(v=>v[0]===tab)[1]:'紀錄')
+if(page===1)h+='<div class=filter>'+KINDS.map(([i,n])=>btn(n,'go(1,'+i+')',i===tab?'active':'')).join('')+'</div>'
+if(tab<2){let b=a.filter(x=>x.t===tab);h+=tabSum(b,b.filter(x=>has(x.paid)&&x.kwh>0),stats(b))}
+if(tab===9)h+='<p class=muted>保固隨保養、車輛資料或其他事件記錄，會自動列在這裡。</p>'+btn('新增保險','edit(9)','primary edit')
+if(tab===7)h+=btn('新增提醒','edit(7)','primary edit')
+if(tab===11)h+='<p class=muted>在車宿或旅遊勾選「收藏地點」就會出現在這裡。</p>'
+h+='<input id=find type=search placeholder="搜尋日期、名稱、地點或備註" oninput="query=this.value;results()"><div id=items></div>'
+}
+$('main').innerHTML=h;$('#log').hidden=!(page===4&&tab===10)
+if($('#find')){$('#find').value=query;results()}
+if(page===1)$('.filter .active')?.scrollIntoView({block:'nearest',inline:'center'})}
+function tabSum(b,c,m){let u=ratio(sum(c,x=>x.paid),sum(c,x=>x.kwh)),v=(tab?[['充電',m['充電 kWh'],x=>mv(x,'度')],['實付',b.length?1:null,()=>cv(b)],['每度',u,x=>mv(x,'元')]]:[['里程',m['行駛里程 km'],x=>mv(x,'公里')],['平均能耗',m['加權 Wh/km'],x=>mv(x,'Wh/km')],['時間',m['行駛分鐘'],x=>x>=60?mv(x/60,'小時'):mv(x,'分鐘')]]).filter(x=>has(x[1]));return v.length?'<div class=metrics>'+v.map(x=>'<div><small>'+x[0]+'</small><b>'+x[2](x[1])+'</b></div>').join('')+'</div>'+(tab&&m['待補實付筆數']?'<p class=warn>'+m['待補實付筆數']+' 筆待補實付</p>':'')+btn('看統計圖表','go(5)','sub'):''}
+function results(){let a=view()
+if(tab===7)a=[...reminders(),...all(7).filter(x=>x.done)]
+else if(tab===8)a=sorted([...a,...(range(car())?[car()]:[])])
+else if(tab===9)a=[...(car().warranty?[car()]:[]),...a].filter(x=>x.cat==='保險'||x.cat==='保固'||x.warranty).map(x=>({...x}))
+else if(tab===2)a=a.filter(x=>has(fee(x))).map(x=>x.t===3?{...x,links:[]}:x)
+else a=a.filter(x=>tab===11?x.fav:tab===12?[3,4].includes(x.t)&&x.files.some(f=>f.type.startsWith('image/')):x.t===tab)
+a=a.filter(x=>[title(x),...Object.entries(x).filter(([k])=>!['files','id','createdAt','updatedAt'].includes(k)).map(([,v])=>v)].join(' ').toLowerCase().includes(query.toLowerCase()))
+$('#items').innerHTML=tab===12?a.map(x=>x.files.filter(f=>f.type.startsWith('image/')).map(f=>btn('<img src="'+url(f)+'"><span>'+esc(title(x))+'</span>›',"edit("+x.t+",'"+x.id+"')",'list')).join('')).join('')||'<p>尚無生活照片</p>':list(a,tab===7)}
+function formUI(t){
+let ins=t===2&&draft.cat==='保險',keys=(ins?'vendor amount until date cat':['date km from to cat','date vendor kwh paid','date cat amount','title date until place fav links','date place nights s e fav','date title odo amount','model made date odo','title date target done','date cat title until'][t]).split(' ')
+let scan=t===0&&!smart&&files.length&&draft.source==='Dashla 圖片'&&['pct','min','speed','kwh','wh'].some(k=>has(draft[k]));if(scan)keys=['date','km']
+let labels=ins?{vendor:'保險公司!',amount:'保費!',date:'付款日期!',until:'到期日!'}:t===4?{s:'睡前電量 %',e:'起床電量 %',charged:'期間曾充電？'}:t===5?{title:'保養項目!',odo:'當時總里程 km',amount:'實際金額'}:t===1?{paid:'實際付款（未知留白）',kwh:'充電度數 kWh'}:{}
+function field(k){let f=fields[t].find(x=>x[0]===k);if(!f)return ''
+if(ins&&k==='cat')return '<input type=hidden name=cat value="保險">'
+let vals=[...new Set([...all(t).reverse().map(y=>y[k]),...(k==='cat'?classes[t].split(' '):k==='vendor'&&t===1&&!ins?['EVOASIS','全國特急電']:[])].filter(Boolean))].slice(0,4)
+if(k==='vendor'&&t===1)vals=[...new Set(['特斯拉超充','家充',...all(1).sort((a,b)=>b.updatedAt.localeCompare(a.updatedAt)).map(x=>x.vendor).filter(Boolean)])].slice(0,5)
+if(t===5&&k==='title')vals=[...new Set([...vals,...classes[5].split(' ')])].slice(0,6)
+return input(draft,[k,labels[k]||f[1],f[2]])+((['from','to','vendor','place','cat'].includes(k)||t===5&&k==='title')&&vals.length?'<div class=chips>'+vals.map(v=>'<button type=button onclick="choose(this,\''+k+'\')">'+esc(v)+'</button>').join('')+'</div>':'')}
+let summary=scan?['pct','min','speed','kwh','wh'].filter(k=>has(draft[k])).map(k=>esc(fields[0].find(f=>f[0]===k)[1])+' '+esc(draft[k])).join(' · '):''
+return keys.map(k=>t===4&&k==='s'?'<div class=twos>'+field('s')+field('e')+'</div>':k==='e'?'':field(k)).join('')+(summary?'<p>'+summary+'</p>':'')+(t===5?'<label><input type=checkbox id=syncOdo>同步更新愛車總里程</label>':'')+'<details><summary>'+(scan?'修正辨識結果與補充資料':t===4?'費用、心得與進階耗電':'更多資料與備註')+'</summary>'+fields[t].filter(f=>!keys.includes(f[0])).map(f=>field(f[0])).join('')+'</details>'}
+function choose(b,k){let f=$('#editor').elements[k];f.value=b.textContent;f.dispatchEvent(new Event('input',{bubbles:true}))}
+function recommend(){if(draft.t!==3)return;let f=$('#editor').elements,n=0
+for(let el of document.querySelectorAll('#links input')){let x=by(el.value),ok=x.date>=f.date.value&&x.date<=(f.until.value||f.date.value);el.parentNode.hidden=!ok&&!el.checked;if(ok)n++}
+$('#links summary').textContent='日期內推薦 '+n+' 筆 · 勾選關聯'}
+function detail(x){return (x.t===1&&x.source===auto?'家充自動估算　':'')+fields[x.t].filter(([k])=>has(x[k])).map(([k,n])=>esc(n.replace('!',''))+' '+esc(k==='links'?linked(x).map(title).join('、'):x[k])).join('　')}
+
+
+let draft,files,pending=false
+if(window.visualViewport){let adjust=()=>{if(box.open)box.style.maxHeight=Math.round(visualViewport.height*.92)+'px'};visualViewport.addEventListener('resize',adjust);box.addEventListener('focusin',e=>{if(e.target.matches('input,textarea'))setTimeout(()=>{adjust();if(document.activeElement===e.target)e.target.scrollIntoView({block:'center'})},300)})}
+function popup(h){box.innerHTML=h;if(!box.open){box.tabIndex=-1;box.showModal();box.focus()}box.scrollTop=0}
+function input(x,[k,label,type]){
+let v=x[k]??'',t=x.t,req=label.includes('!'),n=' name="'+k+'" '+(req?'required ':'')+' ',a=[]
+if(k==='cat')a=[...classes[t].split(' '),...all(t).map(y=>y.cat)]
+if(t===1&&['vendor','place'].includes(k))a=(car()[k==='vendor'?'vendors':'stations']||'').split('\n')
+if(['from','to'].includes(k))a=[...all(0).flatMap(y=>[y.from,y.to]),...(car().aliases||'').split('\n').map(s=>s.split('=')[0])]
+let select=type==='ac'?['','AC','DC']:type==='q'?['','是','否']:type==='r'?['','1','2','3','4','5']:null
+if(k==='odoEnd')label='結束總里程 km';if(type==='l')return '<details open class=wide id=links><summary>依日期推薦 · 點選加入</summary>'+sorted(data.rows.filter(y=>[0,1,2,4].includes(y.t))).map(y=>'<label><input type=checkbox name=links value="'+y.id+'" '+(v.includes(y.id)?'checked':'')+'>'+esc(y.date+' '+types[y.t]+' '+title(y))+'</label>').join('')+'</details>'
+let num='npfiz'.includes(type||' '),attr=num?'number '+(type==='f'?'':'inputmode=decimal ')+'step='+(type==='i'||type==='z'?'1':'any')+(type==='f'?'':' min='+(type==='i'?1:0))+(type==='p'?' max=100':type==='z'?' max=59':''):({d:'date',m:'month',t:'time',b:'checkbox'})[type]||'text'
+if(type==='d')return '<label>'+label.replace('!',' *')+dateBox(n+(req?'data-keep':''),v)+'</label>'
+return '<label class="'+(type==='a'?'wide':'')+'">'+label.replace('!',' *')+(type==='r'?'（1–5）':'')+(select?'<select'+n+'>'+opts(select,String(v))+'</select>':type==='a'?'<textarea'+n+'>'+esc(v)+'</textarea>':'<input type='+attr+n+'value="'+esc(type==='b'?'是':v)+'" '+(type==='b'&&v?'checked':'')+(a.length?' list="dl'+k+'"':'')+'>'+(a.length?'<datalist id="dl'+k+'">'+opts([...new Set(a.filter(Boolean))])+'</datalist>':''))+'</label>'}
+function edit(t,id,pre,msg=''){if(!smart||smart.x!==pre||!pre)smart=null;if(t===9){t=2;pre={...fresh(2),cat:'保險'};msg='保費會自動列入費用。'}
+draft=id?by(id):pre||{...fresh(t),source:'手動',...(t===4?{nights:1}:{})};files=draft.files.slice()
+popup('<div class=row><h2>'+(id?'編輯':pre&&draft.cat!=='保險'?'確認':'新增')+(t===2&&draft.cat==='保險'?'保險':types[t])+'</h2>'+btn('關閉','discard()')+'</div>'+(msg?'<p class=warn>'+esc(msg)+'</p>':'')+'<div id=photos></div><form id=editor><div class=fields>'+formUI(t)+'</div><p><label>照片或單據（選填）<input id=attach type=file multiple></label></p><div id=calc></div><div class="row foot"><button type=button onclick="skipEdit()">'+(queue.length?'跳過':'取消')+'</button>'+(id&&t!==6?'<button type=button onclick="removeRow()">刪除</button>':'')+'<button class=primary>確認儲存</button></div></form>')
+$('#attach').onchange=async e=>{let el=e.target;el.disabled=true;try{for(let f of el.files)files.push(await fileObj(f));photos()}catch(err){alert(err.message)}finally{el.value='';el.disabled=false}}
+if(!t){let hint=()=>{let x=read(),r=all(0).find(y=>y.from===x.from&&y.to===x.to&&y.cat);if(r&&!x.cat)$('#editor').elements.cat.placeholder='建議 '+r.cat};$('#editor').addEventListener('input',hint)}
+$('#editor').oninput=()=>{preview();recommend()};$('#editor').onsubmit=save;photos();preview();recommend()
+initial=formState()
+
+if(t===1&&draft.source===auto){$('#editor').elements.paid.value=draft.paid??'';$('#editor').elements.paid.addEventListener('input',()=>{paidTouched=true})}
+paidTouched=false;preview()}
+
+function photos(){$('#photos').innerHTML=files.map((f,i)=>{let u=url(f);return '<div>'+(f.type.startsWith('image/')?'<button type=button onclick="let i=this.firstChild;i.style.width=i.style.width===&quot;92px&quot;?&quot;100%&quot;:&quot;92px&quot;;i.style.height=i.style.width===&quot;92px&quot;?&quot;92px&quot;:&quot;auto&quot;;i.style.maxHeight=&quot;none&quot;"><img style="width:92px;height:92px;object-fit:contain" src="'+u+'"></button><br>':'')+'<a style="color:var(--a)" href="'+u+'" download="'+esc(f.name)+'">'+esc(f.name)+'</a> '+btn('移除','files.splice('+i+',1);photos()')+'</div>'}).join('')}
+function read(){let f=new FormData($('#editor')),x={...draft,files,updatedAt:now()};for(let [k,l,t] of fields[x.t]){let v=f.get(k);delete x[k];if(t==='l')x.links=f.getAll(k);else if(has(v)&&v.trim())x[k]='npfiz'.includes(t||' ')?Number(v):v.trim()}return x}
+function derived(x){return !x.t?{'預估電費NT$':cost(x)}:x.t===1?{'實付元/度':ratio(x.paid,x.kwh),'估價NT$':has(x.price)&&has(x.kwh)?x.price*x.kwh-(x.discount||0):null,'回饋後NT$':has(x.paid)?x.paid-(x.reward||0):null,'含停車NT$':has(x.paid)?fee(x):null}:x.t===4?{'SOC估算kWh':estimate(x),'每小時kWh':ratio(energy(x),x.hours),'預估電費NT$':cost(x),'實際支出NT$':fee(x)}:x.t===3?{'彙總里程km':distance(x),'含關聯支出NT$':total(x)}:{}}
+function preview(){let x=read(),rec=!x.t&&all(0).find(y=>y.from===x.from&&y.to===x.to&&y.cat)
+if(x.source===auto&&!paidTouched&&x.kwh!==draft.kwh)delete x.paid
+let hint=home(x)&&!has(x.paid)?(has(homePrice(x))?'家充估算實付 NT$ '+fmt(homePrice(x)):'請填度數或在車輛設定填入電價'):x.source===auto&&home(x)&&!paidTouched?'家充估算實付 NT$ '+fmt(x.paid):''
+$('#calc').innerHTML=(hint?'<p class=warn>'+hint+'</p>':'')+(rec&&!x.cat?'<small>依相同路線推薦「'+esc(rec.cat)+'」</small>':'')+(x.t===4?'<small>僅在確認未充電且已設定容量時估算，實測優先。</small>':'')+Object.entries(derived(x)).filter(([,v])=>has(v)).map(([k,v])=>'<div>'+k+'　<b>'+fmt(v)+'</b></div>').join('')}
+function valid(x){
+if(x.odoDate!=null&&(typeof x.odoDate!=='string'||!/^\d{4}-\d\d-\d\d$/.test(x.odoDate)||!Number.isFinite(Date.parse(x.odoDate)))||x.placeholder!=null&&typeof x.placeholder!=='boolean')throw Error('車籍日期或狀態錯誤')
+if(x.source!=null&&typeof x.source!=='string'||x.cat!=null&&typeof x.cat!=='string'||x.links!=null&&x.t!==3)throw Error('來源或關聯格式錯誤')
+if(!Number.isInteger(x.t)||!fields[x.t]||!Array.isArray(x.files))throw Error('紀錄格式錯誤')
+for(let [k,l,t] of fields[x.t]){let v=x[k];if(!has(v)){if(l.includes('!'))throw Error('請填寫'+l.replace('!',''));continue}
+if(t==='t'&&!/^([01]\d|2[0-3]):[0-5]\d$/.test(v)||t==='m'&&!/^\d{4}-(0[1-9]|1[0-2])$/.test(v)||t==='ac'&&!['AC','DC'].includes(v)||t==='b'&&v!=='是')throw Error('欄位格式錯誤 '+l)
+if(t==='l'?!Array.isArray(v)||new Set(v).size!==v.length:'npfiz'.includes(t||' ')?!Number.isFinite(v)||t!=='f'&&v<0||t==='i'&&(!Number.isInteger(v)||v<1)||t==='p'&&v>100||t==='z'&&(!Number.isInteger(v)||v>59):typeof v!=='string'||!v.trim()||t==='d'&&(!/^\d{4}-\d\d-\d\d$/.test(v)||new Date(v).toISOString().slice(0,10)!==v)||t==='q'&&!['是','否'].includes(v)||t==='r'&&!/^[1-5]$/.test(v))throw Error('欄位錯誤 '+l)}
+if(x.until<x.date||x.next<x.date||x.t===7&&!x.date&&!has(x.target)||x.capacity===0||x.t===1&&(x.reward>0&&(!has(x.paid)||x.reward>x.paid)||x.e<x.s)||x.t===4&&x.charged==='否'&&x.e>x.s)throw Error('請檢查日期、到期條件、電量、回饋與實付')}
+function closeEdit(){smart=null;box.close();if(queue.length)nextDraft()}
+
+let initial='',paidTouched=false
+function formState(){return JSON.stringify([[...new FormData($('#editor'))],files.map(f=>f.hash),$('#syncOdo')?.checked])}
+function dirty(){return box.open&&$('#editor')&&initial!==formState()}
+function discard(){
+ if(pending||$('#attach')?.disabled)return
+ if(queue.length?!confirm('還有 '+queue.length+' 張未處理，確定全部放棄？'):dirty()&&!confirm('尚未儲存，確定放棄變更？'))return
+ queue=[];smart=null;runId++;box.close()
+}
+function skipEdit(){if(!pending&&!$('#attach').disabled&&(!dirty()||confirm('尚未儲存，確定放棄變更？')))closeEdit()}
+box.oncancel=e=>{if($('#editor')||smart){e.preventDefault();discard()}else if($('#busyText')){e.preventDefault();cancelRun()}}
+window.addEventListener('beforeunload',e=>{if(dirty()||pending||writing||queue.length){e.preventDefault();e.returnValue=''}})
+
+async function save(e){e.preventDefault();if(pending||$('#attach').disabled)return;pending=true
+try{let x=read()
+if(x.t===6){delete x.placeholder;if(smart){x.odoDate=draft.odoDate||today();if(!has(x.odo))throw Error('請填寫里程');if(x.odo<(car().odo??0)&&!confirm('低於愛車目前總里程，仍要更新？'))return}else if(x.odo!==draft.odo)x.odoDate=today()}
+if(x.t===1){
+ if(x.source===auto&&home(x)&&!paidTouched&&x.kwh!==draft.kwh)delete x.paid
+ if(!has(x.paid)&&has(homePrice(x))){x.paid=homePrice(x);x.source=auto}
+ else if(x.source===auto&&(!home(x)||paidTouched||!has(x.paid)))x.source='手動'
+}
+if(x.t===5&&!x.cat)x.cat=x.title;if(x.t===4&&!x.title)x.title=x.place;valid(x);if(new Set(files.map(f=>f.hash)).size!==files.length)throw Error('請移除重複附件')
+for(let y of data.rows.filter(y=>y.id!==x.id)){
+if(y.files.some(f=>files.some(g=>g.hash===f.hash||g.originalHash===f.hash||f.originalHash===g.hash||!!f.originalHash&&g.originalHash===f.originalHash))&&!confirm('相同附件已存在於 '+title(y)+'，仍要儲存？'))return
+if(x.t===y.t&&x.date===y.date&&(!x.t&&x.from===y.from&&x.to===y.to&&x.km===y.km||x.t===1&&x.vendor===y.vendor&&x.kwh===y.kwh||x.t===2&&x.cat===y.cat&&x.amount===y.amount)&&!confirm('疑似重複紀錄，仍要儲存？'))return}
+let rows=data.rows.filter(y=>y.id!==x.id)
+if(x.t===5&&$('#syncOdo')?.checked&&has(x.odo)){
+ if(x.odo<(car().odo??0)&&!confirm('低於愛車目前總里程，仍要同步？'))return
+ rows=rows.map(y=>y.t===6?{...y,odo:x.odo,odoDate:x.date,placeholder:false,updatedAt:now()}:y)
+}
+await commit([...rows,x]);navigator.storage?.persist?.().catch(()=>{});render();closeEdit()}catch(e){alert(e.message)}finally{pending=false}}
+async function removeRow(){if(confirm('刪除這筆紀錄、附件及旅遊中的引用？')){await commit(data.rows.filter(x=>x.id!==draft.id).map(x=>x.links?.includes(draft.id)?{...x,links:x.links.filter(i=>i!==draft.id),updatedAt:now()}:x));render();closeEdit()}}
+async function hash(b){return [...new Uint8Array(await crypto.subtle.digest('SHA-256',await b.arrayBuffer()))].map(v=>v.toString(16).padStart(2,'0')).join('')}
+
+async function decodePhoto(f){
+ let im=new Image(),u=URL.createObjectURL(f)
+ try{await new Promise((ok,no)=>{im.onload=ok;im.onerror=()=>no(Error('無法讀取照片，請改選 JPEG、PNG 或 WebP'));im.src=u});return im}finally{URL.revokeObjectURL(u)}
+}
+async function fileObj(f){
+ let originalHash=await hash(f),blob=f,name=f.name
+ if(f.type.startsWith('image/')||/\.(jpe?g|png|webp|heic|gif|avif)$/i.test(name)){
+ let im=await decodePhoto(f),scale=Math.min(1,1600/Math.max(im.width,im.height)),c=document.createElement('canvas')
+ c.width=Math.max(1,Math.round(im.width*scale));c.height=Math.max(1,Math.round(im.height*scale))
+ c.getContext('2d').drawImage(im,0,0,c.width,c.height)
+ blob=await new Promise(ok=>c.toBlob(ok,'image/webp',.82))
+ if(!blob)throw Error('照片轉換失敗，請重試')
+ if(blob.type!=='image/webp'){let g=c.getContext('2d');g.globalCompositeOperation='destination-over';g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);blob=await new Promise(ok=>c.toBlob(ok,'image/jpeg',.85));if(!blob)throw Error('照片轉換失敗，請重試')}
+ name=name.replace(/\.[^.]+$/,'')+(blob.type==='image/webp'?'.webp':'.jpg')
+ }
+ return {name,type:blob.type,blob,hash:blob===f?originalHash:await hash(blob),originalHash}
+}
+
+/* ===== V1.3 圖片匯入、確認卡片 ===== */
+let smart=null,runId=0
+const KIND=[['trip',0,'行程'],['charge',1,'充電'],['expense',2,'費用'],['service',5,'保養'],['odo',6,'里程']],
+RL={date:['日期'],from:['出發地'],to:['目的地'],km:['里程','km'],min:['時間',v=>v>=60?Math.floor(v/60)+' 小時 '+v%60+' 分（'+v+' 分鐘）':v+' 分鐘'],speed:['平均時速','km/h'],pct:['電量消耗','%'],kwh:['耗電','kWh'],wh:['平均能耗','Wh/km'],vendor:['業者'],place:['站點'],start:['開始'],end:['結束'],s:['開始電量','%'],e:['結束電量','%'],sec:['秒','秒'],bill:['計費總額','元'],invoice:['發票金額','元'],paid:['實付','元'],method:['付款方式'],cat:['類別'],amount:['金額','元'],title:['項目'],odo:['里程','km']},
+ORDER={0:'date from to km min speed pct kwh wh',1:'date vendor place start end min sec kwh s e cat bill invoice paid method',2:'date cat amount vendor title method until',5:'date title cat odo amount vendor',6:'odo'}
+const cap=()=>car().capacity>0?car().capacity:0
+const cloudCfg=()=>{try{return JSON.parse(localStorage.tll13cloud||'{}')}catch{return {}}}
+function known(k){return [...new Set(k==='place'?all(1).map(x=>x.place):all(0).flatMap(x=>[x.from,x.to]))].filter(Boolean)}
+function distanceOf(a,b){let p=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let q=[i];for(let j=1;j<=b.length;j++)q[j]=Math.min(q[j-1]+1,p[j]+1,p[j-1]+(a[i-1]!==b[j-1]));p=q}return p[b.length]}
+function similar(k,v){return known(k).filter(x=>x!==v).map(x=>[distanceOf(x,v),x]).filter(([d])=>d<=(v.length>=8?2:1)&&d<v.length*.4).filter(([,x])=>x.replace(/\D/g,'')===v.replace(/\D/g,'')).sort((a,b)=>a[0]-b[0])[0]?.[1]}
+function toDraft(res,files,base){
+ let k=KIND.find(x=>x[0]===res.type);if(!k)return null
+ let t=k[1],x
+ if(t===6)x={...car(),files:[...car().files,...files.filter(f=>!car().files.some(g=>g.hash===f.hash))],odo:res.f.odo,odoDate:res.f.odoDate||today()}
+ else{x={...fresh(t),date:'',source:t?'圖片辨識':'Dashla 圖片',files};for(let [n] of fields[t])if(has(res.f[n]))x[n]=res.f[n]}
+ for(let n of ['from','to','place'])if(x[n]&&t<2&&res.state[n]!=='check'){let y=similar(n,x[n]);if(y){res.state[n]='check';res.why[n]='與常用地點「'+y+'」相近，請確認';res.near={...res.near,[n]:y}}else if(!known(n).includes(x[n])){res.state[n]='new';res.why[n]='第一次出現的地點'}}
+ return x
+}
+function busy(msg){popup('<div class=row><h2>智慧匯入</h2>'+btn('取消','cancelRun()')+'</div><section class=scan><div class=run><i></i></div><b id=busyText>'+esc(msg)+'</b><p class=note>圖片在這支手機上辨識，不會上傳。第一次使用需下載約 6 MB 的辨識元件。</p></section>')}
+function cancelRun(){if(queue.length&&!confirm('還有 '+queue.length+' 張未處理，確定全部放棄？'))return;runId++;queue=[];smart=null;box.close()}
+function job(q){return q.job=q.job||(async()=>{
+ let files=[await fileObj(q.file)],res
+ try{res=await SMART.image(q.file,{capacity:cap(),progress:m=>{q.msg=m;let e=$('#busyText');if(e&&q.on)e.textContent=q.label+' · '+m}})}
+ catch(e){res={type:'unknown',f:{},state:{},why:{},raw:'',error:e.message}}
+ return {files,res}})()}
+async function nextDraft(){
+ let q=queue.shift(),id=runId;smart=null
+ if(q.x)return edit(q.x.t,null,q.x,q.msg+'　剩餘 '+queue.length+' 張')
+ q.on=true;q.label='第 '+(q.i+1)+'／'+q.n+' 張';busy(q.label+' · '+(q.msg||'準備中'))
+ try{let {files,res}=await job(q);if(id!==runId)return
+ q.on=false;if(queue[0]&&!queue[0].x)job(queue[0]).catch(()=>{})
+ show(res,files,q)
+ }catch(e){if(id!==runId)return;alert('這張圖片無法讀取：'+e.message);if(queue.length)nextDraft();else box.close()}
+}
+function show(res,files,q){
+ let x=toDraft(res,files);smart={res,files,q,x}
+ if(!x)return unknownCard()
+ edit(x.t,null,x);decorate()
+}
+function kinds(sel){return '<div class=chips>'+KIND.map(([k,,n])=>'<button type=button class="'+(k===sel?'active':'')+'" onclick="setKind(\''+k+'\')">'+n+'</button>').join('')+'</div>'}
+function tools(){return '<div class=chips>'+'<button type=button onclick="again()">↻ 重新辨識</button><button type=button onclick="pasteUI()">貼上原況文字</button>'+(cloudCfg().url&&cloudCfg().on?'<button type=button onclick="viaCloud()">雲端辨識（上傳此圖）</button>':'')+'</div>'}
+function unknownCard(){
+ let {files,res}=smart
+ popup('<div class=row><h2>這張圖片是哪一種？</h2>'+btn('關閉','discard()')+'</div><p class=warn>'+esc(res.error||'未能判斷圖片類型，請選擇後填寫。')+'</p><img class=thumb onclick="zoom(this)" src="'+url(files[0])+'">'+kinds('')+tools()+(res.raw?'<details><summary>辨識原文</summary><pre>'+esc(res.raw)+'</pre></details>':'')+'<div class="row foot">'+btn(queue.length?'跳過':'取消','closeEdit()')+'</div>')
+}
+function setKind(k){
+ let {res,files,q}=smart;if(res.type===k)return
+ if(dirty()&&!confirm('更改類型會清除已修改的內容，要繼續嗎？'))return
+ let r=SMART.text(res.raw||'',{capacity:cap(),type:k});for(let n in r.f)if(r.state[n]==='ok'){r.state[n]='check';r.why[n]='更改類型後重新解析，請核對'}
+ show(r,files,q)
+}
+async function again(){
+ let {q,files}=smart;if(dirty()&&!confirm('重新辨識會清除已修改的內容，要繼續嗎？'))return
+ let id=runId;if(!q.file)return alert('找不到原圖，請重新匯入')
+ q.job=null;q.on=true;q.label='重新辨識';busy('重新辨識')
+ try{let r=await job(q);if(id===runId){q.on=false;show(r.res,files,q)}}catch(e){if(id===runId){alert(e.message);show(smart.res,files,q)}}
+}
+function pasteUI(){
+ let {files}=smart
+ popup('<div class=row><h2>貼上原況文字</h2>'+btn('返回','show(smart.res,smart.files,smart.q)')+'</div><img class=thumb onclick="zoom(this)" src="'+url(files[0])+'"><p class=note>在「照片」長按圖中文字、全選並拷貝，或使用捷徑「從影像擷取文字」，再貼到下方。</p><textarea id=live rows=9 placeholder="在這裡貼上"></textarea><div class="row foot">'+(navigator.clipboard?.readText?btn('讀取剪貼簿','readClip()'):'')+btn('解析','useText()','primary')+'</div>')
+}
+async function readClip(){try{$('#live').value=await navigator.clipboard.readText()}catch{alert('無法讀取剪貼簿，請長按輸入框貼上')}}
+function useText(){let s=$('#live').value;if(!s.trim())return alert('請先貼上文字');let r=SMART.text(s,{capacity:cap()});if(r.type==='unknown')r.error='文字中找不到可辨識的內容，請選擇類型後填寫。';show(r,smart.files,smart.q)}
+async function viaCloud(){
+ let c=cloudCfg(),{q,files}=smart,id=runId;if(dirty()&&!confirm('重新辨識會清除已修改的內容，要繼續嗎？'))return
+ let keep=smart.res;busy('雲端辨識中');$('.scan .note').textContent='只會上傳這一張圖片到您自己的後端，不含其他用車紀錄。'
+ try{
+ let im=await decodePhoto(q.file),k=Math.min(1,1600/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=im.width*k;cv.height=im.height*k;cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height)
+ let b=await new Promise(ok=>cv.toBlob(ok,'image/jpeg',.88)),ctl=new AbortController,tm=setTimeout(()=>ctl.abort(),45000)
+ let r=await fetch(c.url,{method:'POST',signal:ctl.signal,headers:{'content-type':'application/json',authorization:'Bearer '+(c.key||'')},body:JSON.stringify({mime:'image/jpeg',image:await b64(b)})}).finally(()=>clearTimeout(tm))
+ let o=await r.json().catch(()=>({}));if(!r.ok)throw Error(o.error||'雲端服務錯誤 '+r.status)
+ if(id===runId)show(SMART.cloud(o,{capacity:cap()}),files,q)
+ }catch(e){if(id===runId){alert('雲端辨識失敗：'+(e.name==='AbortError'?'逾時':e.message)+'。可繼續手動修正。');show(keep,files,q)}}
+}
+function zoom(i){i.classList.toggle('full')}
+const shown=(k,v)=>{if(!has(v))return '—';let u=RL[k]?.[1];if(typeof u==='function')return u(+v);if(k==='kwh'&&draft.t===1)u='度';return String(v)+(u?' '+u:'')}
+function decorate(){
+ let {res,x}=smart,form=$('#editor'),fs=form.querySelector('.fields'),d=fs.querySelector('details'),recs=document.createElement('div'),n=0,only=ORDER[x.t].split(' ')
+ recs.id='recs'
+ for(let k of only){let el=form.elements[k];if(!el||el.type==='hidden'||!(has(x[k])||res.state[k]))continue
+ let lab=el.closest('label');if(!lab)continue
+ let chips=lab.nextElementSibling;chips=chips&&chips.classList.contains('chips')?chips:null
+ let st=has(x[k])?res.state[k]||'ok':'miss',row=document.createElement('div'),bad=st==='check'||st==='miss';if(bad)n++
+ row.className='rec '+st;row.innerHTML='<button type=button><span>'+esc((k==='kwh'&&x.t===1?'充電度數':RL[k]?.[0])||k)+'</span><b></b><i>'+({ok:'✓',new:'新地點',infer:'推定',check:'請確認',miss:'未讀到'}[st])+'</i></button>'+(res.why[k]&&st!=='ok'&&st!=='new'?'<small>'+esc(res.why[k])+'</small>':'')+(res.near?.[k]?'<div class=chips><button type=button class=near>改用「'+esc(res.near[k])+'」</button></div>':'')+'<div class=in></div>'
+ let inn=row.querySelector('.in'),b=row.querySelector('b'),up=()=>{b.textContent=shown(k,el.value)};inn.append(lab);if(chips)inn.append(chips)
+ inn.hidden=!bad;up();el.addEventListener('input',()=>{up();if(bad&&el.value){row.classList.remove('check','miss');row.classList.add('done');row.querySelector('i').textContent='已修正'}})
+ row.querySelector('button').onclick=()=>{inn.hidden=!inn.hidden;if(!inn.hidden){el.focus();if('dt' in el.dataset)setTimeout(()=>openCal(el))}}
+ let nr=row.querySelector('.near');if(nr)nr.onclick=()=>{el.value=res.near[k];el.dispatchEvent(new Event('input',{bubbles:true}));nr.remove()}
+ recs.append(row)}
+ for(let el of [...fs.children])if(el!==d&&!el.querySelector('#syncOdo')&&!(el.matches('input[type=hidden]')))d.prepend(el)
+ d.querySelector('summary').textContent='其他欄位（選填）';fs.prepend(recs)
+ let c=res.checks||{},v=[c.energy&&x.t===0?'里程 × 平均能耗 = 耗電':'',c.speed?'里程 ÷ 時間 = 時速':'',c.energy&&x.t===1?'功率 × 時間 = 度數':'',c.time?'起訖時間 = 充電時長':'',c.money?'計費總額 = 發票金額':''].filter(Boolean)
+ $('#photos').className='mini';$('#photos').insertAdjacentHTML('beforebegin','<p class="'+(n?'warn':'good')+'">'+(n?'有 '+n+' 欄需要確認，其餘已帶入。':'已帶入全部欄位，確認後即可儲存。')+'</p>'+kinds(res.type))
+ fs.insertAdjacentHTML('beforeend',(v.length?'<p class=note>已通過交叉檢查：'+v.join('、')+'</p>':'')+tools()+'<details><summary>辨識原文（'+esc(res.engine||'')+'）</summary><pre>'+esc(res.raw||'無')+'</pre></details>')
+ let h=box.querySelector('h2');h.textContent=(x.t===6?'更新愛車里程':'確認'+types[x.t])+(queue.length?'（還有 '+queue.length+' 張）':'')
+ let a=form.querySelector('#attach')?.closest('p');if(a)d.append(a)
+ preview();initial=formState()
+}
+async function intake(fs,hint){
+ try{
+ if(!fs.length)return
+ queue=[];runId++
+ let im=[];for(let f of fs){
+ if(/\.zip$/i.test(f.name)){let z=await unpack(f);for(let p of JSON.parse(await z.get('drafts.json').text())){let b=z.get(p.file);if(await hash(b)!==p.hash)throw Error('待確認包圖片不符');if(![0,1].includes(p.t))throw Error('不支援此類別');let x=fresh(p.t);for(let [k] of fields[p.t])if(typeof p[k]==='string'||typeof p[k]==='number')x[k]=p[k];x.files=[await fileObj(new File([b],p.file,{type:'image/webp'}))];queue.push({x,msg:'原圖人工轉錄，請核對後儲存。'})}}
+ else im.push(f)}
+ im.forEach((file,i)=>queue.push({file,i,n:im.length,hint}))
+ if(queue.length)await nextDraft()
+ }catch(e){queue=[];alert('圖片或待確認包無法讀取：'+e.message)}
+}
+async function pasteImage(){
+ let items;if(!navigator.clipboard?.read)return alert('這個瀏覽器不支援貼上圖片，請改用「從照片選取」')
+ try{items=await navigator.clipboard.read()}catch(e){return alert('沒有讀到剪貼簿。請先拷貝圖片，再點「貼上圖片」，然後按一下跳出的「貼上」。')}
+ let fs=[];for(let it of items){let t=it.types.find(t=>t.startsWith('image/'));if(t){let b=await it.getType(t);fs.push(new File([b],'截圖_'+today()+'_'+(fs.length+1)+'.'+t.split('/')[1].replace('jpeg','jpg'),{type:t}))}}
+ if(!fs.length)return alert('剪貼簿裡沒有圖片，請先拷貝截圖。')
+ return intake(fs)
+}
+document.addEventListener('paste',e=>{if(box.open||e.target.matches?.('input,textarea'))return;let fs=[...(e.clipboardData?.files||[])].filter(f=>f.type.startsWith('image/'));if(fs.length){e.preventDefault();intake(fs)}})
+async function smartUI(){
+ let c=cloudCfg(),p=await navigator.storage?.persisted?.().catch(()=>null)
+ popup('<div class=row><h2>智慧匯入設定</h2>'+btn('關閉','box.close()')+'</div><section><b>本機辨識（預設）</b><p class=note>圖片留在這支手機。辨識元件第一次使用時從 jsDelivr 下載，之後由瀏覽器快取。</p></section><section><b>iPhone 原況文字（備援）</b><p class=note>捷徑：接收影像 → 從影像擷取文字 → 拷貝到剪貼板。匯入圖片後在確認卡片點「貼上原況文字」。</p></section><section><b>雲端 AI（選用，預設關閉）</b><p class=note>只在您點「雲端辨識」時上傳該張圖片到您自己的後端，再轉交 AI 服務商。不會自動上傳，也不含其他紀錄。服務商的保留規則見設定說明。</p><label>後端網址<input id=cu type=url placeholder="https://…/api/recognize" value="'+esc(c.url||'')+'"></label><label>存取密碼<input id=ck type=password autocomplete=off value="'+esc(c.key||'')+'"></label><label><input id=co type=checkbox '+(c.on?'checked':'')+'> 顯示雲端辨識按鈕</label>'+btn('儲存設定','saveCloud()','primary')+'</section><section><b>本機資料保存</b><p class=note>'+(p?'瀏覽器已同意長期保存本機資料。':'瀏覽器尚未承諾長期保存。建議加入主畫面使用，並定期完整備份。')+'</p>'+(p?'':btn('要求長期保存','keepData()'))+'</section>')
+}
+function saveCloud(){let u=$('#cu').value.trim();if(u&&!/^https:\/\//.test(u))return alert('後端網址須為 https');localStorage.tll13cloud=JSON.stringify({url:u,key:$('#ck').value,on:$('#co').checked&&!!u});box.close()}
+async function keepData(){let ok=await navigator.storage?.persist?.().catch(()=>false);alert(ok?'已取得長期保存。':'瀏覽器未同意，請加入主畫面並定期備份。');smartUI()}
+const enc=new TextEncoder(),dec=new TextDecoder(),le=(v,n=4)=>Uint8Array.from({length:n},(_,i)=>v>>>(8*i)&255),two=v=>le(v,2)
+function crc(bytes){let c=-1;for(let b of bytes){c^=b;for(let i=0;i<8;i++)c=c>>>1^(c&1?0xedb88320:0)}return ~c>>>0}
+async function zip(files){let parts=[],dir=[],pos=0
+for(let [name,file] of Object.entries(files)){let n=enc.encode(name),b=typeof file==='string'?enc.encode(file):new Uint8Array(await file.arrayBuffer()),h=[two(20),two(2048),two(0),two(0),two(33),le(crc(b)),le(b.length),le(b.length),two(n.length),two(0)]
+parts.push(le(0x04034b50),...h,n,b);dir.push(le(0x02014b50),two(20),...h,two(0),two(0),two(0),le(0),le(pos),n);pos+=30+n.length+b.length}
+let d=new Blob(dir),n=Object.keys(files).length;if(n>65534||pos+d.size>4294967295)throw Error('備份過大，請分期匯出')
+return new Blob([...parts,d,le(0x06054b50),two(0),two(0),two(n),two(n),le(d.size),le(pos),two(0)],{type:'application/zip'})}
+
+async function unpack(blob){
+ const a=new Uint8Array(await blob.arrayBuffer()),v=new DataView(a.buffer),m=new Map,u=i=>v.getUint32(i,true),w=i=>v.getUint16(i,true)
+ let end=a.length-22
+ while(end>=Math.max(0,a.length-65557)&&u(end)!==0x06054b50)end--
+ if(end<0||u(end)!==0x06054b50||end+22+w(end+20)!==a.length)throw Error('ZIP 不完整')
+ let i=u(end+16)
+ for(let j=0;j<w(end+10);j++){
+ if(u(i)!==0x02014b50||w(i+8)&1)throw Error('ZIP 格式或加密不支援')
+ let pos=u(i+42),codec=w(i+10),size=u(i+20),len=u(i+24),name=dec.decode(a.subarray(i+46,i+46+w(i+28)))
+ if(u(pos)!==0x04034b50||w(pos+8)!==codec||m.has(name))throw Error('ZIP 目錄錯誤')
+ let start=pos+30+w(pos+26)+w(pos+28),b=a.subarray(start,start+size)
+ if(codec===8){
+ if(typeof DecompressionStream==='undefined')throw Error('此瀏覽器不支援 deflate-raw，請改用新版瀏覽器')
+ let stream=new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate-raw'))
+ b=new Uint8Array(await new Response(stream).arrayBuffer())
+ }else if(codec!==0)throw Error('不支援此 ZIP 壓縮方式')
+ if(b.length!==len||crc(b)!==u(i+16))throw Error('ZIP 檢查碼錯誤')
+ m.set(name,new Blob([b]));i+=46+w(i+28)+w(i+30)+w(i+32)
+ }
+ return m
+}
+
+
+
+function tables(rows){
+let a=rows.filter(x=>x.t!==6),s={}
+function sheet(n,t,r){let keys=t===1?[...fields[t],['source','資料來源']]:fields[t],extra=Object.keys(derived({t}));s[n]=[['UUID',...keys.map(k=>k[1].replace('!','')),...extra,'附件','建立時間','更新時間'],...r.map(x=>[x.id,...keys.map(([k])=>k==='links'?x.links?.join(','):x[k]),...(x.t===t?Object.values(derived(x)):[]),x.files.map(f=>f.name).join(','),x.createdAt,x.updatedAt])]}
+for(let [i,t] of [6,0,1,2,3,4,5].entries())sheet('0'+(i+1)+' '+['車輛基本資料','行程明細','充電明細','費用明細','旅遊紀錄','車宿紀錄','保養維修'][i],t,t===2?a.filter(x=>has(fee(x))).map(x=>x.t===2?x:{...x,cat:x.t===1?'充電含停車'+(x.source===auto?'（估算）':''):types[x.t],amount:fee(x),title:title(x)}):rows.filter(x=>x.t===t))
+function special(n,re){s[n]=[['來源UUID','日期','類別','明細','支出'],...a.filter(x=>re.test(x.cat)||n.startsWith('09')&&x.warranty).map(x=>[x.id,x.date,x.cat,detail(x),fee(x)])]}
+special('08 配件改裝',/配件|改裝/);special('09 保險保固',/保險|保固/)
+s['10 統計總覽']=[['指標','值'],...Object.entries(stats(a)).map(([k,v])=>[k,v??'資料不足'])]
+sheet('11 提醒',7,a.filter(x=>x.t===7));sheet('12 事件',8,a.filter(x=>x.t===8));return s}
+async function xlsx(s){let files={},names=Object.keys(s),ns='http://schemas.openxmlformats.org/',rel=ns+'officeDocument/2006/relationships',main=ns+'spreadsheetml/2006/main',rels=a=>'<Relationships xmlns="'+ns+'package/2006/relationships">'+a.map(([k,v],i)=>'<Relationship Id="rId'+(i+1)+'" Type="'+rel+'/'+k+'" Target="'+v+'"/>').join('')+'</Relationships>',path=i=>'worksheets/sheet'+(i+1)+'.xml',type=(p,t)=>'<Override PartName="/xl/'+p+'" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.'+t+'+xml"/>'
+files['[Content_Types].xml']='<Types xmlns="'+ns+'package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>'+type('workbook.xml','sheet.main')+names.map((_,i)=>type(path(i),'worksheet')).join('')+'</Types>'
+files['_rels/.rels']=rels([['officeDocument','xl/workbook.xml']]);files['xl/_rels/workbook.xml.rels']=rels(names.map((_,i)=>['worksheet',path(i)]))
+files['xl/workbook.xml']='<workbook xmlns="'+main+'" xmlns:r="'+rel+'"><sheets>'+names.map((n,i)=>'<sheet name="'+n+'" sheetId="'+(i+1)+'" r:id="rId'+(i+1)+'"/>').join('')+'</sheets></workbook>'
+names.forEach((n,i)=>files['xl/'+path(i)]='<worksheet xmlns="'+main+'"><cols><col min="1" max="50" width="21" customWidth="1"/></cols><sheetData>'+s[n].map((row,j)=>'<row r="'+(j+1)+'">'+row.map(v=>typeof v==='number'?'<c><v>'+v+'</v></c>':'<c t="inlineStr"><is><t>'+esc(v).replace(/[\x00-\x08\x0b-\x1f]/g,'')+'</t></is></c>').join('')+'</row>').join('')+'</sheetData></worksheet>');return zip(files)}
+function exportsUI(){popup('<div class=row><h2>報表與備份</h2>'+btn('關閉','box.close()')+'</div>'+btn('一鍵完整備份（含所有附件）','exportsUI();output(4)','primary')+'<h2>依期間匯出</h2><p class=muted>包含愛車設定。旅遊備份會帶入關聯紀錄。</p><div class=fields><label>期間<select id=scope onchange="scopeUI()">'+opts(['全部期間','指定年度','指定月份','自訂'])+'</select></label><div id=dates></div><label>模組<select id=moduleX>'+opts(['全部模組',...types])+'</select></label><label>用途／分類<select id=purpose>'+opts(['全部分類',...new Set(data.rows.map(x=>x.cat).filter(Boolean))])+'</select></label></div><section class=row>'+['Excel XLSX','CSV','列印 PDF','JSON','ZIP 含原檔'].map((s,i)=>btn(s,'output('+i+')')).join('')+'</section><p class=muted>JSON 也含附件。備份未加密，請妥善保管。舊版或部分備份僅可合併。</p><label>還原備份（JSON／ZIP）<input type=file accept=".json,.zip" onchange="restore(this.files[0]);this.value=\'\'"></label>')}
+function scopeUI(){$('#dates').innerHTML=['','年度<input id=yr type=number value="'+today().slice(0,4)+'">','月份<input id=mo type=month value="'+today().slice(0,7)+'">','<div class=range><label>開始'+dateBox('id=aa')+'</label><label>結束'+dateBox('id=bb')+'</label></div>'][$('#scope').selectedIndex]}
+function download(b,name){let u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000)}
+const b64=b=>new Promise((ok,no)=>{let r=new FileReader;r.onload=()=>ok(r.result.split(',')[1]);r.onerror=no;r.readAsDataURL(b)})
+async function output(i){try{let m=$('#moduleX').selectedIndex-1,p=$('#purpose'),pre=$('#yr')?.value??$('#mo')?.value,l=$('#aa')?.value,h=$('#bb')?.value
+if(pre===''||l===''||h===''||l>h)throw Error('請確認期間')
+let a=sorted(data.rows.filter(x=>x.t!==6&&(m<0||m===x.t||m===2&&has(fee(x)))&&(!p.selectedIndex||p.value===x.cat)&&(pre?x.date?.startsWith(pre):l?range(x,'自訂',l,h):true))),rows=[car(),...a],s=tables(rows),name='TeslaLife_'+today()
+if(i>=3&&missing().length)throw Error('還有 '+missing().length+' 張照片正在下載，請稍後再備份');let full=m<0&&!p.selectedIndex&&!$('#scope').selectedIndex;if(i>=3&&!full&&!confirm('部分備份只能合併，確定匯出？'))return;if(!i)return download(await xlsx(s),name+'.xlsx')
+if(i===1){let keys=[...new Set(rows.flatMap(x=>Object.keys(x).filter(k=>k!=='files')))],csv=[['模組','欄位明細','附件',...keys],...rows.map(x=>[types[x.t],detail(x),x.files.map(f=>f.name),...keys.map(k=>x[k])])].map(r=>r.map(v=>'"'+String(v??'').replace(/^\s*[=+\-@]/,"'$&").replaceAll('"','""')+'"').join(',')).join('\r\n');return download(new Blob(['\ufeff',csv],{type:'text/csv'}),name+'.csv')}
+if(i===2){$('#printout').innerHTML='<h1>我的電車生活 · '+esc(car().model)+'</h1>'+s['10 統計總覽'].slice(1).map(([k,v])=>esc(k)+' '+(typeof v==='number'?fmt(v):v)).join('　')+a.map(x=>'<p><b>'+types[x.t]+'</b>　'+detail(x)+' '+esc(Object.entries(derived(x)).filter(e=>has(e[1])).map(e=>e.join(' ')).join(' '))+'</p>').join('');box.close();print();return}
+let obj={schemaVersion:1,full,exportedAt:now(),rows:[]},z={}
+for(let x of new Set([...rows,...a.flatMap(linked)])){let y={...x,files:[]};for(let {blob,...f} of x.files){if(i===4){f.path='files/'+f.hash+'_'+f.name.replace(/[^\w.-]/g,'_').slice(-100);z[f.path]=blob}else f.base64=await b64(blob);y.files.push(f)}obj.rows.push(y)}
+z['book.json']=JSON.stringify(obj);download(i===4?await zip(z):new Blob([z['book.json']],{type:'application/json'}),name+(i===4?'.zip':'.json'));if(full)await markBackup()}catch(e){alert(e.message)}}
+async function restore(f){if(!f)return;try{let z=/\.zip$/i.test(f.name)?await unpack(f):null,o=JSON.parse(await (z?z.get('book.json'):f).text()),a=o.rows,ids=new Set
+if(o.schemaVersion!==1||!Array.isArray(a)||a.filter(x=>x.t===6).length!==1)throw Error('版本或車輛格式錯誤')
+for(let x of a){valid(x);if(!/^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/.test(x.id)||ids.has(x.id)||!Date.parse(x.createdAt)||!Date.parse(x.updatedAt)||Object.keys(x).some(k=>!['id','t','createdAt','updatedAt','files','source',...(x.t===6?['placeholder','odoDate']:[]),...fields[x.t].map(v=>v[0])].includes(k)))throw Error('紀錄識別或欄位錯誤');ids.add(x.id)
+for(let b of x.files){let blob=z?z.get(b.path):new Blob([Uint8Array.from(atob(b.base64),c=>c.charCodeAt(0))]);if(typeof b.name!=='string'||typeof b.type!=='string'||await hash(blob)!==b.hash)throw Error('附件驗證失敗');b.blob=blob.slice(0,blob.size,b.type);delete b.base64;delete b.path}}
+for(let x of a)if(x.links?.some(k=>!a.some(y=>y.id===k&&[0,1,2,4].includes(y.t))))throw Error('缺少關聯紀錄')
+
+let allow=o.full===true
+popup('<h2>已驗證 '+(a.length-1)+' 筆紀錄及車籍</h2><p>合併保留較新版本。取代全部會移除本機現有資料。'+(allow?'':'舊版或部分備份只可合併。')+'</p>'+btn('合併','applyRestore(false)','primary')+' <button onclick="applyRestore(true)" '+(allow?'':'disabled')+'>取代全部</button> '+btn('取消','box.close()'))
+let at=rev
+window.applyRestore=async replace=>{
+ if(replace&&!allow||at!==rev||writing)return
+ try{
+ let rows=a
+ if(!replace){
+ let map=new Map(data.rows.map(x=>[x.t===6?'car':x.id,x]))
+ for(let x of a){
+ let k=x.t===6?'car':x.id,y=map.get(k)
+ if(y&&y.t!==x.t)throw Error('識別碼類型衝突')
+ if(!y||y.t===6&&y.placeholder||!x.placeholder&&Date.parse(x.updatedAt)>Date.parse(y.updatedAt))map.set(k,x)
+ }
+ rows=[...map.values()]
+ }
+ if(!confirm((replace?'取代全部':'合併')+'後共有 '+(rows.length-1)+' 筆紀錄。確定還原？'))return
+ if(!car().placeholder||data.rows.length>1){
+ let before=await snapshot()
+ download(before,'TeslaLife_還原前_'+today()+'.zip')
+ if(!confirm('已產生還原前備份，請確認已保存後再繼續。'))return
+ }
+ if(at!==rev)throw Error('資料已變更，請重新匯入')
+ await commit(rows);box.close();period='全部期間';go(0)
+ }catch(e){alert('無法還原：'+e.message)}
+}
+}catch(e){alert('無法還原：'+e.message)}}
+async function snapshot(){
+ if(missing().length)throw Error('還有 '+missing().length+' 張照片正在下載，請稍後再試')
+ let z={},o={schemaVersion:1,full:true,exportedAt:now(),rows:data.rows.map(x=>({...x,files:x.files.map(({blob,...f})=>{f.path='files/'+f.hash;z[f.path]=blob;return f})}))}
+ z['book.json']=JSON.stringify(o)
+ return zip(z)
+}
+
+init().catch(e=>$('main').textContent='本機儲存無法開啟，請使用一般瀏覽器視窗。'+e)
+</script><details id=log hidden style="max-width:540px;margin:0 auto 120px"><summary>版本變更表</summary><table style="table-layout:fixed;width:100%;text-align:left;font-size:13px;overflow-wrap:anywhere"><thead><tr><th style="width:17%">項目</th><th style="width:32%">函式或設定</th><th>修改摘要</th></tr></thead><tbody><tr><td style="vertical-align:top;padding:6px 2px">V1.5</td><td style="vertical-align:top;padding:6px 2px">cloud.js、cal.js、render、hero</td><td style="vertical-align:top;padding:6px 2px">Google 試算表與雲端硬碟同步、家人帳號與多台車、點選式日曆。行車、充電、生活合併為「紀錄」，新增入口集中在「＋」。改為沉穩的車照與里程錶介面，可換成自己的車照。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">V1.4</td><td style="vertical-align:top;padding:6px 2px">hero、carArt、report、addUI</td><td style="vertical-align:top;padding:6px 2px">繪本風格畫面與小電車。新增統計分頁，首頁不再重複新增按鈕與統計數字。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">V1.3.1</td><td style="vertical-align:top;padding:6px 2px">pasteImage</td><td style="vertical-align:top;padding:6px 2px">首頁可直接貼上拷貝的圖片，不必先存到照片。支援從主畫面獨立開啟。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">V1.3-1</td><td style="vertical-align:top;padding:6px 2px">SMART、intake、nextDraft</td><td style="vertical-align:top;padding:6px 2px">本機繁體中文辨識，自動判斷行程、充電、費用、保養、里程。取代固定座標的 ocr 與 billLayout。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">V1.3-2</td><td style="vertical-align:top;padding:6px 2px">settle、checkTrip、checkCharge</td><td style="vertical-align:top;padding:6px 2px">多次讀取比對，並以里程、時間、耗電互相驗算。不顯示信心百分比。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">V1.3-3</td><td style="vertical-align:top;padding:6px 2px">show、decorate、again、setKind</td><td style="vertical-align:top;padding:6px 2px">摘要卡片，只展開需要確認的欄位，可重新辨識或改類型。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">V1.3-4</td><td style="vertical-align:top;padding:6px 2px">pasteUI、viaCloud、smartUI</td><td style="vertical-align:top;padding:6px 2px">可貼上 iPhone 原況文字。雲端辨識選用，預設關閉。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">V1.3-5</td><td style="vertical-align:top;padding:6px 2px">fileObj、save</td><td style="vertical-align:top;padding:6px 2px">不支援 WebP 輸出時改存 JPEG，不再逐張詢問。儲存時要求瀏覽器長期保存。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">A1</td><td style="vertical-align:top;padding:6px 2px">tripKwh、stats、cost、energy</td><td style="vertical-align:top;padding:6px 2px">實測優先，缺值才用容量及耗電百分比，顯示有效涵蓋筆數。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">A2</td><td style="vertical-align:top;padding:6px 2px">reminders</td><td style="vertical-align:top;padding:6px 2px">同公司、同用途的保單只提醒最晚到期者。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">A3</td><td style="vertical-align:top;padding:6px 2px">results、periodUI</td><td style="vertical-align:top;padding:6px 2px">到期及里程提醒不受期間限制。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">A4</td><td style="vertical-align:top;padding:6px 2px">tables、sheet</td><td style="vertical-align:top;padding:6px 2px">跨來源費用不插入額外衍生欄。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">A5</td><td style="vertical-align:top;padding:6px 2px">discard、skipEdit、closeEdit</td><td style="vertical-align:top;padding:6px 2px">關閉批次須確認；跳過或儲存才繼續。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">B1</td><td style="vertical-align:top;padding:6px 2px">formUI、preview、homePrice、save</td><td style="vertical-align:top;padding:6px 2px">固定常用業者、家充試算及來源標記，未知不當作零。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">B2</td><td style="vertical-align:top;padding:6px 2px">chargeLabel、list、stats、analysis、derived、detail</td><td style="vertical-align:top;padding:6px 2px">區分實付、回饋後及含停車，標明估算。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">B3</td><td style="vertical-align:top;padding:6px 2px">repeatTrip、repeatBtn、render</td><td style="vertical-align:top;padding:6px 2px">複製上次行程的七個欄位，重設日期、識別碼及附件。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">C1</td><td style="vertical-align:top;padding:6px 2px">paths、list</td><td style="vertical-align:top;padding:6px 2px">補齊四種 SVG 圖示。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">C2</td><td style="vertical-align:top;padding:6px 2px">input</td><td style="vertical-align:top;padding:6px 2px">可填負數的欄位移除 decimal 提示。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">C3</td><td style="vertical-align:top;padding:6px 2px">results</td><td style="vertical-align:top;padding:6px 2px">排除附件、識別碼與建立及更新時間。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">C4</td><td style="vertical-align:top;padding:6px 2px">results、list</td><td style="vertical-align:top;padding:6px 2px">保險保固頁顯示車籍保固說明。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">追加 1</td><td style="vertical-align:top;padding:6px 2px">mileage、odo、status、save</td><td style="vertical-align:top;padding:6px 2px">結束總里程、手填基準日期及後續行程推算，保養可同步車籍。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">追加 2</td><td style="vertical-align:top;padding:6px 2px">intake、ocr、nextDraft</td><td style="vertical-align:top;padding:6px 2px">辨識失敗有明確提示，欄位可手填。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">追加 3</td><td style="vertical-align:top;padding:6px 2px">unpack</td><td style="vertical-align:top;padding:6px 2px">讀取 ZIP 目錄，支援儲存及 Deflate，驗證解壓長度與 CRC。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">追加 4</td><td style="vertical-align:top;padding:6px 2px">fileObj、decodePhoto、photos</td><td style="vertical-align:top;padding:6px 2px">照片長邊上限 1600，WebP 品質 0.82，保存壓縮後雜湊，非圖片保留原檔。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">追加 5</td><td style="vertical-align:top;padding:6px 2px">restore、snapshot、applyRestore</td><td style="vertical-align:top;padding:6px 2px">先驗證，依 UUID 和更新時間合併，車籍取較新者，還原前產生安全副本。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">追加 6</td><td style="vertical-align:top;padding:6px 2px">output、markBackup、backupNote</td><td style="vertical-align:top;padding:6px 2px">記錄完整備份下載啟動時間，超過 30 天警示。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">V1.2-1、2</td><td style="vertical-align:top;padding:6px 2px">render、pick、billLayout、monthStep</td><td style="vertical-align:top;padding:6px 2px">保留五區，首頁本月概況、單一匯入、四筆近期紀錄，沒有待辦時隱藏。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">V1.2-3</td><td style="vertical-align:top;padding:6px 2px">formUI、list、edit、dirty、toggleTheme</td><td style="vertical-align:top;padding:6px 2px">簡化表單、辨識摘要、照片縮圖、常用項目、提醒未存變更與記憶主題。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">V1.2-4</td><td style="vertical-align:top;padding:6px 2px">init、commit</td><td style="vertical-align:top;padding:6px 2px">獨立 IndexedDB 逐筆寫入，版本衝突會中止，不開啟舊庫。</td></tr>
+<tr><td style="vertical-align:top;padding:6px 2px">V1.2-5</td><td style="vertical-align:top;padding:6px 2px">output、tables、restore</td><td style="vertical-align:top;padding:6px 2px">保留五種匯出，標記完整備份，部分與舊版備份僅可合併。</td></tr>
+</tbody></table></details></html>

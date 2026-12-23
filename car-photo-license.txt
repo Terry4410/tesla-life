@@ -1,0 +1,6 @@
+car.jpg
+Title: Model Y Junifer Stealth Grey (6)
+Author: Damian B Oh
+Source: https://commons.wikimedia.org/wiki/File:Model_Y_Junifer_Stealth_Grey_(6).jpg
+License: Creative Commons Attribution-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-sa/4.0/)
+Changes: cropped and resized; a licence plate on a car in the background was blurred; the app shows it with a dark gradient overlay. This adapted photo is shared under the same license.
